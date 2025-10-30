@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(del \"D:\\Multimodal_RAG_OCR\\Multimodal_RAG_OCR\\.git\\index.lock\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

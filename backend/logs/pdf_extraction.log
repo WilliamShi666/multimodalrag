@@ -1,0 +1,21 @@
+/root/anaconda3/envs/vlm_rag/lib/python3.11/site-packages/pydantic/_internal/_fields.py:160: UserWarning: Field "model_name" has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/root/anaconda3/envs/vlm_rag/lib/python3.11/site-packages/pydantic/_internal/_fields.py:160: UserWarning: Field "model_url" has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+INFO:     Started server process [1092254]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8006 (Press CTRL+C to quit)
+配置加载完成:
+  - 上传目录: /home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/uploads
+  - 提取结果目录: /home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results
+  - 文件大小限制: 50MB
+  - 服务地址: 0.0.0.0:8006
+  - 切分服务: 启用 (http://localhost:8001)
+  - Milvus API服务: 启用 (http://localhost:8000)
+启动PDF提取服务...
+INFO:     127.0.0.1:35574 - "GET / HTTP/1.1" 200 OK

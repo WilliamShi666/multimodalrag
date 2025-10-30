@@ -1,0 +1,17 @@
+/root/anaconda3/envs/vlm_rag/lib/python3.11/site-packages/pydantic/_internal/_fields.py:160: UserWarning: Field "model_name" has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+INFO:     Started server process [1092763]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8501 (Press CTRL+C to quit)
+
+============================================================
+启动RAG对话服务
+============================================================
+服务地址: http://0.0.0.0:8501
+API文档: http://0.0.0.0:8501/docs
+============================================================
+
+INFO:     127.0.0.1:34408 - "GET / HTTP/1.1" 200 OK

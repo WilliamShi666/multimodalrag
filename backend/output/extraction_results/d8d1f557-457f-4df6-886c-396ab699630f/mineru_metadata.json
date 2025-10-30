@@ -1,0 +1,13 @@
+{
+  "file_id": "d8d1f557-457f-4df6-886c-396ab699630f",
+  "filename": "small_ocr.pdf",
+  "extraction_mode": "mineru",
+  "total_pages": 8,
+  "total_images": 0,
+  "extraction_time": "2025-10-23T16:43:42.616850",
+  "layout_files": {
+    "middle_json": "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results/d8d1f557-457f-4df6-886c-396ab699630f/mineru_middle_json.json",
+    "model_output": "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results/d8d1f557-457f-4df6-886c-396ab699630f/mineru_model_output.json",
+    "content_list": "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results/d8d1f557-457f-4df6-886c-396ab699630f/mineru_content_list.json"
+  }
+}

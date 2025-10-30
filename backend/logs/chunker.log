@@ -1,0 +1,7 @@
+INFO:     Will watch for changes in these directories: ['/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/Text_segmentation']
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     Started reloader process [1092413] using StatReload
+INFO:     Started server process [1092441]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:35128 - "GET / HTTP/1.1" 200 OK

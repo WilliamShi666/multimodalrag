@@ -1,0 +1,26 @@
+INFO:     Started server process [1092445]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+Milvus配置: localhost:19530
+Embedding配置: URL=https://dashscope.aliyuncs.com/compatible-mode/v1, Model=text-embedding-v4
+Successfully connected to Milvus at localhost:19530
+
+============================================================
+Starting Milvus RAG Service
+============================================================
+Server: http://0.0.0.0:8000
+Docs: http://0.0.0.0:8000/docs
+============================================================
+
+INFO:     127.0.0.1:33196 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.110.190:50288 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:60504 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:52522 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:61975 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:51446 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:49316 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:61482 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:63579 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:63354 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     192.168.110.190:59032 - "GET /stats/all HTTP/1.1" 200 OK

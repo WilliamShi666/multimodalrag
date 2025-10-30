@@ -1,0 +1,13 @@
+{
+  "file_id": "a6d62b6a-6361-4a75-b56c-d811ff5ccc1a",
+  "filename": "阿里开发手册-泰山版-2页.pdf",
+  "extraction_mode": "mineru",
+  "total_pages": 2,
+  "total_images": 1,
+  "extraction_time": "2025-10-23T16:42:48.142624",
+  "layout_files": {
+    "middle_json": "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results/a6d62b6a-6361-4a75-b56c-d811ff5ccc1a/mineru_middle_json.json",
+    "model_output": "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results/a6d62b6a-6361-4a75-b56c-d811ff5ccc1a/mineru_model_output.json",
+    "content_list": "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results/a6d62b6a-6361-4a75-b56c-d811ff5ccc1a/mineru_content_list.json"
+  }
+}

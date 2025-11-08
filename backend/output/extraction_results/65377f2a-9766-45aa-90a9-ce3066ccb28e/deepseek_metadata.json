@@ -1,0 +1,13 @@
+{
+  "file_id": "65377f2a-9766-45aa-90a9-ce3066ccb28e",
+  "filename": "IG Econ 4.3 Fiscal policy.pdf",
+  "extraction_mode": "deepseek",
+  "total_pages": 10,
+  "total_images": 2,
+  "extraction_time": "2025-11-05T20:35:18.255987",
+  "layout_files": {
+    "middle_json": "/home/ubuntu/multimodalrag/backend/output/extraction_results/65377f2a-9766-45aa-90a9-ce3066ccb28e/deepseek_middle_json.json",
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/65377f2a-9766-45aa-90a9-ce3066ccb28e/deepseek_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/65377f2a-9766-45aa-90a9-ce3066ccb28e/deepseek_content_list.json"
+  }
+}

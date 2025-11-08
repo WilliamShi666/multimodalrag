@@ -13,9 +13,9 @@ from pathlib import Path
 
 # ============ 配置 ============
 API_URL = "http://192.168.110.131:8802"
-TEST_PDF = "/home/data/nongwa/workspace/data/test.pdf"
-TEST_IMAGE = "/home/data/nongwa/workspace/data/图片3.jpg"  # 如果有测试图片
-OUTPUT_DIR = "/home/data/nongwa/workspace/paddleocr/api_test_output"
+TEST_PDF = "/home/ubuntu/paddle/input/test.pdf"
+TEST_IMAGE = "/home/ubuntu/paddle/input/图片3.jpg"  # 如果有测试图片
+OUTPUT_DIR = "/home/ubuntu/paddle/output"
 # ===============================
 
 def test_api():

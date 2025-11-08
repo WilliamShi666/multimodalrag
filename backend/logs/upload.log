@@ -1,0 +1,103 @@
+2025-11-05 13:45:15,432 - INFO - [V2] Upload started: file=hosts, kb_id=test, auto_extract=False, extraction_mode=mineru
+2025-11-05 13:53:58,733 - INFO - [V2] Upload started: file=AS Section 2 The functions of the price mechanism.pdf, kb_id=kb_1762304776927, auto_extract=True, extraction_mode=mineru
+2025-11-05 13:53:58,740 - INFO - [V2] File saved: file_id=442bacc4-bcb4-41c5-8101-4455e2dd44ea, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762304776927/20251105_135358_442bacc4-bcb4-41c5-8101-4455e2dd44ea_AS Section 2 The functions of the price mechanism.pdf, size=6325414
+2025-11-05 13:53:58,740 - INFO - [V2] Starting extraction: mode=mineru, file_id=442bacc4-bcb4-41c5-8101-4455e2dd44ea
+2025-11-05 13:54:03,332 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-05 13:54:03,478 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-05 13:54:03,478 - INFO - [V2] Upload completed successfully: file_id=442bacc4-bcb4-41c5-8101-4455e2dd44ea, 文件上传成功 (OCR 2.0)并已完成mineru提取和切分，已入库
+2025-11-05 14:00:01,355 - INFO - [V2] Upload started: file=Maximum and minimum price_deepseek_ocr.pdf, kb_id=kb_1762322375947, auto_extract=True, extraction_mode=deepseek
+2025-11-05 14:00:01,366 - INFO - [V2] File saved: file_id=b0020438-262a-460d-a18a-02096d7d1a10, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762322375947/20251105_140001_b0020438-262a-460d-a18a-02096d7d1a10_Maximum and minimum price_deepseek_ocr.pdf, size=8284052
+2025-11-05 14:00:01,366 - INFO - [V2] Starting extraction: mode=deepseek, file_id=b0020438-262a-460d-a18a-02096d7d1a10
+2025-11-05 14:01:06,846 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-05 14:01:07,059 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-05 14:01:07,059 - INFO - [V2] Upload completed successfully: file_id=b0020438-262a-460d-a18a-02096d7d1a10, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-05 16:23:22,280 - INFO - [V2] Upload started: file=IG Econ 4.8 Inflation and deflation.pdf, kb_id=kb_1762322375947, auto_extract=True, extraction_mode=deepseek
+2025-11-05 16:23:22,285 - INFO - [V2] File saved: file_id=1ee59be8-f50b-47e8-b907-364e8a3e019d, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762322375947/20251105_162322_1ee59be8-f50b-47e8-b907-364e8a3e019d_IG Econ 4.8 Inflation and deflation.pdf, size=4166937
+2025-11-05 16:23:22,285 - INFO - [V2] Starting extraction: mode=deepseek, file_id=1ee59be8-f50b-47e8-b907-364e8a3e019d
+2025-11-05 16:26:06,627 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-05 16:26:06,838 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-05 16:26:06,838 - INFO - [V2] Upload completed successfully: file_id=1ee59be8-f50b-47e8-b907-364e8a3e019d, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-05 16:26:07,555 - INFO - [V2] Upload started: file=IG Econ 4.8 Inflation and deflation.pdf, kb_id=kb_1762322375947, auto_extract=True, extraction_mode=deepseek
+2025-11-05 16:26:07,559 - INFO - [V2] File saved: file_id=e377d90f-7c3d-4833-a252-8bfd5df312a3, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762322375947/20251105_162607_e377d90f-7c3d-4833-a252-8bfd5df312a3_IG Econ 4.8 Inflation and deflation.pdf, size=4166937
+2025-11-05 16:26:07,559 - INFO - [V2] Starting extraction: mode=deepseek, file_id=e377d90f-7c3d-4833-a252-8bfd5df312a3
+2025-11-05 16:28:51,997 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-05 16:28:52,196 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-05 16:28:52,196 - INFO - [V2] Upload completed successfully: file_id=e377d90f-7c3d-4833-a252-8bfd5df312a3, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-05 17:06:27,829 - INFO - [V2] Upload started: file=IG Econ 4.6 Economic growth + ADAS.pdf, kb_id=kb_1762322375947, auto_extract=True, extraction_mode=deepseek
+2025-11-05 17:06:27,940 - INFO - [V2] File saved: file_id=7daa1348-0d38-43b7-a01c-e630516c74e2, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762322375947/20251105_170627_7daa1348-0d38-43b7-a01c-e630516c74e2_IG Econ 4.6 Economic growth + ADAS.pdf, size=4141245
+2025-11-05 17:06:27,940 - INFO - [V2] Starting extraction: mode=deepseek, file_id=7daa1348-0d38-43b7-a01c-e630516c74e2
+2025-11-05 17:07:45,101 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-05 17:07:45,243 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-05 17:07:45,243 - INFO - [V2] Upload completed successfully: file_id=7daa1348-0d38-43b7-a01c-e630516c74e2, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-05 20:33:17,558 - INFO - [V2] Upload started: file=IG Econ 4.3 Fiscal policy.pdf, kb_id=kb_1762322375947, auto_extract=True, extraction_mode=deepseek
+2025-11-05 20:33:17,717 - INFO - [V2] File saved: file_id=65377f2a-9766-45aa-90a9-ce3066ccb28e, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762322375947/20251105_203317_65377f2a-9766-45aa-90a9-ce3066ccb28e_IG Econ 4.3 Fiscal policy.pdf, size=4102771
+2025-11-05 20:33:17,717 - INFO - [V2] Starting extraction: mode=deepseek, file_id=65377f2a-9766-45aa-90a9-ce3066ccb28e
+2025-11-05 20:35:18,401 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-05 20:35:18,597 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-05 20:35:18,597 - INFO - [V2] Upload completed successfully: file_id=65377f2a-9766-45aa-90a9-ce3066ccb28e, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-07 22:09:18,144 - INFO - [V2] Upload started: file=Section 1.pdf, kb_id=kb_1762524491701, auto_extract=True, extraction_mode=deepseek
+2025-11-07 22:09:18,383 - INFO - [V2] File saved: file_id=18635117-5730-4f36-b815-e89c9a211930, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762524491701/20251107_220918_18635117-5730-4f36-b815-e89c9a211930_Section 1.pdf, size=24379554
+2025-11-07 22:09:18,383 - INFO - [V2] Starting extraction: mode=deepseek, file_id=18635117-5730-4f36-b815-e89c9a211930
+2025-11-07 22:17:20,715 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:17:22,450 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:17:22,450 - INFO - [V2] Upload completed successfully: file_id=18635117-5730-4f36-b815-e89c9a211930, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-07 22:27:29,978 - INFO - [V2] Upload started: file=Section 1.pdf, kb_id=kb_1762524491701, auto_extract=True, extraction_mode=deepseek
+2025-11-07 22:27:30,008 - INFO - [V2] File saved: file_id=537571db-91de-4eb1-92bf-b4d2aa879e90, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762524491701/20251107_222729_537571db-91de-4eb1-92bf-b4d2aa879e90_Section 1.pdf, size=24379554
+2025-11-07 22:27:30,008 - INFO - [V2] Starting extraction: mode=deepseek, file_id=537571db-91de-4eb1-92bf-b4d2aa879e90
+2025-11-07 22:35:24,256 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:35:25,998 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:35:25,999 - INFO - [V2] Upload completed successfully: file_id=537571db-91de-4eb1-92bf-b4d2aa879e90, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-07 22:48:31,988 - INFO - [V2] Upload started: file=Section 1.pdf, kb_id=kb_1762526876970, auto_extract=True, extraction_mode=paddleocr_vl
+2025-11-07 22:48:32,010 - INFO - [V2] File saved: file_id=8513f103-58f5-4197-bba2-90a628b5221d, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762526876970/20251107_224831_8513f103-58f5-4197-bba2-90a628b5221d_Section 1.pdf, size=24379554
+2025-11-07 22:48:32,010 - INFO - [V2] Starting extraction: mode=paddleocr_vl, file_id=8513f103-58f5-4197-bba2-90a628b5221d
+2025-11-07 22:52:03,378 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:52:05,150 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:52:05,151 - INFO - [V2] Upload completed successfully: file_id=8513f103-58f5-4197-bba2-90a628b5221d, 文件上传成功 (OCR 2.0)并已完成paddleocr_vl提取和切分，已入库
+2025-11-07 22:52:38,092 - INFO - [V2] Upload started: file=Section 1.pdf, kb_id=kb_1762527098695, auto_extract=True, extraction_mode=mineru
+2025-11-07 22:52:38,114 - INFO - [V2] File saved: file_id=2ff69596-bf06-46ad-8723-d4b8c9963524, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762527098695/20251107_225238_2ff69596-bf06-46ad-8723-d4b8c9963524_Section 1.pdf, size=24379554
+2025-11-07 22:52:38,114 - INFO - [V2] Starting extraction: mode=mineru, file_id=2ff69596-bf06-46ad-8723-d4b8c9963524
+2025-11-07 22:53:27,485 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:53:27,964 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 22:53:27,964 - INFO - [V2] Upload completed successfully: file_id=2ff69596-bf06-46ad-8723-d4b8c9963524, 文件上传成功 (OCR 2.0)并已完成mineru提取和切分，已入库
+2025-11-07 23:03:53,344 - INFO - [V2] Upload started: file=Section 1.pdf, kb_id=kb_1762527809907, auto_extract=True, extraction_mode=mineru
+2025-11-07 23:03:53,367 - INFO - [V2] File saved: file_id=9169f376-25f2-4ece-99d4-84eeedd5f33c, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762527809907/20251107_230353_9169f376-25f2-4ece-99d4-84eeedd5f33c_Section 1.pdf, size=24379554
+2025-11-07 23:03:53,368 - INFO - [V2] Starting extraction: mode=mineru, file_id=9169f376-25f2-4ece-99d4-84eeedd5f33c
+2025-11-07 23:04:11,127 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:04:11,619 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:04:11,619 - INFO - [V2] Upload completed successfully: file_id=9169f376-25f2-4ece-99d4-84eeedd5f33c, 文件上传成功 (OCR 2.0)并已完成mineru提取和切分，已入库
+2025-11-07 23:08:56,172 - INFO - [V2] Upload started: file=Section 1.pdf, kb_id=kb_1762322375947, auto_extract=True, extraction_mode=mineru
+2025-11-07 23:08:56,194 - INFO - [V2] File saved: file_id=e0e56409-e6c9-4c45-8cb8-d03c88dce6ed, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762322375947/20251107_230856_e0e56409-e6c9-4c45-8cb8-d03c88dce6ed_Section 1.pdf, size=24379554
+2025-11-07 23:08:56,194 - INFO - [V2] Starting extraction: mode=mineru, file_id=e0e56409-e6c9-4c45-8cb8-d03c88dce6ed
+2025-11-07 23:09:13,946 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:09:14,383 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:09:14,384 - INFO - [V2] Upload completed successfully: file_id=e0e56409-e6c9-4c45-8cb8-d03c88dce6ed, 文件上传成功 (OCR 2.0)并已完成mineru提取和切分，已入库
+2025-11-07 23:18:38,744 - INFO - [V2] Upload started: file=Section 1_.pdf, kb_id=kb_1762528063818, auto_extract=True, extraction_mode=deepseek
+2025-11-07 23:18:38,763 - INFO - [V2] File saved: file_id=a01af477-ccb0-4475-8721-49d608aa3146, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762528063818/20251107_231838_a01af477-ccb0-4475-8721-49d608aa3146_Section 1_.pdf, size=20907201
+2025-11-07 23:18:38,763 - INFO - [V2] Starting extraction: mode=deepseek, file_id=a01af477-ccb0-4475-8721-49d608aa3146
+2025-11-07 23:25:11,411 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:25:12,893 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:25:12,893 - INFO - [V2] Upload completed successfully: file_id=a01af477-ccb0-4475-8721-49d608aa3146, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库
+2025-11-07 23:42:01,218 - INFO - [V2] Upload started: file=Section 2 Demand, Supply, and Price mechanism.pdf, kb_id=kb_1762528063818, auto_extract=True, extraction_mode=mineru
+2025-11-07 23:42:01,218 - INFO - [V2] File saved: file_id=9e476d8a-fe39-42ab-b139-ce02493b4bf9, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762528063818/20251107_234201_9e476d8a-fe39-42ab-b139-ce02493b4bf9_Section 2 Demand, Supply, and Price mechanism.pdf, size=174669
+2025-11-07 23:42:01,219 - INFO - [V2] Starting extraction: mode=mineru, file_id=9e476d8a-fe39-42ab-b139-ce02493b4bf9
+2025-11-07 23:42:05,051 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:42:05,239 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:42:05,240 - INFO - [V2] Upload completed successfully: file_id=9e476d8a-fe39-42ab-b139-ce02493b4bf9, 文件上传成功 (OCR 2.0)并已完成mineru提取和切分，已入库
+2025-11-07 23:46:42,378 - INFO - [V2] Upload started: file=Section 2_Demand, Supply, and Price mechanism.pdf, kb_id=kb_1762304776927, auto_extract=True, extraction_mode=mineru
+2025-11-07 23:46:42,378 - INFO - [V2] File saved: file_id=1d55acc1-8e9a-49f2-9d61-84b95e5a4b93, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762304776927/20251107_234642_1d55acc1-8e9a-49f2-9d61-84b95e5a4b93_Section 2_Demand, Supply, and Price mechanism.pdf, size=174669
+2025-11-07 23:46:42,378 - INFO - [V2] Starting extraction: mode=mineru, file_id=1d55acc1-8e9a-49f2-9d61-84b95e5a4b93
+2025-11-07 23:46:45,555 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:46:45,743 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:46:45,744 - INFO - [V2] Upload completed successfully: file_id=1d55acc1-8e9a-49f2-9d61-84b95e5a4b93, 文件上传成功 (OCR 2.0)并已完成mineru提取和切分，已入库
+2025-11-07 23:47:56,114 - INFO - [V2] Upload started: file=Section 2_Demand, Supply, and Price mechanism.pdf, kb_id=kb_1762322375947, auto_extract=True, extraction_mode=paddleocr_vl
+2025-11-07 23:47:56,114 - INFO - [V2] File saved: file_id=a85302f8-9cb6-4480-8065-be20dd6b8ab5, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762322375947/20251107_234756_a85302f8-9cb6-4480-8065-be20dd6b8ab5_Section 2_Demand, Supply, and Price mechanism.pdf, size=174669
+2025-11-07 23:47:56,114 - INFO - [V2] Starting extraction: mode=paddleocr_vl, file_id=a85302f8-9cb6-4480-8065-be20dd6b8ab5
+2025-11-07 23:48:31,316 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:48:31,489 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:48:31,490 - INFO - [V2] Upload completed successfully: file_id=a85302f8-9cb6-4480-8065-be20dd6b8ab5, 文件上传成功 (OCR 2.0)并已完成paddleocr_vl提取和切分，已入库
+2025-11-07 23:49:49,331 - INFO - [V2] Upload started: file=Section 2_Demand, Supply, and Price mechanism.pdf, kb_id=kb_1762528063818, auto_extract=True, extraction_mode=deepseek
+2025-11-07 23:49:49,331 - INFO - [V2] File saved: file_id=8b9fe16b-a12e-4184-a303-8314292eb1ed, path=/home/ubuntu/multimodalrag/backend/output/uploads/kb_1762528063818/20251107_234949_8b9fe16b-a12e-4184-a303-8314292eb1ed_Section 2_Demand, Supply, and Price mechanism.pdf, size=174669
+2025-11-07 23:49:49,332 - INFO - [V2] Starting extraction: mode=deepseek, file_id=8b9fe16b-a12e-4184-a303-8314292eb1ed
+2025-11-07 23:51:46,682 - INFO - HTTP Request: POST http://localhost:8001/chunk/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:51:46,848 - INFO - HTTP Request: POST http://localhost:8000/upload_json/v2 "HTTP/1.1 200 OK"
+2025-11-07 23:51:46,848 - INFO - [V2] Upload completed successfully: file_id=8b9fe16b-a12e-4184-a303-8314292eb1ed, 文件上传成功 (OCR 2.0)并已完成deepseek提取和切分，已入库

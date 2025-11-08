@@ -566,14 +566,26 @@ class MilvusRAGService:
             formatted_results = []
             for hits in results:
                 for hit in hits:
+                    entity = getattr(hit, "entity", None)
+                    metadata_raw = entity.get("metadata") if entity else None
+
+                    metadata = {}
+                    if isinstance(metadata_raw, str) and metadata_raw:
+                        try:
+                            metadata = json.loads(metadata_raw)
+                        except json.JSONDecodeError:
+                            metadata = {}
+                    elif isinstance(metadata_raw, dict):
+                        metadata = metadata_raw
+
                     result = {
                         "id": hit.id,
                         "score": hit.score,
-                        "chunk_text": hit.entity.get("chunk_text"),
-                        "filename": hit.entity.get("filename"),
-                        "file_id": hit.entity.get("file_id"),
-                        "metadata": json.loads(hit.entity.get("metadata", "{}")),
-                        "created_at": hit.entity.get("created_at")
+                        "chunk_text": entity.get("chunk_text") if entity else None,
+                        "filename": entity.get("filename") if entity else None,
+                        "file_id": entity.get("file_id") if entity else None,
+                        "metadata": metadata,
+                        "created_at": entity.get("created_at") if entity else None
                     }
                     formatted_results.append(result)
             
@@ -1065,6 +1077,9 @@ async def upload_json_file_v2(request: Dict[str, Any]):
                 "version": output_json.get("version", "unknown"),  # V2 特有
                 "api_version": "v2"  # 标记为 V2 数据
             }
+            # 如果切分结果包含图片引用，保留到metadata，供对话模型直接引用
+            if "images" in chunk and isinstance(chunk["images"], list) and chunk["images"]:
+                metadata["images"] = chunk["images"]
             
             doc = DocumentChunk(
                 chunk_text=chunk_text,
@@ -1227,11 +1242,11 @@ async def get_document_details(file_id: str):
         import os
         upload_base = Path(os.getenv(
             "UPLOAD_BASE_DIR",
-            "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/uploads"
+            "/home/ubuntu/multimodalrag/backend/output/uploads"
         ))
         extraction_base = Path(os.getenv(
             "EXTRACTION_RESULTS_DIR",
-            "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/output/extraction_results"
+            "/home/ubuntu/multimodalrag/backend/output/extraction_results"
         ))
         
         base_dirs_v1 = {
@@ -1498,7 +1513,12 @@ async def get_document_pdf(file_id: str):
 async def get_document_image(file_id: str, image_name: str):
     """获取文档提取的图片"""
     try:
-        base_extraction_dir = Path("/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG/backend/output/extraction_results")
+        # 使用环境变量中的提取结果目录，避免硬编码路径
+        import os
+        base_extraction_dir = Path(os.getenv(
+            "EXTRACTION_RESULTS_DIR",
+            "/home/ubuntu/multimodalrag/backend/output/extraction_results"
+        ))
 
         # 图片路径
         image_path = base_extraction_dir / file_id / "images" / image_name

@@ -1,0 +1,3686 @@
+[
+  {
+    "layout_dets": [
+      {
+        "category_id": 1,
+        "poly": [
+          841,
+          1510,
+          1456,
+          1510,
+          1456,
+          1695,
+          841,
+          1695
+        ],
+        "score": 0.975
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          840,
+          1713,
+          1436,
+          1713,
+          1436,
+          1931,
+          840,
+          1931
+        ],
+        "score": 0.974
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          84,
+          850,
+          746,
+          850,
+          746,
+          1043,
+          84,
+          1043
+        ],
+        "score": 0.973
+      },
+      {
+        "category_id": 3,
+        "poly": [
+          840,
+          1010,
+          1459,
+          1010,
+          1459,
+          1430,
+          840,
+          1430
+        ],
+        "score": 0.972
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          84,
+          1053,
+          688,
+          1053,
+          688,
+          1294,
+          84,
+          1294
+        ],
+        "score": 0.967
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          810,
+          232,
+          1483,
+          232,
+          1483,
+          329,
+          810,
+          329
+        ],
+        "score": 0.966
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          83,
+          1826,
+          749,
+          1826,
+          749,
+          1955,
+          83,
+          1955
+        ],
+        "score": 0.962
+      },
+      {
+        "category_id": 3,
+        "poly": [
+          857,
+          360,
+          1431,
+          360,
+          1431,
+          821,
+          857,
+          821
+        ],
+        "score": 0.96
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          83,
+          241,
+          643,
+          241,
+          643,
+          341,
+          83,
+          341
+        ],
+        "score": 0.959
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          108,
+          691,
+          719,
+          691,
+          719,
+          784,
+          108,
+          784
+        ],
+        "score": 0.952
+      },
+      {
+        "category_id": 4,
+        "poly": [
+          817,
+          836,
+          1335,
+          836,
+          1335,
+          870,
+          817,
+          870
+        ],
+        "score": 0.916
+      },
+      {
+        "category_id": 4,
+        "poly": [
+          844,
+          1441,
+          1272,
+          1441,
+          1272,
+          1473,
+          844,
+          1473
+        ],
+        "score": 0.914
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          83,
+          1303,
+          750,
+          1303,
+          750,
+          1815,
+          83,
+          1815
+        ],
+        "score": 0.911
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          839,
+          949,
+          1052,
+          949,
+          1052,
+          984,
+          839,
+          984
+        ],
+        "score": 0.858
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          110,
+          633,
+          265,
+          633,
+          265,
+          666,
+          110,
+          666
+        ],
+        "score": 0.849
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          84,
+          360,
+          751,
+          360,
+          751,
+          586,
+          84,
+          586
+        ],
+        "score": 0.838
+      },
+      {
+        "category_id": 2,
+        "poly": [
+          636,
+          130,
+          1485,
+          130,
+          1485,
+          163,
+          636,
+          163
+        ],
+        "score": 0.826
+      },
+      {
+        "category_id": 2,
+        "poly": [
+          1398,
+          2097,
+          1449,
+          2097,
+          1449,
+          2131,
+          1398,
+          2131
+        ],
+        "score": 0.296
+      },
+      {
+        "category_id": 2,
+        "poly": [
+          1397,
+          2097,
+          1449,
+          2097,
+          1449,
+          2130,
+          1397,
+          2130
+        ],
+        "score": 0.263
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          420,
+          1562,
+          473,
+          1562,
+          473,
+          1594,
+          420,
+          1594
+        ],
+        "score": 0.87,
+        "latex": "\\mathrm { O Q } _ { 1 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          449,
+          1529,
+          482,
+          1529,
+          482,
+          1562,
+          449,
+          1562
+        ],
+        "score": 0.86,
+        "latex": "\\mathrm { Q } _ { 2 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          409,
+          1656,
+          442,
+          1656,
+          442,
+          1690,
+          409,
+          1690
+        ],
+        "score": 0.84,
+        "latex": "\\mathrm { Q } _ { 2 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          275,
+          1400,
+          308,
+          1400,
+          308,
+          1434,
+          275,
+          1434
+        ],
+        "score": 0.8,
+        "latex": "\\mathrm { Q } _ { \\mathrm { r } }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          515,
+          1656,
+          549,
+          1656,
+          549,
+          1690,
+          515,
+          1690
+        ],
+        "score": 0.79,
+        "latex": "\\mathbf { Q } _ { 1 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          658,
+          1434,
+          687,
+          1434,
+          687,
+          1462,
+          658,
+          1462
+        ],
+        "score": 0.55,
+        "latex": "\\mathrm { P 1 }"
+      },
+      {
+        "category_id": 16,
+        "poly": [
+          1292.0,
+          1166.0,
+          1308.0,
+          1166.0,
+          1308.0,
+          1173.0,
+          1292.0,
+          1173.0
+        ],
+        "score": 0.212,
+        "text": "e"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1256.0,
+          1250.0,
+          1270.0,
+          1250.0,
+          1270.0,
+          1257.0,
+          1256.0,
+          1257.0
+        ],
+        "score": 1.0,
+        "text": ""
+      },
+      {
+        "category_id": 16,
+        "poly": [
+          960.0,
+          1327.0,
+          978.0,
+          1327.0,
+          978.0,
+          1334.0,
+          960.0,
+          1334.0
+        ],
+        "score": 0.27,
+        "text": "5"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1132.0,
+          1330.0,
+          1162.0,
+          1330.0,
+          1162.0,
+          1337.0,
+          1132.0,
+          1337.0
+        ],
+        "score": 1.0,
+        "text": ""
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          993.0,
+          1266.5,
+          1025.0,
+          1266.5,
+          1025.0,
+          1284.5,
+          993.0,
+          1284.5
+        ],
+        "score": 1.0,
+        "text": ""
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1273.0,
+          457.0,
+          1308.0,
+          457.0,
+          1308.0,
+          490.0,
+          1273.0,
+          490.0
+        ],
+        "score": 0.993,
+        "text": "S"
+      },
+      {
+        "category_id": 16,
+        "poly": [
+          860.0,
+          502.0,
+          907.0,
+          502.0,
+          907.0,
+          614.0,
+          860.0,
+          614.0
+        ],
+        "score": 0.124,
+        "text": "8"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          907.0,
+          580.0,
+          929.0,
+          580.0,
+          929.0,
+          608.0,
+          907.0,
+          608.0
+        ],
+        "score": 0.996,
+        "text": "P"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          896.0,
+          622.0,
+          937.0,
+          622.0,
+          937.0,
+          669.0,
+          896.0,
+          669.0
+        ],
+        "score": 0.994,
+        "text": "P"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1216.0,
+          612.0,
+          1408.0,
+          612.0,
+          1408.0,
+          654.0,
+          1216.0,
+          654.0
+        ],
+        "score": 0.992,
+        "text": "Maximum price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1067.0,
+          685.0,
+          1193.0,
+          685.0,
+          1193.0,
+          732.0,
+          1067.0,
+          732.0
+        ],
+        "score": 0.928,
+        "text": "Shortage:"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1286.0,
+          728.0,
+          1308.0,
+          728.0,
+          1308.0,
+          747.0,
+          1286.0,
+          747.0
+        ],
+        "score": 1.0,
+        "text": "D"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          902.0,
+          754.0,
+          930.0,
+          754.0,
+          930.0,
+          787.0,
+          902.0,
+          787.0
+        ],
+        "score": 0.998,
+        "text": "0"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1036.0,
+          753.0,
+          1081.0,
+          753.0,
+          1081.0,
+          792.0,
+          1036.0,
+          792.0
+        ],
+        "score": 0.807,
+        "text": "Q1"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1114.0,
+          754.0,
+          1149.0,
+          754.0,
+          1149.0,
+          787.0,
+          1114.0,
+          787.0
+        ],
+        "score": 0.994,
+        "text": "Q"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1122.0,
+          783.0,
+          1238.0,
+          783.0,
+          1238.0,
+          829.0,
+          1122.0,
+          829.0
+        ],
+        "score": 1.0,
+        "text": "Quantity"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1167.0,
+          753.5,
+          1207.0,
+          753.5,
+          1207.0,
+          792.5,
+          1167.0,
+          792.5
+        ],
+        "score": 0.845,
+        "text": "Q2"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          80.0,
+          235.0,
+          648.0,
+          235.0,
+          648.0,
+          290.0,
+          80.0,
+          290.0
+        ],
+        "score": 0.986,
+        "text": "13.4 Maximum and minimum"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          77.0,
+          290.0,
+          209.0,
+          290.0,
+          209.0,
+          348.0,
+          77.0,
+          348.0
+        ],
+        "score": 1.0,
+        "text": "prices"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          811.0,
+          834.0,
+          1336.0,
+          834.0,
+          1336.0,
+          869.0,
+          811.0,
+          869.0
+        ],
+        "score": 0.969,
+        "text": "Figure 13.7: Effects of maximum price control"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1439.0,
+          1276.0,
+          1439.0,
+          1276.0,
+          1474.0,
+          839.0,
+          1474.0
+        ],
+        "score": 0.97,
+        "text": "Figure 13.8:Ayellow cab in New York"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          836.0,
+          945.0,
+          1057.0,
+          945.0,
+          1057.0,
+          987.0,
+          836.0,
+          987.0
+        ],
+        "score": 0.994,
+        "text": "ACTIVITY13.4"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          106.0,
+          628.0,
+          270.0,
+          628.0,
+          270.0,
+          670.0,
+          106.0,
+          670.0
+        ],
+        "score": 0.995,
+        "text": "KEYTERM"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          634.0,
+          126.0,
+          1488.0,
+          126.0,
+          1488.0,
+          164.0,
+          634.0,
+          164.0
+        ],
+        "score": 0.984,
+        "text": "13Methods and effects of government intervention in markets"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1392.0,
+          2094.0,
+          1452.0,
+          2094.0,
+          1452.0,
+          2133.0,
+          1392.0,
+          2133.0
+        ],
+        "score": 1.0,
+        "text": "123"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1394.0,
+          2095.0,
+          1451.0,
+          2095.0,
+          1451.0,
+          2132.0,
+          1394.0,
+          2132.0
+        ],
+        "score": 1.0,
+        "text": "123"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          840.0,
+          1510.0,
+          1383.0,
+          1510.0,
+          1383.0,
+          1541.0,
+          840.0,
+          1541.0
+        ],
+        "score": 0.971,
+        "text": "Taxi fares inmost citiesare regulated,often with"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1541.0,
+          1392.0,
+          1541.0,
+          1392.0,
+          1572.0,
+          839.0,
+          1572.0
+        ],
+        "score": 0.958,
+        "text": "maximum aswell as minimum fares.In New York,"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          840.0,
+          1571.0,
+          1378.0,
+          1571.0,
+          1378.0,
+          1602.0,
+          840.0,
+          1602.0
+        ],
+        "score": 0.958,
+        "text": "there isamaximum fare for travel from JFKand"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1601.0,
+          1458.0,
+          1601.0,
+          1458.0,
+          1635.0,
+          839.0,
+          1635.0
+        ],
+        "score": 0.973,
+        "text": "Newarkairports to central Manhattan.This fareapplies"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1632.0,
+          1448.0,
+          1632.0,
+          1448.0,
+          1663.0,
+          839.0,
+          1663.0
+        ],
+        "score": 0.976,
+        "text": "whatever theday,time orvolume of traffic.The fare is"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          840.0,
+          1661.0,
+          1401.0,
+          1661.0,
+          1401.0,
+          1694.0,
+          840.0,
+          1694.0
+        ],
+        "score": 0.938,
+        "text": "below what it would bc in an unregulated market."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          849.0,
+          735.0,
+          849.0,
+          735.0,
+          885.0,
+          81.0,
+          885.0
+        ],
+        "score": 0.987,
+        "text": "Maximum price controls or price ceilings are only valid in"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          882.0,
+          715.0,
+          882.0,
+          715.0,
+          915.0,
+          81.0,
+          915.0
+        ],
+        "score": 0.975,
+        "text": "markets where the maximum price imposed is below the"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          916.0,
+          723.0,
+          916.0,
+          723.0,
+          947.0,
+          82.0,
+          947.0
+        ],
+        "score": 0.978,
+        "text": "normal equilibrium price as determined ina free market."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          943.0,
+          711.0,
+          943.0,
+          711.0,
+          982.0,
+          81.0,
+          982.0
+        ],
+        "score": 0.99,
+        "text": "This means that the price that can be legally charged by"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          978.0,
+          748.0,
+          978.0,
+          748.0,
+          1012.0,
+          82.0,
+          1012.0
+        ],
+        "score": 0.992,
+        "text": "sellers must not be any higher.Governments use legislation"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1010.0,
+          438.0,
+          1010.0,
+          438.0,
+          1043.0,
+          82.0,
+          1043.0
+        ],
+        "score": 0.993,
+        "text": "to enforce maximum prices for:"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1709.0,
+          1405.0,
+          1709.0,
+          1405.0,
+          1751.0,
+          839.0,
+          1751.0
+        ],
+        "score": 0.952,
+        "text": "Not all of New York's yellow cab drivers are happy"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          840.0,
+          1745.0,
+          1423.0,
+          1745.0,
+          1423.0,
+          1776.0,
+          840.0,
+          1776.0
+        ],
+        "score": 0.975,
+        "text": "with this arrangement.At peak times,when traffic is"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1774.0,
+          1435.0,
+          1774.0,
+          1435.0,
+          1809.0,
+          839.0,
+          1809.0
+        ],
+        "score": 0.951,
+        "text": "gridlocked, they are reluctant to pick up anyone with"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          840.0,
+          1807.0,
+          1392.0,
+          1807.0,
+          1392.0,
+          1836.0,
+          840.0,
+          1836.0
+        ],
+        "score": 0.957,
+        "text": "a large suitcase.Many cabbiesare known to take"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1835.0,
+          1433.0,
+          1835.0,
+          1433.0,
+          1868.0,
+          839.0,
+          1868.0
+        ],
+        "score": 0.957,
+        "text": "their cars off the road.This affects their earnings and"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          839.0,
+          1865.0,
+          1432.0,
+          1865.0,
+          1432.0,
+          1899.0,
+          839.0,
+          1899.0
+        ],
+        "score": 0.977,
+        "text": "frustrates locals and visitors wanting to travel around"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          842.0,
+          1898.0,
+          1377.0,
+          1898.0,
+          1377.0,
+          1929.0,
+          842.0,
+          1929.0
+        ],
+        "score": 0.962,
+        "text": "the cityand to get to the airports.Itcan though"
+      },
+      {
+        "category_id": 16,
+        "poly": [
+          86.0,
+          1060.0,
+          102.0,
+          1060.0,
+          102.0,
+          1078.0,
+          86.0,
+          1078.0
+        ],
+        "score": 0.292,
+        "text": "."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          135.0,
+          1052.0,
+          652.0,
+          1052.0,
+          652.0,
+          1089.0,
+          135.0,
+          1089.0
+        ],
+        "score": 0.991,
+        "text": "staple food items such as rice and cooking oil"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          86.0,
+          1103.0,
+          101.0,
+          1103.0,
+          101.0,
+          1122.0,
+          86.0,
+          1122.0
+        ],
+        "score": 0.582,
+        "text": "."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          136.0,
+          1098.0,
+          378.0,
+          1098.0,
+          378.0,
+          1128.0,
+          136.0,
+          1128.0
+        ],
+        "score": 0.966,
+        "text": "petrol and diesel fuel"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          86.0,
+          1147.0,
+          102.0,
+          1147.0,
+          102.0,
+          1164.0,
+          86.0,
+          1164.0
+        ],
+        "score": 0.516,
+        "text": "."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          135.0,
+          1138.0,
+          506.0,
+          1138.0,
+          506.0,
+          1177.0,
+          135.0,
+          1177.0
+        ],
+        "score": 0.984,
+        "text": "rents in certain types of housing"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          87.0,
+          1193.0,
+          101.0,
+          1193.0,
+          101.0,
+          1205.0,
+          87.0,
+          1205.0
+        ],
+        "score": 0.758,
+        "text": "."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          135.0,
+          1184.0,
+          670.0,
+          1184.0,
+          670.0,
+          1222.0,
+          135.0,
+          1222.0
+        ],
+        "score": 0.966,
+        "text": "services provided by utilitics, such as water, gas"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          136.0,
+          1215.0,
+          302.0,
+          1215.0,
+          302.0,
+          1250.0,
+          136.0,
+          1250.0
+        ],
+        "score": 0.971,
+        "text": "and electricity"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          87.0,
+          1269.0,
+          100.0,
+          1269.0,
+          100.0,
+          1281.0,
+          87.0,
+          1281.0
+        ],
+        "score": 0.837,
+        "text": "."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          134.0,
+          1256.0,
+          695.0,
+          1256.0,
+          695.0,
+          1299.0,
+          134.0,
+          1299.0
+        ],
+        "score": 0.981,
+        "text": "transport fares, especially where a subsidy is being I"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          811.0,
+          232.0,
+          1462.0,
+          232.0,
+          1462.0,
+          267.0,
+          811.0,
+          267.0
+        ],
+        "score": 0.983,
+        "text": "markets inevitably arise when there are dissatisfied people"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          811.0,
+          264.0,
+          1485.0,
+          264.0,
+          1485.0,
+          299.0,
+          811.0,
+          299.0
+        ],
+        "score": 0.979,
+        "text": "who have not been able to buy the goods they want because"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          810.0,
+          298.0,
+          1169.0,
+          298.0,
+          1169.0,
+          329.0,
+          810.0,
+          329.0
+        ],
+        "score": 0.987,
+        "text": "not enough has been produced."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1824.0,
+          713.0,
+          1824.0,
+          713.0,
+          1859.0,
+          82.0,
+          1859.0
+        ],
+        "score": 0.98,
+        "text": "Rationing is another means of restricting demand-but"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1856.0,
+          748.0,
+          1856.0,
+          748.0,
+          1891.0,
+          82.0,
+          1891.0
+        ],
+        "score": 0.973,
+        "text": "this inevitably leads to an informal or underground market"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1889.0,
+          728.0,
+          1889.0,
+          728.0,
+          1923.0,
+          81.0,
+          1923.0
+        ],
+        "score": 0.978,
+        "text": "for the products involvcd,with consumers then having to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          80.0,
+          1922.0,
+          708.0,
+          1922.0,
+          708.0,
+          1955.0,
+          80.0,
+          1955.0
+        ],
+        "score": 0.982,
+        "text": "pay inflated prices well above the maximum price. Such"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          109.0,
+          691.0,
+          717.0,
+          691.0,
+          717.0,
+          724.0,
+          109.0,
+          724.0
+        ],
+        "score": 0.976,
+        "text": "maximum price:a price that is fixed; the market price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          109.0,
+          721.0,
+          701.0,
+          721.0,
+          701.0,
+          755.0,
+          109.0,
+          755.0
+        ],
+        "score": 0.98,
+        "text": "must not exceed this price; sometimes called a price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          108.0,
+          748.0,
+          197.0,
+          748.0,
+          197.0,
+          787.0,
+          108.0,
+          787.0
+        ],
+        "score": 0.998,
+        "text": "ceiling."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1303.0,
+          702.0,
+          1303.0,
+          702.0,
+          1339.0,
+          82.0,
+          1339.0
+        ],
+        "score": 0.973,
+        "text": "Suppose the government passes legislation to impose a"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1336.0,
+          736.0,
+          1336.0,
+          736.0,
+          1370.0,
+          81.0,
+          1370.0
+        ],
+        "score": 0.976,
+        "text": "maximum price for cooking oil.A problem arises because"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1366.0,
+          754.0,
+          1366.0,
+          754.0,
+          1403.0,
+          81.0,
+          1403.0
+        ],
+        "score": 0.987,
+        "text": "if prices are forced down,producers of cooking oil are only"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1398.0,
+          274.0,
+          1398.0,
+          274.0,
+          1435.0,
+          82.0,
+          1435.0
+        ],
+        "score": 0.981,
+        "text": "willing to supply"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          309.0,
+          1398.0,
+          722.0,
+          1398.0,
+          722.0,
+          1435.0,
+          309.0,
+          1435.0
+        ],
+        "score": 0.976,
+        "text": ",leading to a shortage in the market."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1431.0,
+          657.0,
+          1431.0,
+          657.0,
+          1465.0,
+          82.0,
+          1465.0
+        ],
+        "score": 0.97,
+        "text": "Figure 13.7 indicates that at the maximum price of"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          688.0,
+          1431.0,
+          698.0,
+          1431.0,
+          698.0,
+          1465.0,
+          688.0,
+          1465.0
+        ],
+        "score": 0.956,
+        "text": "，"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          80.0,
+          1462.0,
+          739.0,
+          1462.0,
+          739.0,
+          1498.0,
+          80.0,
+          1498.0
+        ],
+        "score": 0.992,
+        "text": "production is not suficient to satisfy everyone who wishes"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1494.0,
+          730.0,
+          1494.0,
+          730.0,
+          1530.0,
+          81.0,
+          1530.0
+        ],
+        "score": 0.988,
+        "text": "to buy the product. This is because the lower price makes"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1526.0,
+          448.0,
+          1526.0,
+          448.0,
+          1560.0,
+          82.0,
+          1560.0
+        ],
+        "score": 0.979,
+        "text": "cooking oil more affordable and"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          483.0,
+          1526.0,
+          690.0,
+          1526.0,
+          690.0,
+          1560.0,
+          483.0,
+          1560.0
+        ],
+        "score": 0.966,
+        "text": "is now demanded."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1557.0,
+          419.0,
+          1557.0,
+          419.0,
+          1594.0,
+          81.0,
+          1594.0
+        ],
+        "score": 0.995,
+        "text": "Some consumers who bought"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          474.0,
+          1557.0,
+          705.0,
+          1557.0,
+          705.0,
+          1594.0,
+          474.0,
+          1594.0
+        ],
+        "score": 0.979,
+        "text": "of cooking oil when"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1591.0,
+          701.0,
+          1591.0,
+          701.0,
+          1624.0,
+          81.0,
+          1624.0
+        ],
+        "score": 0.977,
+        "text": "its price was higher are now better off due to the lower"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          1624.0,
+          698.0,
+          1624.0,
+          698.0,
+          1655.0,
+          82.0,
+          1655.0
+        ],
+        "score": 0.979,
+        "text": "price; others are not,since the product is not available."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          80.0,
+          1651.0,
+          408.0,
+          1651.0,
+          408.0,
+          1690.0,
+          80.0,
+          1690.0
+        ],
+        "score": 0.997,
+        "text": "The extent of the shortage is"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          443.0,
+          1651.0,
+          514.0,
+          1651.0,
+          514.0,
+          1690.0,
+          443.0,
+          1690.0
+        ],
+        "score": 1.0,
+        "text": "minus"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          550.0,
+          1651.0,
+          719.0,
+          1651.0,
+          719.0,
+          1690.0,
+          550.0,
+          1690.0
+        ],
+        "score": 0.983,
+        "text": "in Figure 13.7."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1685.0,
+          744.0,
+          1685.0,
+          744.0,
+          1721.0,
+          81.0,
+          1721.0
+        ],
+        "score": 0.987,
+        "text": "Consequently,as the price cannot rise, the available supply"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          1716.0,
+          743.0,
+          1716.0,
+          743.0,
+          1754.0,
+          81.0,
+          1754.0
+        ],
+        "score": 0.986,
+        "text": "has to be allocated in some other way. The most likely way"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          79.0,
+          1748.0,
+          737.0,
+          1748.0,
+          737.0,
+          1785.0,
+          79.0,
+          1785.0
+        ],
+        "score": 0.979,
+        "text": "is by means of queuing,a common form of control in the"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          80.0,
+          1780.0,
+          747.0,
+          1780.0,
+          747.0,
+          1817.0,
+          80.0,
+          1817.0
+        ],
+        "score": 0.994,
+        "text": "former planned economies of Central and Eastern Europe."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          358.0,
+          728.0,
+          358.0,
+          728.0,
+          396.0,
+          81.0,
+          396.0
+        ],
+        "score": 0.967,
+        "text": "Market failure can occur where the price of a good in the"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          391.0,
+          722.0,
+          391.0,
+          722.0,
+          428.0,
+          82.0,
+          428.0
+        ],
+        "score": 0.987,
+        "text": "free market is too high.This can prompt the government"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          82.0,
+          426.0,
+          658.0,
+          426.0,
+          658.0,
+          459.0,
+          82.0,
+          459.0
+        ],
+        "score": 0.982,
+        "text": "to pass legislation to impose a maximum pricc on a"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          80.0,
+          455.0,
+          753.0,
+          455.0,
+          753.0,
+          493.0,
+          80.0,
+          493.0
+        ],
+        "score": 0.984,
+        "text": "particular good or service. This is seen as a way of assisting"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          487.0,
+          718.0,
+          487.0,
+          718.0,
+          523.0,
+          81.0,
+          523.0
+        ],
+        "score": 0.993,
+        "text": "families on low incomes,reducing inequalities in income"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          519.0,
+          714.0,
+          519.0,
+          714.0,
+          556.0,
+          81.0,
+          556.0
+        ],
+        "score": 0.991,
+        "text": "or in recognition that the wider benefits of consuming a"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          81.0,
+          554.0,
+          579.0,
+          554.0,
+          579.0,
+          585.0,
+          81.0,
+          585.0
+        ],
+        "score": 0.974,
+        "text": "particular product are not fully appreciated."
+      }
+    ],
+    "page_info": {
+      "page_no": 0,
+      "width": 1700,
+      "height": 2200
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "category_id": 1,
+        "poly": [
+          942,
+          496,
+          1614,
+          496,
+          1614,
+          818,
+          942,
+          818
+        ],
+        "score": 0.978
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          210,
+          1075,
+          853,
+          1075,
+          853,
+          1332,
+          210,
+          1332
+        ],
+        "score": 0.978
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          235,
+          642,
+          843,
+          642,
+          843,
+          919,
+          235,
+          919
+        ],
+        "score": 0.975
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          941,
+          1657,
+          1613,
+          1657,
+          1613,
+          1818,
+          941,
+          1818
+        ],
+        "score": 0.974
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          211,
+          1342,
+          848,
+          1342,
+          848,
+          1633,
+          211,
+          1633
+        ],
+        "score": 0.964
+      },
+      {
+        "category_id": 3,
+        "poly": [
+          991,
+          1096,
+          1558,
+          1096,
+          1558,
+          1566,
+          991,
+          1566
+        ],
+        "score": 0.963
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          966,
+          921,
+          1588,
+          921,
+          1588,
+          1045,
+          966,
+          1045
+        ],
+        "score": 0.96
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          210,
+          981,
+          751,
+          981,
+          751,
+          1062,
+          210,
+          1062
+        ],
+        "score": 0.955
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          235,
+          1737,
+          840,
+          1737,
+          840,
+          1830,
+          235,
+          1830
+        ],
+        "score": 0.952
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          234,
+          308,
+          834,
+          308,
+          834,
+          402,
+          234,
+          402
+        ],
+        "score": 0.946
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          235,
+          420,
+          840,
+          420,
+          840,
+          515,
+          235,
+          515
+        ],
+        "score": 0.913
+      },
+      {
+        "category_id": 4,
+        "poly": [
+          944,
+          1573,
+          1457,
+          1573,
+          1457,
+          1605,
+          944,
+          1605
+        ],
+        "score": 0.906
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          237,
+          584,
+          541,
+          584,
+          541,
+          620,
+          237,
+          620
+        ],
+        "score": 0.876
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          237,
+          1679,
+          395,
+          1679,
+          395,
+          1713,
+          237,
+          1713
+        ],
+        "score": 0.857
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          236,
+          251,
+          429,
+          251,
+          429,
+          284,
+          236,
+          284
+        ],
+        "score": 0.854
+      },
+      {
+        "category_id": 2,
+        "poly": [
+          260,
+          126,
+          1267,
+          126,
+          1267,
+          160,
+          260,
+          160
+        ],
+        "score": 0.849
+      },
+      {
+        "category_id": 2,
+        "poly": [
+          212,
+          2089,
+          300,
+          2089,
+          300,
+          2137,
+          212,
+          2137
+        ],
+        "score": 0.843
+      },
+      {
+        "category_id": 0,
+        "poly": [
+          969,
+          864,
+          1020,
+          864,
+          1020,
+          895,
+          969,
+          895
+        ],
+        "score": 0.763
+      },
+      {
+        "category_id": 4,
+        "poly": [
+          940,
+          228,
+          1609,
+          228,
+          1609,
+          486,
+          940,
+          486
+        ],
+        "score": 0.653
+      },
+      {
+        "category_id": 1,
+        "poly": [
+          940,
+          228,
+          1609,
+          228,
+          1609,
+          486,
+          940,
+          486
+        ],
+        "score": 0.523
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          1478,
+          294,
+          1506,
+          294,
+          1506,
+          328,
+          1478,
+          328
+        ],
+        "score": 0.86,
+        "latex": "\\mathrm { \\bf P } _ { 1 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          972,
+          358,
+          1024,
+          358,
+          1024,
+          392,
+          972,
+          392
+        ],
+        "score": 0.83,
+        "latex": "\\mathrm { O Q } _ { 2 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          1173,
+          326,
+          1225,
+          326,
+          1225,
+          361,
+          1173,
+          361
+        ],
+        "score": 0.83,
+        "latex": "\\mathrm { O Q } _ { 1 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          1471,
+          358,
+          1502,
+          358,
+          1502,
+          392,
+          1471,
+          392
+        ],
+        "score": 0.65,
+        "latex": "\\mathrm { Q } _ { 1 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          1367,
+          358,
+          1399,
+          358,
+          1399,
+          392,
+          1367,
+          392
+        ],
+        "score": 0.51,
+        "latex": "\\mathbf { Q } _ { 2 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          1367,
+          358,
+          1502,
+          358,
+          1502,
+          393,
+          1367,
+          393
+        ],
+        "score": 0.43,
+        "latex": "\\mathrm { Q } _ { 2 } \\mathrm { m i n u s } \\mathrm { Q } _ { 1 }"
+      },
+      {
+        "category_id": 13,
+        "poly": [
+          1311,
+          391,
+          1366,
+          391,
+          1366,
+          421,
+          1311,
+          421
+        ],
+        "score": 0.32,
+        "latex": "\\mathrm { Q } \\mathrm { _ { l \\mathrm { - } } }"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1388.0,
+          1172.0,
+          1416.0,
+          1172.0,
+          1416.0,
+          1205.0,
+          1388.0,
+          1205.0
+        ],
+        "score": 0.95,
+        "text": "S"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          988.0,
+          1230.0,
+          1070.0,
+          1230.0,
+          1070.0,
+          1350.0,
+          988.0,
+          1350.0
+        ],
+        "score": 1.0,
+        "text": ""
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1361.0,
+          1259.0,
+          1544.0,
+          1259.0,
+          1544.0,
+          1296.0,
+          1361.0,
+          1296.0
+        ],
+        "score": 0.994,
+        "text": "Minimum price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1041.0,
+          1316.0,
+          1065.0,
+          1316.0,
+          1065.0,
+          1344.0,
+          1041.0,
+          1344.0
+        ],
+        "score": 0.985,
+        "text": "P"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1153.0,
+          1441.0,
+          1330.0,
+          1441.0,
+          1330.0,
+          1485.0,
+          1153.0,
+          1485.0
+        ],
+        "score": 0.966,
+        "text": "Excess supply!"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1038.0,
+          1491.0,
+          1064.0,
+          1491.0,
+          1064.0,
+          1525.0,
+          1038.0,
+          1525.0
+        ],
+        "score": 0.998,
+        "text": "0"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1138.0,
+          1490.0,
+          1183.0,
+          1490.0,
+          1183.0,
+          1530.0,
+          1138.0,
+          1530.0
+        ],
+        "score": 0.791,
+        "text": "Q1"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1239.0,
+          1493.0,
+          1268.0,
+          1493.0,
+          1268.0,
+          1521.0,
+          1239.0,
+          1521.0
+        ],
+        "score": 0.996,
+        "text": "Q"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1257.0,
+          1529.0,
+          1368.0,
+          1529.0,
+          1368.0,
+          1572.0,
+          1257.0,
+          1572.0
+        ],
+        "score": 1.0,
+        "text": "Quantity"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1310.25,
+          1494.5,
+          1346.25,
+          1494.5,
+          1346.25,
+          1527.5,
+          1310.25,
+          1527.5
+        ],
+        "score": 0.808,
+        "text": "Q2"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          236.0,
+          309.0,
+          831.0,
+          309.0,
+          831.0,
+          340.0,
+          236.0,
+          340.0
+        ],
+        "score": 0.98,
+        "text": "be argued that maximum fares promote competition"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          236.0,
+          339.0,
+          816.0,
+          339.0,
+          816.0,
+          370.0,
+          236.0,
+          370.0
+        ],
+        "score": 0.971,
+        "text": "with Uber,which has the largest number of vehicles"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          235.0,
+          370.0,
+          806.0,
+          370.0,
+          806.0,
+          400.0,
+          235.0,
+          400.0
+        ],
+        "score": 0.965,
+        "text": "anywhere on the streets and avenues of New York."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          1570.0,
+          1459.0,
+          1570.0,
+          1459.0,
+          1607.0,
+          940.0,
+          1607.0
+        ],
+        "score": 0.976,
+        "text": "Figure 13.9: Effects of minimum price control"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          233.0,
+          1675.0,
+          400.0,
+          1675.0,
+          400.0,
+          1717.0,
+          233.0,
+          1717.0
+        ],
+        "score": 0.996,
+        "text": "KEYTERM"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          233.0,
+          247.0,
+          433.0,
+          247.0,
+          433.0,
+          289.0,
+          233.0,
+          289.0
+        ],
+        "score": 0.996,
+        "text": "CONTINUED"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          202.0,
+          2081.0,
+          308.0,
+          2081.0,
+          308.0,
+          2144.0,
+          202.0,
+          2144.0
+        ],
+        "score": 0.934,
+        "text": "124 >"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          964.0,
+          859.0,
+          1025.0,
+          859.0,
+          1025.0,
+          900.0,
+          964.0,
+          900.0
+        ],
+        "score": 0.974,
+        "text": "TIP"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          967.0,
+          921.0,
+          1527.0,
+          921.0,
+          1527.0,
+          952.0,
+          967.0,
+          952.0
+        ],
+        "score": 0.975,
+        "text": "Inyouranswers,remember that a maximum price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          967.0,
+          949.0,
+          1588.0,
+          949.0,
+          1588.0,
+          983.0,
+          967.0,
+          983.0
+        ],
+        "score": 0.983,
+        "text": "must always be fixed below the equilibrium price to be"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          967.0,
+          980.0,
+          1560.0,
+          980.0,
+          1560.0,
+          1014.0,
+          967.0,
+          1014.0
+        ],
+        "score": 0.983,
+        "text": "effective;and a minimum price must always be fixed"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          967.0,
+          1011.0,
+          1290.0,
+          1011.0,
+          1290.0,
+          1046.0,
+          967.0,
+          1046.0
+        ],
+        "score": 0.995,
+        "text": "above the equilibrium price."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          236.0,
+          1737.0,
+          841.0,
+          1737.0,
+          841.0,
+          1771.0,
+          236.0,
+          1771.0
+        ],
+        "score": 0.979,
+        "text": "minimum price:a price that is fixed; the market price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          236.0,
+          1767.0,
+          794.0,
+          1767.0,
+          794.0,
+          1801.0,
+          236.0,
+          1801.0
+        ],
+        "score": 0.969,
+        "text": "must not go below this price; sometimes called a"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          233.0,
+          1797.0,
+          367.0,
+          1797.0,
+          367.0,
+          1831.0,
+          233.0,
+          1831.0
+        ],
+        "score": 0.969,
+        "text": "price floor."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          239.0,
+          425.0,
+          254.0,
+          425.0,
+          254.0,
+          446.0,
+          239.0,
+          446.0
+        ],
+        "score": 0.997,
+        "text": "1"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          292.0,
+          420.0,
+          840.0,
+          420.0,
+          840.0,
+          451.0,
+          292.0,
+          451.0
+        ],
+        "score": 0.973,
+        "text": "Discuss the case for maximum fares for taxi rides"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          291.0,
+          451.0,
+          828.0,
+          451.0,
+          828.0,
+          482.0,
+          291.0,
+          482.0
+        ],
+        "score": 0.958,
+        "text": "in cities such as New York or another city that is"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          290.0,
+          481.0,
+          459.0,
+          481.0,
+          459.0,
+          516.0,
+          290.0,
+          516.0
+        ],
+        "score": 0.996,
+        "text": "known to you."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          208.0,
+          1072.0,
+          849.0,
+          1072.0,
+          849.0,
+          1110.0,
+          208.0,
+          1110.0
+        ],
+        "score": 0.996,
+        "text": "There are different situations where the government may"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          208.0,
+          1106.0,
+          820.0,
+          1106.0,
+          820.0,
+          1139.0,
+          208.0,
+          1139.0
+        ],
+        "score": 0.974,
+        "text": "find it necessary to impose minimum price control in a"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          208.0,
+          1139.0,
+          831.0,
+          1139.0,
+          831.0,
+          1169.0,
+          208.0,
+          1169.0
+        ],
+        "score": 0.954,
+        "text": "market.The minimum price acts as a price floor.These"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          208.0,
+          1173.0,
+          845.0,
+          1173.0,
+          845.0,
+          1201.0,
+          208.0,
+          1201.0
+        ],
+        "score": 0.962,
+        "text": "cases are not as common as those where maximum price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          208.0,
+          1203.0,
+          819.0,
+          1203.0,
+          819.0,
+          1233.0,
+          208.0,
+          1233.0
+        ],
+        "score": 0.969,
+        "text": "control is imposed.Controls are only valid in markets"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          210.0,
+          1235.0,
+          765.0,
+          1235.0,
+          765.0,
+          1266.0,
+          210.0,
+          1266.0
+        ],
+        "score": 0.97,
+        "text": "where the minimum price is set above the normal"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          209.0,
+          1267.0,
+          855.0,
+          1267.0,
+          855.0,
+          1298.0,
+          209.0,
+          1298.0
+        ],
+        "score": 0.991,
+        "text": "equilibrium price.Governments use legislation to enforce"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          210.0,
+          1301.0,
+          445.0,
+          1301.0,
+          445.0,
+          1330.0,
+          210.0,
+          1330.0
+        ],
+        "score": 0.981,
+        "text": "minimum prices for:"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          233.0,
+          638.0,
+          834.0,
+          638.0,
+          834.0,
+          675.0,
+          233.0,
+          675.0
+        ],
+        "score": 0.995,
+        "text": "The role of government and the issues of equality"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          235.0,
+          671.0,
+          765.0,
+          671.0,
+          765.0,
+          705.0,
+          235.0,
+          705.0
+        ],
+        "score": 0.987,
+        "text": "and equity: Maximum prices interfere with the"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          233.0,
+          702.0,
+          811.0,
+          702.0,
+          811.0,
+          736.0,
+          233.0,
+          736.0
+        ],
+        "score": 0.997,
+        "text": "unregulated market mechanism largely for reasons"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          233.0,
+          731.0,
+          785.0,
+          731.0,
+          785.0,
+          766.0,
+          233.0,
+          766.0
+        ],
+        "score": 0.986,
+        "text": "of social equity. The prices of essential items are"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          232.0,
+          762.0,
+          813.0,
+          762.0,
+          813.0,
+          795.0,
+          232.0,
+          795.0
+        ],
+        "score": 0.993,
+        "text": "capped to help those who are on low incomes and"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          232.0,
+          794.0,
+          847.0,
+          794.0,
+          847.0,
+          826.0,
+          232.0,
+          826.0
+        ],
+        "score": 0.997,
+        "text": "this goes some way towards a more equal distribution"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          233.0,
+          823.0,
+          793.0,
+          823.0,
+          793.0,
+          856.0,
+          233.0,
+          856.0
+        ],
+        "score": 0.976,
+        "text": "of income. The trade-off is that the free market is"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          232.0,
+          853.0,
+          792.0,
+          853.0,
+          792.0,
+          887.0,
+          232.0,
+          887.0
+        ],
+        "score": 0.994,
+        "text": "distorted and may not bring the full benefits that"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          232.0,
+          886.0,
+          465.0,
+          886.0,
+          465.0,
+          919.0,
+          232.0,
+          919.0
+        ],
+        "score": 0.995,
+        "text": "might be expected."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          206.0,
+          973.0,
+          757.0,
+          973.0,
+          757.0,
+          1026.0,
+          206.0,
+          1026.0
+        ],
+        "score": 0.991,
+        "text": "Why governments may impose a"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          208.0,
+          1020.0,
+          589.0,
+          1020.0,
+          589.0,
+          1063.0,
+          208.0,
+          1063.0
+        ],
+        "score": 0.996,
+        "text": "minimum price control"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          234.0,
+          581.0,
+          545.0,
+          581.0,
+          545.0,
+          622.0,
+          234.0,
+          622.0
+        ],
+        "score": 0.967,
+        "text": "KEY CONCEPT LINK"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          271.0,
+          119.0,
+          1270.0,
+          119.0,
+          1270.0,
+          165.0,
+          271.0,
+          165.0
+        ],
+        "score": 0.981,
+        "text": "CAMBRIDGE INTERNATIONAL AS & A LEVEL ECONOMICS: COURSEBOOK"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          228.0,
+          1547.0,
+          228.0,
+          1547.0,
+          264.0,
+          940.0,
+          264.0
+        ],
+        "score": 0.981,
+        "text": "Figure 13.9 shows that at the minimum price, suppliers"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          262.0,
+          1576.0,
+          262.0,
+          1576.0,
+          293.0,
+          940.0,
+          293.0
+        ],
+        "score": 0.974,
+        "text": "are willing to supply considerably more products than are"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          292.0,
+          1477.0,
+          292.0,
+          1477.0,
+          326.0,
+          940.0,
+          326.0
+        ],
+        "score": 0.98,
+        "text": "demanded by consumers.The minimum price of"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1507.0,
+          292.0,
+          1597.0,
+          292.0,
+          1597.0,
+          326.0,
+          1507.0,
+          326.0
+        ],
+        "score": 1.0,
+        "text": "reduces"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          941.0,
+          325.0,
+          1172.0,
+          325.0,
+          1172.0,
+          360.0,
+          941.0,
+          360.0
+        ],
+        "score": 0.982,
+        "text": "demand from OQ to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1226.0,
+          325.0,
+          1594.0,
+          325.0,
+          1594.0,
+          360.0,
+          1226.0,
+          360.0
+        ],
+        "score": 0.987,
+        "text": "It also increases supply from OQ"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          939.0,
+          358.0,
+          971.0,
+          358.0,
+          971.0,
+          392.0,
+          939.0,
+          392.0
+        ],
+        "score": 0.983,
+        "text": "to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1025.0,
+          358.0,
+          1366.0,
+          358.0,
+          1366.0,
+          392.0,
+          1025.0,
+          392.0
+        ],
+        "score": 0.982,
+        "text": "resulting in an excess supply of"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1503.0,
+          358.0,
+          1609.0,
+          358.0,
+          1609.0,
+          392.0,
+          1503.0,
+          392.0
+        ],
+        "score": 0.955,
+        "text": ".As price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          390.0,
+          1310.0,
+          390.0,
+          1310.0,
+          421.0,
+          940.0,
+          421.0
+        ],
+        "score": 0.98,
+        "text": "cannot fall, supply is restricted to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1367.0,
+          390.0,
+          1592.0,
+          390.0,
+          1592.0,
+          421.0,
+          1367.0,
+          421.0
+        ],
+        "score": 0.989,
+        "text": "this is all consumers"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          939.0,
+          420.0,
+          1565.0,
+          420.0,
+          1565.0,
+          454.0,
+          939.0,
+          454.0
+        ],
+        "score": 0.982,
+        "text": "can afford to buy.A lower quantity is traded than would"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          938.0,
+          452.0,
+          1367.0,
+          452.0,
+          1367.0,
+          488.0,
+          938.0,
+          488.0
+        ],
+        "score": 0.977,
+        "text": "have occurred at the cquilibrium price."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          228.0,
+          1547.0,
+          228.0,
+          1547.0,
+          264.0,
+          940.0,
+          264.0
+        ],
+        "score": 0.981,
+        "text": "Figure 13.9 shows that at the minimum price, suppliers"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          262.0,
+          1576.0,
+          262.0,
+          1576.0,
+          293.0,
+          940.0,
+          293.0
+        ],
+        "score": 0.973,
+        "text": "are willing to supply considerably more products than are"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          292.0,
+          1477.0,
+          292.0,
+          1477.0,
+          326.0,
+          940.0,
+          326.0
+        ],
+        "score": 0.972,
+        "text": "demanded by consumers.The minimum price of"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1507.0,
+          292.0,
+          1597.0,
+          292.0,
+          1597.0,
+          326.0,
+          1507.0,
+          326.0
+        ],
+        "score": 1.0,
+        "text": "reduces"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          941.0,
+          325.0,
+          1172.0,
+          325.0,
+          1172.0,
+          360.0,
+          941.0,
+          360.0
+        ],
+        "score": 0.982,
+        "text": "demand from OQ to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1226.0,
+          325.0,
+          1594.0,
+          325.0,
+          1594.0,
+          360.0,
+          1226.0,
+          360.0
+        ],
+        "score": 0.987,
+        "text": "It also increases supply from OQ"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          939.0,
+          358.0,
+          971.0,
+          358.0,
+          971.0,
+          392.0,
+          939.0,
+          392.0
+        ],
+        "score": 0.983,
+        "text": "to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1025.0,
+          358.0,
+          1366.0,
+          358.0,
+          1366.0,
+          392.0,
+          1025.0,
+          392.0
+        ],
+        "score": 0.982,
+        "text": "resulting in an excess supply of"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1503.0,
+          358.0,
+          1609.0,
+          358.0,
+          1609.0,
+          392.0,
+          1503.0,
+          392.0
+        ],
+        "score": 0.955,
+        "text": ".As price"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          390.0,
+          1310.0,
+          390.0,
+          1310.0,
+          421.0,
+          940.0,
+          421.0
+        ],
+        "score": 0.98,
+        "text": "cannot fall, supply is restricted to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          1367.0,
+          390.0,
+          1592.0,
+          390.0,
+          1592.0,
+          421.0,
+          1367.0,
+          421.0
+        ],
+        "score": 0.989,
+        "text": "this is all consumers"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          939.0,
+          420.0,
+          1565.0,
+          420.0,
+          1565.0,
+          454.0,
+          939.0,
+          454.0
+        ],
+        "score": 0.982,
+        "text": "can afford to buy.A lower quantity is traded than would"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          938.0,
+          452.0,
+          1367.0,
+          452.0,
+          1367.0,
+          488.0,
+          938.0,
+          488.0
+        ],
+        "score": 0.977,
+        "text": "have occurred at the cquilibrium price."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          496.0,
+          1600.0,
+          496.0,
+          1600.0,
+          529.0,
+          940.0,
+          529.0
+        ],
+        "score": 0.977,
+        "text": "It is also the case that producers are likely to be inefficient;"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          941.0,
+          529.0,
+          1573.0,
+          529.0,
+          1573.0,
+          560.0,
+          941.0,
+          560.0
+        ],
+        "score": 0.976,
+        "text": "firms with high costs have little incentive to reduce costs"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          561.0,
+          1575.0,
+          561.0,
+          1575.0,
+          591.0,
+          940.0,
+          591.0
+        ],
+        "score": 0.953,
+        "text": "since the high minimum price protects them from lower-"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          939.0,
+          594.0,
+          1616.0,
+          594.0,
+          1616.0,
+          624.0,
+          939.0,
+          624.0
+        ],
+        "score": 0.978,
+        "text": "cost competitors.As with maximum price control, there is a"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          942.0,
+          625.0,
+          1600.0,
+          625.0,
+          1600.0,
+          656.0,
+          942.0,
+          656.0
+        ],
+        "score": 0.967,
+        "text": "danger thatan informal market will develop,especially for"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          939.0,
+          658.0,
+          1602.0,
+          658.0,
+          1602.0,
+          686.0,
+          939.0,
+          686.0
+        ],
+        "score": 0.97,
+        "text": "products like importedcigarettes.Thehigh rateof indirect"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          942.0,
+          691.0,
+          1600.0,
+          691.0,
+          1600.0,
+          719.0,
+          942.0,
+          719.0
+        ],
+        "score": 0.978,
+        "text": "taxationand high minimumpricemean theseproductsarc"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          941.0,
+          721.0,
+          1604.0,
+          721.0,
+          1604.0,
+          752.0,
+          941.0,
+          752.0
+        ],
+        "score": 0.987,
+        "text": "attractive for non-market trading.Consumers will bc morc"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          942.0,
+          753.0,
+          1606.0,
+          753.0,
+          1606.0,
+          784.0,
+          942.0,
+          784.0
+        ],
+        "score": 0.959,
+        "text": "thanhappy to buy from dealers offering these goods at less"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          941.0,
+          784.0,
+          1332.0,
+          784.0,
+          1332.0,
+          817.0,
+          941.0,
+          817.0
+        ],
+        "score": 0.99,
+        "text": "than the regulated minimum price."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          942.0,
+          1658.0,
+          1512.0,
+          1658.0,
+          1512.0,
+          1687.0,
+          942.0,
+          1687.0
+        ],
+        "score": 0.976,
+        "text": "Theposition in agricultural marketsis different.A"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          940.0,
+          1690.0,
+          1614.0,
+          1690.0,
+          1614.0,
+          1720.0,
+          940.0,
+          1720.0
+        ],
+        "score": 0.959,
+        "text": "minimum price tends to be set ata level that should provide"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          939.0,
+          1721.0,
+          1607.0,
+          1721.0,
+          1607.0,
+          1755.0,
+          939.0,
+          1755.0
+        ],
+        "score": 0.978,
+        "text": "a living income for producers.Where there is excess supply,"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          938.0,
+          1753.0,
+          1610.0,
+          1753.0,
+          1610.0,
+          1788.0,
+          938.0,
+          1788.0
+        ],
+        "score": 0.982,
+        "text": "it is expected that the government agency will purchase any"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          941.0,
+          1787.0,
+          1267.0,
+          1787.0,
+          1267.0,
+          1818.0,
+          941.0,
+          1818.0
+        ],
+        "score": 0.983,
+        "text": "excess at the minimum price."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          214.0,
+          1352.0,
+          227.0,
+          1352.0,
+          227.0,
+          1364.0,
+          214.0,
+          1364.0
+        ],
+        "score": 0.874,
+        "text": "."
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          265.0,
+          1343.0,
+          800.0,
+          1343.0,
+          800.0,
+          1374.0,
+          265.0,
+          1374.0
+        ],
+        "score": 0.965,
+        "text": "demerit goods such as high-sugar sports drinks"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          264.0,
+          1387.0,
+          839.0,
+          1387.0,
+          839.0,
+          1417.0,
+          264.0,
+          1417.0
+        ],
+        "score": 0.982,
+        "text": "agricultural products,particularly in middle and in"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          265.0,
+          1418.0,
+          524.0,
+          1418.0,
+          524.0,
+          1450.0,
+          265.0,
+          1450.0
+        ],
+        "score": 0.996,
+        "text": "high-income countries"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          264.0,
+          1462.0,
+          848.0,
+          1462.0,
+          848.0,
+          1495.0,
+          264.0,
+          1495.0
+        ],
+        "score": 0.98,
+        "text": "wages in certain occupations,usually low skilled, to"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          265.0,
+          1494.0,
+          754.0,
+          1494.0,
+          754.0,
+          1528.0,
+          265.0,
+          1528.0
+        ],
+        "score": 0.989,
+        "text": "avoid employers exploiting their employees"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          266.0,
+          1539.0,
+          765.0,
+          1539.0,
+          765.0,
+          1570.0,
+          266.0,
+          1570.0
+        ],
+        "score": 0.969,
+        "text": "certain types of imported goods where close"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          265.0,
+          1570.0,
+          764.0,
+          1570.0,
+          764.0,
+          1603.0,
+          265.0,
+          1603.0
+        ],
+        "score": 0.988,
+        "text": "substitutes produced by domestic producers"
+      },
+      {
+        "category_id": 15,
+        "poly": [
+          265.0,
+          1604.0,
+          416.0,
+          1604.0,
+          416.0,
+          1630.0,
+          265.0,
+          1630.0
+        ],
+        "score": 0.999,
+        "text": "areavailable."
+      }
+    ],
+    "page_info": {
+      "page_no": 1,
+      "width": 1700,
+      "height": 2200
+    }
+  }
+]

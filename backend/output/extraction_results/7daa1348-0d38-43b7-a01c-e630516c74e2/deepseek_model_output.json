@@ -1,0 +1,893 @@
+[
+  {
+    "layout_dets": [
+      {
+        "type": "title",
+        "poly": [
+          298.0,
+          94.0,
+          698.0,
+          94.0,
+          698.0,
+          112.0,
+          298.0,
+          112.0
+        ],
+        "score": 1.0,
+        "text": "# IG 4.6 & AS 4.4 Economic Growth"
+      },
+      {
+        "type": "title",
+        "poly": [
+          147.0,
+          160.0,
+          735.0,
+          160.0,
+          735.0,
+          172.0,
+          147.0,
+          172.0
+        ],
+        "score": 1.0,
+        "text": "# What Do the Three Sections of the Keynesian LRAS Curve Show?"
+      },
+      {
+        "type": "text",
+        "poly": [
+          149.0,
+          180.0,
+          525.0,
+          180.0,
+          525.0,
+          192.0,
+          149.0,
+          192.0
+        ],
+        "score": 1.0,
+        "text": "Let's break this down clearly and concisely."
+      },
+      {
+        "type": "title",
+        "poly": [
+          149.0,
+          217.0,
+          596.0,
+          217.0,
+          596.0,
+          230.0,
+          149.0,
+          230.0
+        ],
+        "score": 1.0,
+        "text": "# 1. Definition: What is the Keynesian LRAS Curve?"
+      },
+      {
+        "type": "text",
+        "poly": [
+          147.0,
+          236.0,
+          850.0,
+          236.0,
+          850.0,
+          305.0,
+          147.0,
+          305.0
+        ],
+        "score": 1.0,
+        "text": "The **Keynesian** **Long-Run** **Aggregate** **Supply** **(LRAS)** **curve** is an alternative to the classical view (which assumes the economy always returns to full employment). Instead, it suggests that in the long run, an economy may **not** **automatically** **reach** **full** **employment** due to insufficient aggregate demand."
+      },
+      {
+        "type": "text",
+        "poly": [
+          147.0,
+          328.0,
+          850.0,
+          328.0,
+          850.0,
+          360.0,
+          147.0,
+          360.0
+        ],
+        "score": 1.0,
+        "text": "The Keynesian LRAS curve has **three** **distinct** **sections,** each representing a different state of the economy:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          431.0,
+          378.0,
+          740.0,
+          378.0,
+          740.0,
+          393.0,
+          431.0,
+          393.0
+        ],
+        "score": 1.0,
+        "text": "**Long-run aggregate supply (LRAS) -**"
+      },
+      {
+        "type": "text",
+        "poly": [
+          431.0,
+          401.0,
+          618.0,
+          401.0,
+          618.0,
+          414.0,
+          431.0,
+          414.0
+        ],
+        "score": 1.0,
+        "text": "**The Keynesian Model**"
+      },
+      {
+        "type": "image",
+        "poly": [
+          462.0,
+          428.0,
+          768.0,
+          428.0,
+          768.0,
+          592.0,
+          462.0,
+          592.0
+        ],
+        "score": 1.0,
+        "image_path": "images/4a3a18bfc6ad4cbca4924075d5b39b18.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          147.0,
+          606.0,
+          850.0,
+          606.0,
+          850.0,
+          638.0,
+          147.0,
+          638.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure: The Keynesian LRAS curve with three ranges (Source: CIE AS Economics Diagrams)</center>"
+      },
+      {
+        "type": "table_caption",
+        "poly": [
+          147.0,
+          661.0,
+          468.0,
+          661.0,
+          468.0,
+          674.0,
+          147.0,
+          674.0
+        ],
+        "score": 1.0,
+        "text": "2. Explanation: The Three Sections"
+      },
+      {
+        "type": "table",
+        "poly": [
+          128.0,
+          675.0,
+          880.0,
+          675.0,
+          880.0,
+          900.0,
+          128.0,
+          900.0
+        ],
+        "score": 1.0,
+        "html": "<table><tr><td>Section</td><td>Range</td><td>What It Shows</td><td>Economic Conditions</td></tr><tr><td>1. Horizontal Range</td><td>From 0 to Y</td><td>Excess<br>capacity<br>&<br>unemploy<br>ment</td><td>The economy is in a deep recession or depression. There is high unemployment and idle resources (factories, machinery). Firms can increase output without raising prices because wages and input costs are \"sticky downward\" - they don't fall easily even when demand is low.</td></tr></table>"
+      }
+    ],
+    "page_info": {
+      "page_no": 0,
+      "width": 1191,
+      "height": 1684
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "type": "table",
+        "poly": [
+          128.0,
+          82.0,
+          880.0,
+          82.0,
+          880.0,
+          441.0,
+          128.0,
+          441.0
+        ],
+        "score": 1.0,
+        "html": "<table><tr><td>Section</td><td>Range</td><td>What It Shows</td><td>Economic Conditions</td></tr><tr><td>2. Upward-Sloping Range</td><td>From Y to Y1</td><td>Increasing pressure on resources</td><td>As output rises, resources become scarcer. Firms start to bid up wages and raw material prices to attract more inputs. This leads to rising costs and gradual inflation. Output can still increase, but only at the cost of higher price levels.</td></tr><tr><td>3. Vertical Range</td><td>At Y1</td><td>Full employment &amp;amp; maximum output</td><td>All resources are fully employed. The economy is at its potential output (also called Yfe). No further increase in real GDP is possible. Any increase in aggregate demand will only cause inflation, not more production.</td></tr></table>"
+      },
+      {
+        "type": "title",
+        "poly": [
+          147.0,
+          462.0,
+          360.0,
+          462.0,
+          360.0,
+          475.0,
+          147.0,
+          475.0
+        ],
+        "score": 1.0,
+        "text": "# 3. Real-World Example"
+      },
+      {
+        "type": "text",
+        "poly": [
+          178.0,
+          481.0,
+          850.0,
+          481.0,
+          850.0,
+          549.0,
+          178.0,
+          549.0
+        ],
+        "score": 1.0,
+        "text": "·Horizontal Range: Think of the UK during the 2008-09 financial crisis -factories closed, unemployment rose to 8%, yet prices didn't fall. The government could boost demand (e.g., through stimulus spending) to increase output without causing inflation."
+      },
+      {
+        "type": "text",
+        "poly": [
+          178.0,
+          555.0,
+          850.0,
+          555.0,
+          850.0,
+          605.0,
+          178.0,
+          605.0
+        ],
+        "score": 1.0,
+        "text": "·Upward-Sloping Range: The US economy in 2021-2022- as it recovered from the pandemic, output increased, but supply chain bottlenecks and labour shortages led to rising inflation (e.g.,+7% CPI)."
+      },
+      {
+        "type": "text",
+        "poly": [
+          178.0,
+          610.0,
+          850.0,
+          610.0,
+          850.0,
+          660.0,
+          178.0,
+          660.0
+        ],
+        "score": 1.0,
+        "text": "·Vertical Range: An economy like Singapore near full capacity - even with strong demand, it cannot produce more without importing more labour or investing in automation."
+      },
+      {
+        "type": "title",
+        "poly": [
+          147.0,
+          740.0,
+          663.0,
+          740.0,
+          663.0,
+          753.0,
+          147.0,
+          753.0
+        ],
+        "score": 1.0,
+        "text": "# Economic Growth: Definition, PPC, and AD-AS Diagrams"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          148.0,
+          777.0,
+          370.0,
+          777.0,
+          370.0,
+          789.0,
+          148.0,
+          789.0
+        ],
+        "score": 1.0,
+        "text": "## 1. Deconstruct & Define"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          148.0,
+          795.0,
+          245.0,
+          795.0,
+          245.0,
+          807.0,
+          148.0,
+          807.0
+        ],
+        "score": 1.0,
+        "text": "### Economic"
+      },
+      {
+        "type": "text",
+        "poly": [
+          147.0,
+          813.0,
+          850.0,
+          813.0,
+          850.0,
+          881.0,
+          147.0,
+          881.0
+        ],
+        "score": 1.0,
+        "text": "Economic growth is defined as an increase in an economy's real output over time. It is typically measured by the annual percentage change in real GDP **(Gross Domestic Product).** Real GDP adjusts for inflation, so it reflects the actual volume of goods and services produced."
+      },
+      {
+        "type": "text",
+        "poly": [
+          777.0,
+          795.0,
+          849.0,
+          795.0,
+          849.0,
+          807.0,
+          777.0,
+          807.0
+        ],
+        "score": 1.0,
+        "text": "**Growth**"
+      }
+    ],
+    "page_info": {
+      "page_no": 1,
+      "width": 1191,
+      "height": 1684
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "type": "text",
+        "poly": [
+          148.0,
+          86.0,
+          533.0,
+          86.0,
+          533.0,
+          102.0,
+          148.0,
+          102.0
+        ],
+        "score": 1.0,
+        "text": "There are two key types of economic growth:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          179.0,
+          104.0,
+          849.0,
+          104.0,
+          849.0,
+          157.0,
+          179.0,
+          157.0
+        ],
+        "score": 1.0,
+        "text": "Actual Economic Growth: An increase in real GDP due to better utilization of existing resources (e.g., moving from inside the PPC to the frontier)."
+      },
+      {
+        "type": "image",
+        "poly": [
+          460.0,
+          163.0,
+          748.0,
+          163.0,
+          748.0,
+          315.0,
+          460.0,
+          315.0
+        ],
+        "score": 1.0,
+        "image_path": "images/27b844daa8c54f72b3c2793f30aedc7a.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          632.0,
+          307.0,
+          744.0,
+          307.0,
+          744.0,
+          315.0,
+          632.0,
+          315.0
+        ],
+        "score": 1.0,
+        "text": "<center>Fig. 25.2: Actual economic growth </center>"
+      },
+      {
+        "type": "text",
+        "poly": [
+          179.0,
+          362.0,
+          849.0,
+          362.0,
+          849.0,
+          399.0,
+          179.0,
+          399.0
+        ],
+        "score": 1.0,
+        "text": "Potential Economic Growth: An increase in the economy's productive capacity, allowing it to produce more in the long run (e.g., an outward shift of the PPC or a"
+      },
+      {
+        "type": "text",
+        "poly": [
+          207.0,
+          400.0,
+          420.0,
+          400.0,
+          420.0,
+          433.0,
+          207.0,
+          433.0
+        ],
+        "score": 1.0,
+        "text": "rightward shift of LRAS)."
+      },
+      {
+        "type": "text",
+        "poly": [
+          440.0,
+          410.0,
+          630.0,
+          410.0,
+          630.0,
+          433.0,
+          440.0,
+          433.0
+        ],
+        "score": 1.0,
+        "text": "Potential economic growth means an increase in productive capacity. This can be shown on"
+      },
+      {
+        "type": "text",
+        "poly": [
+          440.0,
+          450.0,
+          630.0,
+          450.0,
+          630.0,
+          461.0,
+          440.0,
+          461.0
+        ],
+        "score": 1.0,
+        "text": "a production possibility curve as"
+      },
+      {
+        "type": "text",
+        "poly": [
+          460.0,
+          463.0,
+          630.0,
+          463.0,
+          630.0,
+          473.0,
+          460.0,
+          473.0
+        ],
+        "score": 1.0,
+        "text": "a shift of the ppc curve to the right"
+      },
+      {
+        "type": "text",
+        "poly": [
+          460.0,
+          476.0,
+          630.0,
+          476.0,
+          630.0,
+          525.0,
+          460.0,
+          525.0
+        ],
+        "score": 1.0,
+        "text": "This shows that the economy is capable of producing a greater quantity of consumer goods and capital goods"
+      },
+      {
+        "type": "text",
+        "poly": [
+          440.0,
+          529.0,
+          630.0,
+          529.0,
+          630.0,
+          551.0,
+          440.0,
+          551.0
+        ],
+        "score": 1.0,
+        "text": "on an AS- AD diagram as a shift of the AS"
+      },
+      {
+        "type": "text",
+        "poly": [
+          460.0,
+          555.0,
+          630.0,
+          555.0,
+          630.0,
+          565.0,
+          460.0,
+          565.0
+        ],
+        "score": 1.0,
+        "text": "This shows that an increase in"
+      },
+      {
+        "type": "text",
+        "poly": [
+          460.0,
+          568.0,
+          630.0,
+          568.0,
+          630.0,
+          578.0,
+          460.0,
+          578.0
+        ],
+        "score": 1.0,
+        "text": "aggregate supply causes an"
+      },
+      {
+        "type": "text",
+        "poly": [
+          460.0,
+          580.0,
+          630.0,
+          580.0,
+          630.0,
+          590.0,
+          460.0,
+          590.0
+        ],
+        "score": 1.0,
+        "text": "increase in productive capacity"
+      },
+      {
+        "type": "text",
+        "poly": [
+          475.0,
+          592.0,
+          620.0,
+          592.0,
+          620.0,
+          602.0,
+          475.0,
+          602.0
+        ],
+        "score": 1.0,
+        "text": "(potential economic growth)."
+      },
+      {
+        "type": "image",
+        "poly": [
+          661.0,
+          412.0,
+          830.0,
+          412.0,
+          830.0,
+          572.0,
+          661.0,
+          572.0
+        ],
+        "score": 1.0,
+        "image_path": "images/522330e0659f4f96a60698cd26ed5c73.png"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          148.0,
+          604.0,
+          280.0,
+          604.0,
+          280.0,
+          620.0,
+          148.0,
+          620.0
+        ],
+        "score": 1.0,
+        "text": "## 2. Explanation"
+      },
+      {
+        "type": "text",
+        "poly": [
+          148.0,
+          622.0,
+          849.0,
+          622.0,
+          849.0,
+          677.0,
+          148.0,
+          677.0
+        ],
+        "score": 1.0,
+        "text": "Economic growth enables a country to produce more goods and services, which can lead to higher living standards. However, growth does not automatically mean development—improvements in welfare, equity, and quality of life."
+      },
+      {
+        "type": "text",
+        "poly": [
+          148.0,
+          696.0,
+          849.0,
+          696.0,
+          849.0,
+          751.0,
+          148.0,
+          751.0
+        ],
+        "score": 1.0,
+        "text": "Actual growth occurs when an economy uses its idle resources (e.g., unemployed workers or unused factories), often due to an increase in aggregate demand (AD)."
+      },
+      {
+        "type": "text",
+        "poly": [
+          148.0,
+          770.0,
+          784.0,
+          770.0,
+          784.0,
+          787.0,
+          148.0,
+          787.0
+        ],
+        "score": 1.0,
+        "text": "Potential growth happens when the economy's capacity expands due to:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          177.0,
+          789.0,
+          730.0,
+          789.0,
+          730.0,
+          842.0,
+          177.0,
+          842.0
+        ],
+        "score": 1.0,
+        "text": "Increase in quantity/quality of resources (e.g., labor, capital) Technological advancements Investment in education and infrastructure"
+      },
+      {
+        "type": "text",
+        "poly": [
+          148.0,
+          845.0,
+          849.0,
+          845.0,
+          849.0,
+          899.0,
+          148.0,
+          899.0
+        ],
+        "score": 1.0,
+        "text": "This distinction is crucial for policymakers: demand- side policies (like lowering interest rates) boost actual growth in the short run, while supply- side policies (like investing in skills or R&D) promote potential growth in the long run."
+      }
+    ],
+    "page_info": {
+      "page_no": 2,
+      "width": 1191,
+      "height": 1684
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "type": "sub_title",
+        "poly": [
+          149.0,
+          86.0,
+          358.0,
+          86.0,
+          358.0,
+          102.0,
+          149.0,
+          102.0
+        ],
+        "score": 1.0,
+        "text": "## 3. Real-World Example"
+      },
+      {
+        "type": "text",
+        "poly": [
+          150.0,
+          104.0,
+          739.0,
+          104.0,
+          739.0,
+          121.0,
+          150.0,
+          121.0
+        ],
+        "score": 1.0,
+        "text": "Consider China's economic transformation over the past 40 years:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          177.0,
+          122.0,
+          850.0,
+          122.0,
+          850.0,
+          231.0,
+          177.0,
+          231.0
+        ],
+        "score": 1.0,
+        "text": "Actual Growth: During the 2008 global financial crisis, China used stimulus spending (increasing AD) to maintain high growth by building infrastructure and boosting domestic demand.- Potential Growth: Over decades, China invested heavily in factories, technology, and education, shifting its production possibility curve outward and increasing its long- run capacity."
+      },
+      {
+        "type": "text",
+        "poly": [
+          149.0,
+          233.0,
+          850.0,
+          233.0,
+          850.0,
+          268.0,
+          149.0,
+          268.0
+        ],
+        "score": 1.0,
+        "text": "This dual strategy allowed China to grow rapidly and lift hundreds of millions out of poverty."
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          149.0,
+          288.0,
+          322.0,
+          288.0,
+          322.0,
+          304.0,
+          149.0,
+          304.0
+        ],
+        "score": 1.0,
+        "text": "## 4. Critical Thinking"
+      },
+      {
+        "type": "text",
+        "poly": [
+          149.0,
+          307.0,
+          593.0,
+          307.0,
+          593.0,
+          323.0,
+          149.0,
+          323.0
+        ],
+        "score": 1.0,
+        "text": "Evaluation: Why Does Economic Growth Matter?"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          179.0,
+          336.0,
+          264.0,
+          336.0,
+          264.0,
+          351.0,
+          179.0,
+          351.0
+        ],
+        "score": 1.0,
+        "text": "## Benefits:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          179.0,
+          362.0,
+          775.0,
+          362.0,
+          775.0,
+          435.0,
+          179.0,
+          435.0
+        ],
+        "score": 1.0,
+        "text": "Higher incomes \\(\\rightarrow\\) improved living standards More tax revenue \\(\\rightarrow\\) better public services (healthcare, education) Reduced poverty and unemployment Greater global competitiveness"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          150.0,
+          448.0,
+          291.0,
+          448.0,
+          291.0,
+          464.0,
+          150.0,
+          464.0
+        ],
+        "score": 1.0,
+        "text": "## Limitations:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          178.0,
+          474.0,
+          850.0,
+          474.0,
+          850.0,
+          620.0,
+          178.0,
+          620.0
+        ],
+        "score": 1.0,
+        "text": "Environmental degradation: More production \\(\\rightarrow\\) more pollution (e.g., deforestation, \\(\\mathrm{CO}_2\\) emissions) Income inequality: Growth may benefit only skilled workers or urban areas Resource depletion: Overuse of non- renewable resources (e.g., oil, minerals) Not a measure of well- being: GDP doesn't account for happiness, leisure, or social cohesion"
+      },
+      {
+        "type": "text",
+        "poly": [
+          149.0,
+          641.0,
+          849.0,
+          641.0,
+          849.0,
+          695.0,
+          149.0,
+          695.0
+        ],
+        "score": 1.0,
+        "text": "Example: Qatar has very high GDP per capita due to oil wealth (potential growth), but its environmental footprint is huge, and many workers are migrants with low rights — growth ≠ development."
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          149.0,
+          716.0,
+          256.0,
+          716.0,
+          256.0,
+          731.0,
+          149.0,
+          731.0
+        ],
+        "score": 1.0,
+        "text": "## Conclusion"
+      },
+      {
+        "type": "text",
+        "poly": [
+          149.0,
+          734.0,
+          850.0,
+          734.0,
+          850.0,
+          824.0,
+          149.0,
+          824.0
+        ],
+        "score": 1.0,
+        "text": "Economic growth is a cornerstone of economic policy. While actual growth helps economies recover from recessions, potential growth is what ensures long- term prosperity. Policymakers must balance short- term demand management with long- term supply- side investments — like education, R&D, and infrastructure — to create sustainable growth."
+      }
+    ],
+    "page_info": {
+      "page_no": 3,
+      "width": 1191,
+      "height": 1684
+    }
+  }
+]

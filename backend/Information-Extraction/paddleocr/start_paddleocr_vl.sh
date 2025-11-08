@@ -13,13 +13,13 @@ NC='\033[0m' # No Color
 # ⚠️ 请根据实际情况修改以下配置
 
 # PaddleOCR-VL 模型路径
-VL_MODEL_DIR="/home/data/nongwa/workspace/model/02_OcrRag/PaddleOCR-VL-0.9B"
+VL_MODEL_DIR="/home/ubuntu/paddle/PaddleOCR-VL-0.9B"
 
 # 布局检测模型路径
-LAYOUT_MODEL_DIR="/home/data/nongwa/workspace/model/02_OcrRag/PP-DocLayoutV2"
+LAYOUT_MODEL_DIR="/home/ubuntu/paddle/PP-DocLayoutV2"
 
 # GPU ID (如果有多张显卡，可以指定使用哪张)
-GPU_ID=1
+GPU_ID=0
 
 # 服务端口
 PORT=8802

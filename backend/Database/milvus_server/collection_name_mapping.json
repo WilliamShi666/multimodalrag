@@ -10,5 +10,25 @@
   "kb_1761207937900": {
     "display_name": "木羽_v2",
     "created_at": "2025-10-23T16:25:39.131718"
+  },
+  "kb_1762304776927": {
+    "display_name": "test_v2",
+    "created_at": "2025-11-05T09:06:18.480539"
+  },
+  "kb_1762310558961": {
+    "display_name": "test_cli",
+    "created_at": "2025-11-05T10:42:40.501239"
+  },
+  "kb_1762322375947": {
+    "display_name": "deepseek-ocr-test_v2",
+    "created_at": "2025-11-05T13:59:37.487801"
+  },
+  "kb_1762528063818": {
+    "display_name": "CIE IGCSE Economics_v2",
+    "created_at": "2025-11-07T23:07:45.353017"
+  },
+  "kb_1762530820044": {
+    "display_name": "6",
+    "created_at": "2025-11-07T23:53:41.079704"
   }
 }

@@ -1,0 +1,2410 @@
+{
+  "pdf_info": [
+    {
+      "page_idx": 0,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "sub_title",
+          "bbox": [
+            277.0,
+            100.0,
+            718.0,
+            123.0
+          ],
+          "poly": [
+            277.0,
+            100.0,
+            718.0,
+            100.0,
+            718.0,
+            123.0,
+            277.0,
+            123.0
+          ],
+          "text": "## IG 4.8 & AS 4.6 Inflation and deflation"
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            135.0,
+            235.0,
+            152.0
+          ],
+          "poly": [
+            144.0,
+            135.0,
+            235.0,
+            135.0,
+            235.0,
+            152.0,
+            144.0,
+            152.0
+          ],
+          "text": "## Definition"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            163.0,
+            854.0,
+            238.0
+          ],
+          "poly": [
+            144.0,
+            163.0,
+            854.0,
+            163.0,
+            854.0,
+            238.0,
+            144.0,
+            238.0
+          ],
+          "text": "Inflation is a sustained increase in the general price level of goods and services in an economy over time. It means that, on average, things cost more than they did before - - and as a result, each unit of currency buys less than it previously did. For example, if inflation is \\(5\\%\\) , then a basket of goods that cost \\(\\) 100\\(last year now costs\\) \\ \\(105\\)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            145.0,
+            247.0,
+            854.0,
+            303.0
+          ],
+          "poly": [
+            145.0,
+            247.0,
+            854.0,
+            247.0,
+            854.0,
+            303.0,
+            145.0,
+            303.0
+          ],
+          "text": "This is distinct from a one- off price rise (e.g., a spike in petrol prices due to a supply shock), which is not inflation unless it leads to widespread, persistent price increases across the economy."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            340.0,
+            853.0,
+            378.0
+          ],
+          "poly": [
+            144.0,
+            340.0,
+            853.0,
+            340.0,
+            853.0,
+            378.0,
+            144.0,
+            378.0
+          ],
+          "text": "Explanation: Why price stability is defined as a moderate and predictable inflation rate"
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            146.0,
+            389.0,
+            334.0,
+            407.0
+          ],
+          "poly": [
+            146.0,
+            389.0,
+            334.0,
+            389.0,
+            334.0,
+            407.0,
+            146.0,
+            407.0
+          ],
+          "text": "## 1. Deflationary Spiral"
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            145.0,
+            417.0,
+            235.0,
+            434.0
+          ],
+          "poly": [
+            145.0,
+            417.0,
+            235.0,
+            417.0,
+            235.0,
+            434.0,
+            145.0,
+            434.0
+          ],
+          "text": "## Definition"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            145.0,
+            445.0,
+            854.0,
+            500.0
+          ],
+          "poly": [
+            145.0,
+            445.0,
+            854.0,
+            445.0,
+            854.0,
+            500.0,
+            145.0,
+            500.0
+          ],
+          "text": "A deflationary spiral is a self- reinforcing cycle in which falling prices lead to reduced economic activity, which causes prices to fall further - - creating a downward economic trap."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            145.0,
+            511.0,
+            253.0,
+            529.0
+          ],
+          "poly": [
+            145.0,
+            511.0,
+            253.0,
+            511.0,
+            253.0,
+            529.0,
+            145.0,
+            529.0
+          ],
+          "text": "## Explanation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            145.0,
+            539.0,
+            854.0,
+            594.0
+          ],
+          "poly": [
+            145.0,
+            539.0,
+            854.0,
+            539.0,
+            854.0,
+            594.0,
+            145.0,
+            594.0
+          ],
+          "text": "Deflation (a sustained fall in the general price level) is not always harmful. Good deflation occurs due to rising productivity (e.g., technological advances), which lowers costs and increases output without harming employment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            604.0,
+            853.0,
+            642.0
+          ],
+          "poly": [
+            144.0,
+            604.0,
+            853.0,
+            604.0,
+            853.0,
+            642.0,
+            144.0,
+            642.0
+          ],
+          "text": "But a deflationary spiral is bad deflation - - it's caused by a collapse in aggregate demand (AD) and triggers a vicious cycle:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            172.0,
+            651.0,
+            855.0,
+            877.0
+          ],
+          "poly": [
+            172.0,
+            651.0,
+            855.0,
+            651.0,
+            855.0,
+            877.0,
+            172.0,
+            877.0
+          ],
+          "text": "1. Consumers delay spending: People expect prices to fall further, so they postpone purchases (e.g., buying a car or house later).  \n2. Firms suffer: Lower sales \\(\\rightarrow\\) reduced revenue \\(\\rightarrow\\) cut production \\(\\rightarrow\\) lay off workers.  \n3. Income falls: Unemployment rises \\(\\rightarrow\\) household incomes drop \\(\\rightarrow\\) consumer spending falls further.  \n4. Banking risk: Loan defaults rise \\(\\rightarrow\\) banks become cautious \\(\\rightarrow\\) credit tightens \\(\\rightarrow\\) AD falls again.  \n5. Cycle repeats: Prices fall again \\(\\rightarrow\\) expectations worsen \\(\\rightarrow\\) economy contracts further."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            90.0,
+            853.0,
+            145.0
+          ],
+          "poly": [
+            144.0,
+            90.0,
+            853.0,
+            90.0,
+            853.0,
+            145.0,
+            144.0,
+            145.0
+          ],
+          "text": "This spiral is especially dangerous because real debt burdens increase. If you owe \\(\\) 100,000\\(and your income falls from\\) \\ \\(50,000\\) to \\(\\) 30,000\\(, your debt - to - income ratio soars - even though the nominal debt hasn't changed.\\)"
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            156.0,
+            328.0,
+            174.0
+          ],
+          "poly": [
+            144.0,
+            156.0,
+            328.0,
+            156.0,
+            328.0,
+            174.0,
+            144.0,
+            174.0
+          ],
+          "text": "## Real-World Example"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            171.0,
+            184.0,
+            855.0,
+            286.0
+          ],
+          "poly": [
+            171.0,
+            184.0,
+            855.0,
+            184.0,
+            855.0,
+            286.0,
+            171.0,
+            286.0
+          ],
+          "text": "- Japan (1990s-2010s): After its asset bubble burst, Japan entered a prolonged period of deflation. Consumers and firms delayed spending, leading to stagnation — known as \"Japan's Lost Decades.\"- Global Financial Crisis (2008-09): Several economies (e.g., Iceland, Ireland) briefly experienced deflationary pressures."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            297.0,
+            242.0,
+            314.0
+          ],
+          "poly": [
+            144.0,
+            297.0,
+            242.0,
+            297.0,
+            242.0,
+            314.0,
+            144.0,
+            314.0
+          ],
+          "text": "## Evaluation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            171.0,
+            325.0,
+            855.0,
+            460.0
+          ],
+          "poly": [
+            171.0,
+            325.0,
+            855.0,
+            325.0,
+            855.0,
+            460.0,
+            171.0,
+            460.0
+          ],
+          "text": "- Why it's dangerous: Deflation discourages investment and borrowing, deepens recessions, and makes debt unpayable.- Policy response: Central banks use quantitative easing, negative interest rates, or large-scale fiscal stimulus (government spending) to boost AD.- Challenge: Changing expectations is hard — people must believe prices will rise again to spend."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            496.0,
+            325.0,
+            513.0
+          ],
+          "poly": [
+            144.0,
+            496.0,
+            325.0,
+            496.0,
+            325.0,
+            513.0,
+            144.0,
+            513.0
+          ],
+          "text": "## 2. Wage-Price Spiral"
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            524.0,
+            235.0,
+            541.0
+          ],
+          "poly": [
+            144.0,
+            524.0,
+            235.0,
+            524.0,
+            235.0,
+            541.0,
+            144.0,
+            541.0
+          ],
+          "text": "## Definition"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            552.0,
+            853.0,
+            589.0
+          ],
+          "poly": [
+            144.0,
+            552.0,
+            853.0,
+            552.0,
+            853.0,
+            589.0,
+            144.0,
+            589.0
+          ],
+          "text": "A wage- price spiral is a self- reinforcing cycle of rising wages and rising prices, where each increase fuels the next — a key mechanism behind cost- push inflation."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            600.0,
+            253.0,
+            617.0
+          ],
+          "poly": [
+            144.0,
+            600.0,
+            253.0,
+            600.0,
+            253.0,
+            617.0,
+            144.0,
+            617.0
+          ],
+          "text": "## Explanation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            628.0,
+            853.0,
+            664.0
+          ],
+          "poly": [
+            144.0,
+            628.0,
+            853.0,
+            628.0,
+            853.0,
+            664.0,
+            144.0,
+            664.0
+          ],
+          "text": "This spiral occurs when wages and prices push each other upward in a feedback loop, often triggered by an initial cost shock:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            171.0,
+            675.0,
+            855.0,
+            900.0
+          ],
+          "poly": [
+            171.0,
+            675.0,
+            855.0,
+            675.0,
+            855.0,
+            900.0,
+            171.0,
+            900.0
+          ],
+          "text": "1. Initial shock: A rise in production costs (e.g., oil prices, supply chain disruptions, minimum wage hikes).  \n2. Firms raise prices: To protect profit margins, firms increase the prices of goods and services → general price level rises → inflation begins.  \n3. Workers demand higher wages: As the cost of living increases, workers (especially those in strong unions) demand pay rises to maintain their real wages.  \n4. Wages rise: Employers agree (or are forced to) to higher wages.  \n5. Production costs rise again: Wages are a major cost of production → higher wages → firms raise prices again."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            90.0,
+            854.0,
+            145.0
+          ],
+          "poly": [
+            173.0,
+            90.0,
+            854.0,
+            90.0,
+            854.0,
+            145.0,
+            173.0,
+            145.0
+          ],
+          "text": "6. Inflationary expectations form: Workers and firms expect inflation to continue, so they act preemptively — demanding raises before prices rise, or raising prices before wages are set."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            156.0,
+            645.0,
+            175.0
+          ],
+          "poly": [
+            173.0,
+            156.0,
+            645.0,
+            156.0,
+            645.0,
+            175.0,
+            173.0,
+            175.0
+          ],
+          "text": "7. Cycle continues: Prices \\(\\rightarrow\\) wages \\(\\rightarrow\\) prices \\(\\rightarrow\\) wages..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            213.0,
+            686.0,
+            231.0
+          ],
+          "poly": [
+            144.0,
+            213.0,
+            686.0,
+            213.0,
+            686.0,
+            231.0,
+            144.0,
+            231.0
+          ],
+          "text": "This spiral turns a one- time cost shock into persistent inflation."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            145.0,
+            242.0,
+            328.0,
+            259.0
+          ],
+          "poly": [
+            145.0,
+            242.0,
+            328.0,
+            242.0,
+            328.0,
+            259.0,
+            145.0,
+            259.0
+          ],
+          "text": "## Real-World Example"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            172.0,
+            270.0,
+            855.0,
+            390.0
+          ],
+          "poly": [
+            172.0,
+            270.0,
+            855.0,
+            270.0,
+            855.0,
+            390.0,
+            172.0,
+            390.0
+          ],
+          "text": "- UK in the 1970s: Oil price shocks (1973, 1979) caused cost-push inflation. Powerful trade unions demanded large wage rises, leading to inflation peaking at over 25%.  \n- USA in the 1960s-70s: War spending + strong unions + loose monetary policy created a wage-price spiral, ending only when Paul Volcker raised interest rates sharply in the early 1980s."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            401.0,
+            242.0,
+            418.0
+          ],
+          "poly": [
+            144.0,
+            401.0,
+            242.0,
+            401.0,
+            242.0,
+            418.0,
+            144.0,
+            418.0
+          ],
+          "text": "## Evaluation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            429.0,
+            854.0,
+            485.0
+          ],
+          "poly": [
+            173.0,
+            429.0,
+            854.0,
+            429.0,
+            854.0,
+            485.0,
+            173.0,
+            485.0
+          ],
+          "text": "- Why it's problematic: Causes stagflation — the worst of both worlds: inflation + unemployment + low growth. Traditional demand-side policies (like cutting interest rates) can't fix it."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            174.0,
+            496.0,
+            352.0,
+            513.0
+          ],
+          "poly": [
+            174.0,
+            496.0,
+            352.0,
+            496.0,
+            352.0,
+            513.0,
+            174.0,
+            513.0
+          ],
+          "text": "- Policy response:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            230.0,
+            523.0,
+            854.0,
+            560.0
+          ],
+          "poly": [
+            230.0,
+            523.0,
+            854.0,
+            523.0,
+            854.0,
+            560.0,
+            230.0,
+            560.0
+          ],
+          "text": "- Monetary tightening: Central banks raise interest rates to reduce AD and cool demand — but this increases unemployment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            230.0,
+            571.0,
+            854.0,
+            608.0
+          ],
+          "poly": [
+            230.0,
+            571.0,
+            854.0,
+            571.0,
+            854.0,
+            608.0,
+            230.0,
+            608.0
+          ],
+          "text": "- Income policies: Governments try to freeze wages (e.g., UK's \"Incomes Policy\" in 1970s) — often unpopular and short-lived."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            230.0,
+            618.0,
+            853.0,
+            655.0
+          ],
+          "poly": [
+            230.0,
+            618.0,
+            853.0,
+            618.0,
+            853.0,
+            655.0,
+            230.0,
+            655.0
+          ],
+          "text": "- Supply-side reforms: Improve productivity, reduce union power, increase labor market flexibility (e.g., Thatcher/Reagan reforms)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            665.0,
+            854.0,
+            720.0
+          ],
+          "poly": [
+            173.0,
+            665.0,
+            854.0,
+            665.0,
+            854.0,
+            720.0,
+            173.0,
+            720.0
+          ],
+          "text": "- Modern relevance: After the pandemic (2021–2023), many economies saw wage growth surge alongside inflation. Central banks feared a return of the spiral — and responded with aggressive rate hikes."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            758.0,
+            531.0,
+            777.0
+          ],
+          "poly": [
+            144.0,
+            758.0,
+            531.0,
+            758.0,
+            531.0,
+            777.0,
+            144.0,
+            777.0
+          ],
+          "text": "## Explanation: How and Why Inflation Occurs"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            787.0,
+            854.0,
+            843.0
+          ],
+          "poly": [
+            144.0,
+            787.0,
+            854.0,
+            787.0,
+            854.0,
+            843.0,
+            144.0,
+            843.0
+          ],
+          "text": "Inflation is primarily driven by two main mechanisms: demand- pull inflation and cost- push inflation. Both can be illustrated using the Aggregate Demand- Aggregate Supply (AD- AS) model."
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "sub_title",
+          "bbox": [
+            146.0,
+            91.0,
+            363.0,
+            108.0
+          ],
+          "poly": [
+            146.0,
+            91.0,
+            363.0,
+            91.0,
+            363.0,
+            108.0,
+            146.0,
+            108.0
+          ],
+          "text": "## 1. Demand-Pull Inflation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            145.0,
+            118.0,
+            854.0,
+            175.0
+          ],
+          "poly": [
+            145.0,
+            118.0,
+            854.0,
+            118.0,
+            854.0,
+            175.0,
+            145.0,
+            175.0
+          ],
+          "text": "This occurs when aggregate demand (AD) — the total spending in the economy — rises faster than the economy's ability to produce goods and services (aggregate supply, AS)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            171.0,
+            184.0,
+            854.0,
+            240.0
+          ],
+          "poly": [
+            171.0,
+            184.0,
+            854.0,
+            184.0,
+            854.0,
+            240.0,
+            171.0,
+            240.0
+          ],
+          "text": "- Cause: Increased consumer spending, higher government expenditure, greater investment, or a surge in exports — often fueled by loose monetary or fiscal policy."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            172.0,
+            250.0,
+            854.0,
+            306.0
+          ],
+          "poly": [
+            172.0,
+            250.0,
+            854.0,
+            250.0,
+            854.0,
+            306.0,
+            172.0,
+            306.0
+          ],
+          "text": "- Mechanism: When demand outstrips supply, firms respond by raising prices instead of increasing output (especially if the economy is near or at full capacity)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            316.0,
+            350.0,
+            334.0
+          ],
+          "poly": [
+            173.0,
+            316.0,
+            350.0,
+            316.0,
+            350.0,
+            334.0,
+            173.0,
+            334.0
+          ],
+          "text": "- Diagram Insight:"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            304.0,
+            369.0,
+            780.0,
+            636.0
+          ],
+          "poly": [
+            304.0,
+            369.0,
+            780.0,
+            369.0,
+            780.0,
+            636.0,
+            304.0,
+            636.0
+          ],
+          "image_path": "images/f27213b8ab2441148f3483fcca9aa507.png",
+          "description": "这是一张展示价格水平与真实GDP关系的经济图表。图表分为两个部分，分别展示了AD和AS曲线。\n\n1. **左侧部分（AD曲线）**\n   - 横轴表示“Real GDP”（实际GDP），纵轴表示“Price level”（价格水平）。\n   - AD曲线是向下倾斜的，从左上方向右下方延伸。\n   - 在AD曲线的起点，标注了“P1”，表示初始价格水平。\n   - 随着GDP增加，价格水平逐渐下降，最终回到初始点P1。\n\n2. **右侧部分（AS曲线）**\n   - 横轴同样表示“Real GDP”（实际GDP），纵轴表示“Price level”（价格水平）。\n   - AS曲线也是向下倾斜的，从左上方向右下方延伸。\n   - 在AS曲线的起点，标注了“P”，表示初始价格水平。\n   - 随着GDP增加，价格水平逐渐下降，最终回到初始点P。\n\n3. **关键点**\n   - 在AD曲线的起点P1处，有两条垂直线分别穿过AS曲线和AD曲线，形成交点。\n   - 在AD曲线的终点，有一条水平线穿过AS曲线，表示价格水平回到初始点P1。\n   - 在AS曲线的终点，有一条水平线穿过AD曲线，表示价格水平回到初始点P1。\n\n4. **其他元素**\n   - 图中没有其他明显的装饰或图案，仅由线条和文字组成。\n   - 整体风格简洁明了，类似于经济学教科书中的图示。\n\n这张图通过AD和AS曲线展示了在不同经济条件下，价格水平和实际GDP之间的关系。"
+        },
+        {
+          "type": "image_caption",
+          "bbox": [
+            305.0,
+            647.0,
+            604.0,
+            665.0
+          ],
+          "poly": [
+            305.0,
+            647.0,
+            604.0,
+            647.0,
+            604.0,
+            665.0,
+            305.0,
+            665.0
+          ],
+          "text": "<center>Figure 20.6: Demand-pull inflation </center>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            230.0,
+            715.0,
+            854.0,
+            811.0
+          ],
+          "poly": [
+            230.0,
+            715.0,
+            854.0,
+            715.0,
+            854.0,
+            811.0,
+            230.0,
+            811.0
+          ],
+          "text": "- The AD curve shifts right from AD to \\(\\mathrm{AD}_1\\) .- The economy moves from equilibrium point \\((\\mathrm{P}, \\mathrm{Y})\\) to \\((\\mathrm{P}_1, \\mathrm{Y}_1)\\) .- Result: Both price level rises and real GDP increases — indicating economic growth accompanied by inflation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            174.0,
+            820.0,
+            854.0,
+            894.0
+          ],
+          "poly": [
+            174.0,
+            820.0,
+            854.0,
+            820.0,
+            854.0,
+            894.0,
+            174.0,
+            894.0
+          ],
+          "text": "- Real-World Example: In the UK in 2021–2022, after COVID-19 lockdowns ended, pent-up consumer demand combined with supply chain bottlenecks led to strong spending. With production still constrained, prices surged — a classic case of demand-pull inflation."
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            91.0,
+            339.0,
+            108.0
+          ],
+          "poly": [
+            144.0,
+            91.0,
+            339.0,
+            91.0,
+            339.0,
+            108.0,
+            144.0,
+            108.0
+          ],
+          "text": "## 2. Cost-Push Inflation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            119.0,
+            854.0,
+            156.0
+          ],
+          "poly": [
+            144.0,
+            119.0,
+            854.0,
+            119.0,
+            854.0,
+            156.0,
+            144.0,
+            156.0
+          ],
+          "text": "This happens when the costs of production rise, causing firms to reduce supply and raise prices to maintain profit margins."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            171.0,
+            166.0,
+            854.0,
+            204.0
+          ],
+          "poly": [
+            171.0,
+            166.0,
+            854.0,
+            166.0,
+            854.0,
+            204.0,
+            171.0,
+            204.0
+          ],
+          "text": "Cause: Increases in wages, energy prices (e.g., oil shocks), higher import costs due to currency depreciation, or supply chain disruptions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            171.0,
+            214.0,
+            854.0,
+            251.0
+          ],
+          "poly": [
+            171.0,
+            214.0,
+            854.0,
+            214.0,
+            854.0,
+            251.0,
+            171.0,
+            251.0
+          ],
+          "text": "Mechanism: Higher costs reduce the quantity firms are willing to supply at each price level — shifting the AS curve leftward."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            174.0,
+            261.0,
+            350.0,
+            279.0
+          ],
+          "poly": [
+            174.0,
+            261.0,
+            350.0,
+            261.0,
+            350.0,
+            279.0,
+            174.0,
+            279.0
+          ],
+          "text": "## Diagram Insight:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            231.0,
+            289.0,
+            854.0,
+            383.0
+          ],
+          "poly": [
+            231.0,
+            289.0,
+            854.0,
+            289.0,
+            854.0,
+            383.0,
+            231.0,
+            383.0
+          ],
+          "text": "The AS curve shifts left from AS to \\(\\mathrm{AS}_1\\) . Equilibrium moves from \\((\\mathrm{P}, \\mathrm{Y})\\) to \\((\\mathrm{P}_1, \\mathrm{Y}_1)\\) . Result: Price level rises, but real GDP falls — a combination known as stagflation (stagnation + inflation)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            321.0,
+            408.0,
+            825.0,
+            675.0
+          ],
+          "poly": [
+            321.0,
+            408.0,
+            825.0,
+            408.0,
+            825.0,
+            675.0,
+            321.0,
+            675.0
+          ],
+          "image_path": "images/938b5d8ae44949f9999ec859ea2a05e3.png",
+          "description": "这是一张经济学中的价格与真实 GDP 关系的图表。图表的横轴表示“Real GDP”（实际 GDP），纵轴表示“Price level”（价格水平）。\n\n1. **曲线**:\n   - 绿色曲线从左上方向右下方延伸，标记为“AS1”。这条曲线代表某种经济指标的变化趋势。\n   - 红色曲线从左上方向右下方延伸，标记为“AS”。这条曲线也代表另一种经济指标的变化趋势。\n   - 蓝色曲线从左上方向右下方延伸，标记为“AS”。这条曲线同样代表第三种经济指标的变化趋势。\n\n2. **关键点**:\n   - 在图的左下角，有一个标记为“P1”的点，表示初始价格水平。\n   - 在图的右上角，有一个标记为“P”的点，表示最终价格水平。\n\n3. **区域**:\n   - 图中还标出了一些区域，分别用虚线框起来：\n     - 左上角的虚线框内标注了“AD”。\n     - 右上角的虚线框内标注了“AS1”。\n     - 右下角的虚线框内标注了“AS”。\n     - 左下角的虚线框内标注了“AS1”。\n     - 右下角的虚线框内标注了“AD”。\n\n4. **文字**:\n   - 在图的顶部，有“Price level”字样。\n   - 在图的左侧，有“Real GDP”字样。\n\n这张图展示了在不同价格水平下，三种不同的经济指标（AS1、AS、AS1）的变化情况。"
+        },
+        {
+          "type": "image_caption",
+          "bbox": [
+            331.0,
+            688.0,
+            599.0,
+            706.0
+          ],
+          "poly": [
+            331.0,
+            688.0,
+            599.0,
+            688.0,
+            599.0,
+            706.0,
+            331.0,
+            706.0
+          ],
+          "text": "<center>Figure 20.5: Cost-push inflation </center>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            174.0,
+            764.0,
+            854.0,
+            838.0
+          ],
+          "poly": [
+            174.0,
+            764.0,
+            854.0,
+            764.0,
+            854.0,
+            838.0,
+            174.0,
+            838.0
+          ],
+          "text": "Real- World Example: The 1973 oil crisis triggered cost- push inflation worldwide. OPEC cut oil supplies, causing oil prices to quadruple. This raised production costs for transport, manufacturing, and heating — leading to higher prices and lower output across many economies."
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            143.0,
+            106.0,
+            852.0,
+            393.0
+          ],
+          "poly": [
+            143.0,
+            106.0,
+            852.0,
+            106.0,
+            852.0,
+            393.0,
+            143.0,
+            393.0
+          ],
+          "text": ""
+        },
+        {
+          "type": "table_caption",
+          "bbox": [
+            143.0,
+            91.0,
+            479.0,
+            108.0
+          ],
+          "poly": [
+            143.0,
+            91.0,
+            479.0,
+            91.0,
+            479.0,
+            108.0,
+            143.0,
+            108.0
+          ],
+          "text": "Types of Inflation (Beyond the Basics)   \n\n<table><tr><td>Type</td><td>Definition</td><td>Example</td></tr><tr><td>Creeping (Moderate) Inflation</td><td>Low, steady inflation (e.g., 1–3%)</td><td>Central banks often target 2% inflation to encourage spending and investment.</td></tr><tr><td>Galloping Inflation</td><td>High inflation (e.g., 10–50% per year)</td><td>Brazil in the 1980s experienced this, leading to economic instability.</td></tr><tr><td>Hyperinflation</td><td>Extremely rapid inflation (&amp;gt;50% per month)</td><td>Zimbabwe in 2008: inflation reached 89.7 sextillion percent. People used wheelbarrows of cash to buy bread.</td></tr></table>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            143.0,
+            404.0,
+            854.0,
+            459.0
+          ],
+          "poly": [
+            143.0,
+            404.0,
+            854.0,
+            404.0,
+            854.0,
+            459.0,
+            143.0,
+            459.0
+          ],
+          "text": "Note: Inflation is measured using a price index, such as the Consumer Price Index (CPI), which tracks the average price change of a representative basket of goods and services."
+        },
+        {
+          "type": "title",
+          "bbox": [
+            144.0,
+            500.0,
+            382.0,
+            516.0
+          ],
+          "poly": [
+            144.0,
+            500.0,
+            382.0,
+            500.0,
+            382.0,
+            516.0,
+            144.0,
+            516.0
+          ],
+          "text": "# Consequences of Inflation"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            143.0,
+            515.0,
+            852.0,
+            828.0
+          ],
+          "poly": [
+            143.0,
+            515.0,
+            852.0,
+            515.0,
+            852.0,
+            828.0,
+            143.0,
+            828.0
+          ],
+          "html": "<table><tr><td>Positive</td><td>Negative</td></tr><tr><td>Encourages spending (people buy now to avoid higher future prices)</td><td>Reduces purchasing power of savings and fixed incomes (e.g., pensioners)</td></tr><tr><td>Can reduce real value of debt (benefits borrowers)</td><td>Creates uncertainty, discourages investment</td></tr><tr><td>Helps avoid deflationary spirals</td><td>Distorts price signals in markets</td></tr><tr><td>May stimulate short-term growth</td><td>Can lead to wage-price spirals if workers demand higher pay to keep up with rising prices</td></tr></table>",
+          "text": "Positive Negative Encourages spending (people buy now to avoid higher future prices) Reduces purchasing power of savings and fixed incomes (e.g., pensioners) Can reduce real value of debt (benefits borrowers) Creates uncertainty, discourages investment Helps avoid deflationary spirals Distorts price signals in markets May stimulate short-term growth Can lead to wage-price spirals if workers demand higher pay to keep up with rising prices"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            143.0,
+            840.0,
+            853.0,
+            876.0
+          ],
+          "poly": [
+            143.0,
+            840.0,
+            853.0,
+            840.0,
+            853.0,
+            876.0,
+            143.0,
+            876.0
+          ],
+          "text": "Important: While low inflation is generally beneficial, uncontrolled inflation erodes trust in money, disrupts planning, and can lead to social unrest."
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            143.0,
+            106.0,
+            852.0,
+            338.0
+          ],
+          "poly": [
+            143.0,
+            106.0,
+            852.0,
+            106.0,
+            852.0,
+            338.0,
+            143.0,
+            338.0
+          ],
+          "text": ""
+        },
+        {
+          "type": "table_caption",
+          "bbox": [
+            144.0,
+            91.0,
+            592.0,
+            107.0
+          ],
+          "poly": [
+            144.0,
+            91.0,
+            592.0,
+            91.0,
+            592.0,
+            107.0,
+            144.0,
+            107.0
+          ],
+          "text": "Distinctions: Inflation vs. Disinflation vs. Deflation   \n\n<table><tr><td>Term</td><td>Meaning</td><td>Example</td></tr><tr><td>Inflati on</td><td>Prices are rising</td><td>CPI up 4% this year</td></tr><tr><td>Disinfl ation</td><td>Prices are still rising, but slower than before</td><td>CPI fell from 8% to 4% — inflation is slowing, but not negative</td></tr><tr><td>Deflati on</td><td>Prices are falling</td><td>CPI down 1% — goods cost less than last year</td></tr></table>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            350.0,
+            853.0,
+            405.0
+          ],
+          "poly": [
+            144.0,
+            350.0,
+            853.0,
+            350.0,
+            853.0,
+            405.0,
+            144.0,
+            405.0
+          ],
+          "text": "Deflation may sound good, but it's often dangerous: if people expect prices to fall further, they delay spending \\(\\rightarrow\\) reduced demand \\(\\rightarrow\\) lower production \\(\\rightarrow\\) layoffs \\(\\rightarrow\\) deeper recession."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            434.0,
+            510.0,
+            453.0
+          ],
+          "poly": [
+            144.0,
+            434.0,
+            510.0,
+            434.0,
+            510.0,
+            453.0,
+            144.0,
+            453.0
+          ],
+          "text": "## Critical thinking: Is Inflation Always Bad?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            463.0,
+            281.0,
+            480.0
+          ],
+          "poly": [
+            144.0,
+            463.0,
+            281.0,
+            463.0,
+            281.0,
+            480.0,
+            144.0,
+            480.0
+          ],
+          "text": "Not necessarily."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            171.0,
+            491.0,
+            855.0,
+            660.0
+          ],
+          "poly": [
+            171.0,
+            491.0,
+            855.0,
+            491.0,
+            855.0,
+            660.0,
+            171.0,
+            660.0
+          ],
+          "text": "- Moderate inflation (around \\(2\\%\\) ) is seen as healthy: it encourages spending, helps adjust wages smoothly, and gives central banks room to cut interest rates during downturns.- Zero inflation or deflation can be worse: it increases the real burden of debt and makes monetary policy less effective (interest rates can't go below \\(0\\%\\) ).- High or unpredictable inflation or even hyperinflation is destructive: it erodes savings, distorts investment decisions, and can trigger social inequality."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            698.0,
+            572.0,
+            716.0
+          ],
+          "poly": [
+            144.0,
+            698.0,
+            572.0,
+            698.0,
+            572.0,
+            716.0,
+            144.0,
+            716.0
+          ],
+          "text": "## Real-World Context: Central Banks and Inflation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            727.0,
+            853.0,
+            782.0
+          ],
+          "poly": [
+            144.0,
+            727.0,
+            853.0,
+            727.0,
+            853.0,
+            782.0,
+            144.0,
+            782.0
+          ],
+          "text": "The Bank of England, the US Federal Reserve, and the European Central Bank all have an inflation target (usually \\(2\\%\\) ). They use monetary policy (e.g., changing interest rates or quantitative easing) to keep inflation within target."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            172.0,
+            792.0,
+            853.0,
+            876.0
+          ],
+          "poly": [
+            172.0,
+            792.0,
+            853.0,
+            792.0,
+            853.0,
+            876.0,
+            172.0,
+            876.0
+          ],
+          "text": "- If inflation is too high \\(\\rightarrow\\) raise interest rates \\(\\rightarrow\\) reduce borrowing \\(\\rightarrow\\) lower AD \\(\\rightarrow\\) reduce inflation.- If inflation is too low \\(\\rightarrow\\) lower interest rates \\(\\rightarrow\\) encourage spending \\(\\rightarrow\\) increase AD \\(\\rightarrow\\) boost inflation."
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "sub_title",
+          "bbox": [
+            145.0,
+            118.0,
+            390.0,
+            137.0
+          ],
+          "poly": [
+            145.0,
+            118.0,
+            390.0,
+            118.0,
+            390.0,
+            137.0,
+            145.0,
+            137.0
+          ],
+          "text": "## How Is Inflation Measured?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            146.0,
+            855.0,
+            222.0
+          ],
+          "poly": [
+            144.0,
+            146.0,
+            855.0,
+            146.0,
+            855.0,
+            222.0,
+            144.0,
+            222.0
+          ],
+          "text": "Inflation is measured by tracking changes in the general price level over time. Economists do not monitor every single price in the economy — instead, they use price indices, which track the average price change of a representative basket of goods and services commonly purchased by households or businesses."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            230.0,
+            789.0,
+            250.0
+          ],
+          "poly": [
+            144.0,
+            230.0,
+            789.0,
+            230.0,
+            789.0,
+            250.0,
+            144.0,
+            250.0
+          ],
+          "text": "## 1. Consumer Price Index (CPI) - Most Common Measure for Households"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            172.0,
+            259.0,
+            855.0,
+            300.0
+          ],
+          "poly": [
+            172.0,
+            259.0,
+            855.0,
+            259.0,
+            855.0,
+            300.0,
+            172.0,
+            300.0
+          ],
+          "text": "- Definition: The CPI measures the average change in prices paid by urban consumers for a fixed basket of goods and services over time."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            172.0,
+            306.0,
+            854.0,
+            345.0
+          ],
+          "poly": [
+            172.0,
+            306.0,
+            854.0,
+            306.0,
+            854.0,
+            345.0,
+            172.0,
+            345.0
+          ],
+          "text": "- Basket Includes: Food, housing, transport, clothing, healthcare, education, and entertainment — based on household spending surveys."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            354.0,
+            315.0,
+            371.0
+          ],
+          "poly": [
+            173.0,
+            354.0,
+            315.0,
+            354.0,
+            315.0,
+            371.0,
+            173.0,
+            371.0
+          ],
+          "text": "- Calculation:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            345.0,
+            370.0,
+            710.0,
+            410.0
+          ],
+          "poly": [
+            345.0,
+            370.0,
+            710.0,
+            370.0,
+            710.0,
+            410.0,
+            345.0,
+            410.0
+          ],
+          "text": "\\[\\mathrm{CPI} = \\frac{\\mathrm{Cost~of~basket~in~current~year}}{\\mathrm{Cost~of~basket~in~base~year}}\\times 100\\]"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            437.0,
+            281.0,
+            454.0
+          ],
+          "poly": [
+            173.0,
+            437.0,
+            281.0,
+            437.0,
+            281.0,
+            454.0,
+            173.0,
+            454.0
+          ],
+          "text": "- Inflation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            802.0,
+            438.0,
+            852.0,
+            454.0
+          ],
+          "poly": [
+            802.0,
+            438.0,
+            852.0,
+            438.0,
+            852.0,
+            454.0,
+            802.0,
+            454.0
+          ],
+          "text": "Rate:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            328.0,
+            453.0,
+            725.0,
+            496.0
+          ],
+          "poly": [
+            328.0,
+            453.0,
+            725.0,
+            453.0,
+            725.0,
+            496.0,
+            328.0,
+            496.0
+          ],
+          "text": "\\[\\mathrm{Inflation~Rate} = \\frac{\\mathrm{CPI}_{\\mathrm{current}} - \\mathrm{CPI}_{\\mathrm{previous}}}{\\mathrm{CPI}_{\\mathrm{previous}}}\\times 100\\%\\]"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            523.0,
+            288.0,
+            540.0
+          ],
+          "poly": [
+            173.0,
+            523.0,
+            288.0,
+            523.0,
+            288.0,
+            540.0,
+            173.0,
+            540.0
+          ],
+          "text": "- Example:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            201.0,
+            540.0,
+            854.0,
+            600.0
+          ],
+          "poly": [
+            201.0,
+            540.0,
+            854.0,
+            540.0,
+            854.0,
+            600.0,
+            201.0,
+            600.0
+          ],
+          "text": "If CPI was 120 last year and 126 this year: \\(\\frac{126 - 120}{120}\\times 100\\% = 5\\%\\) inflation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            607.0,
+            186.0,
+            620.0
+          ],
+          "poly": [
+            173.0,
+            607.0,
+            186.0,
+            607.0,
+            186.0,
+            620.0,
+            173.0,
+            620.0
+          ],
+          "text": "-"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            652.0,
+            854.0,
+            691.0
+          ],
+          "poly": [
+            144.0,
+            652.0,
+            854.0,
+            652.0,
+            854.0,
+            691.0,
+            144.0,
+            691.0
+          ],
+          "text": "Why CPI? It reflects the cost of living for ordinary people and is used to adjust wages, pensions, and benefits."
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            700.0,
+            830.0,
+            720.0
+          ],
+          "poly": [
+            144.0,
+            700.0,
+            830.0,
+            700.0,
+            830.0,
+            720.0,
+            144.0,
+            720.0
+          ],
+          "text": "## 2. GDP Deflator - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 2. GDP Deflator - - - - - - - - - - - - - - - - - - - - - - - - - - - 2. GDP Deflator"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            729.0,
+            855.0,
+            787.0
+          ],
+          "poly": [
+            173.0,
+            729.0,
+            855.0,
+            729.0,
+            855.0,
+            787.0,
+            173.0,
+            787.0
+          ],
+          "text": "- Definition: The GDP deflator measures the price level of all domestically produced goods and services, including investment goods, government spending, and exports — not just consumer goods."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            795.0,
+            285.0,
+            812.0
+          ],
+          "poly": [
+            173.0,
+            795.0,
+            285.0,
+            795.0,
+            285.0,
+            812.0,
+            173.0,
+            812.0
+          ],
+          "text": "- Formula:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            370.0,
+            811.0,
+            684.0,
+            851.0
+          ],
+          "poly": [
+            370.0,
+            811.0,
+            684.0,
+            811.0,
+            684.0,
+            851.0,
+            370.0,
+            851.0
+          ],
+          "text": "\\[\\mathrm{GDP~Deflator} = \\frac{\\mathrm{Nominal~GDP}}{\\mathrm{Real~GDP}}\\times 100\\]"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            231.0,
+            875.0,
+            669.0,
+            895.0
+          ],
+          "poly": [
+            231.0,
+            875.0,
+            669.0,
+            875.0,
+            669.0,
+            895.0,
+            231.0,
+            895.0
+          ],
+          "text": "- Nominal GDP: Value of output at current prices."
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            231.0,
+            90.0,
+            853.0,
+            125.0
+          ],
+          "poly": [
+            231.0,
+            90.0,
+            853.0,
+            90.0,
+            853.0,
+            125.0,
+            231.0,
+            125.0
+          ],
+          "text": "- Real GDP: Value of output at constant (base year) prices — adjusted for inflation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            136.0,
+            853.0,
+            196.0
+          ],
+          "poly": [
+            173.0,
+            136.0,
+            853.0,
+            136.0,
+            853.0,
+            196.0,
+            173.0,
+            196.0
+          ],
+          "text": "- Inflation from GDP Deflator: \\(\\text{Inflation Rate} = \\frac{\\text{Deflator}_{\\text{current}} - \\text{Deflator}_{\\text{previous}}}{\\text{Deflator}_{\\text{previous}}} \\times 100\\%\\)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            174.0,
+            224.0,
+            424.0,
+            241.0
+          ],
+          "poly": [
+            174.0,
+            224.0,
+            424.0,
+            224.0,
+            424.0,
+            241.0,
+            174.0,
+            241.0
+          ],
+          "text": "- Key Difference from CPI:"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            201.0,
+            240.0,
+            852.0,
+            533.0
+          ],
+          "poly": [
+            201.0,
+            240.0,
+            852.0,
+            240.0,
+            852.0,
+            533.0,
+            201.0,
+            533.0
+          ],
+          "html": "<table><tr><td>Featur e</td><td>CPI</td><td>GDP Deflator</td></tr><tr><td>Scope</td><td>Consumer goods only</td><td>All domestic production</td></tr><tr><td>Imports</td><td>Included</td><td>Excluded</td></tr><tr><td>Basket</td><td>Fixed</td><td>Changes annually (reflects new output)</td></tr><tr><td>Use</td><td>Cost of living</td><td>Macroeconomic analysis</td></tr></table>",
+          "text": "Featur e CPI GDP Deflator Scope Consumer goods only All domestic production Imports Included Excluded Basket Fixed Changes annually (reflects new output) Use Cost of living Macroeconomic analysis"
+        },
+        {
+          "type": "sub_title",
+          "bbox": [
+            147.0,
+            545.0,
+            323.0,
+            563.0
+          ],
+          "poly": [
+            147.0,
+            545.0,
+            323.0,
+            545.0,
+            323.0,
+            563.0,
+            147.0,
+            563.0
+          ],
+          "text": "## Diagram Insight:"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            144.0,
+            570.0,
+            852.0,
+            744.0
+          ],
+          "poly": [
+            144.0,
+            570.0,
+            852.0,
+            570.0,
+            852.0,
+            744.0,
+            144.0,
+            744.0
+          ],
+          "image_path": "images/738658431d284496aeb949edf92a58a8.png",
+          "description": "这张图片展示了一个关于名义GDP与实际GDP关系的数学公式。图片的背景是白色的，文字部分使用了蓝色和黑色的字体。\n\n具体来说，图片中的文字内容如下：\n\n- \"GDP Deflator = Nominal GDP / Real GDP x 100\"\n  - 这个公式表示名义GDP与实际GDP之比乘以100，再除以100。\n  \n图片的整体风格简洁明了，主要目的是传达经济学的概念。没有其他图形或装饰元素，只有纯文本和数学公式。"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            772.0,
+            853.0,
+            826.0
+          ],
+          "poly": [
+            144.0,
+            772.0,
+            853.0,
+            772.0,
+            853.0,
+            826.0,
+            144.0,
+            826.0
+          ],
+          "text": "This diagram shows how Nominal GDP (rising due to both prices and output) is divided by Real GDP (rising only due to output) to isolate price changes — giving the GDP deflator."
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "sub_title",
+          "bbox": [
+            144.0,
+            92.0,
+            443.0,
+            108.0
+          ],
+          "poly": [
+            144.0,
+            92.0,
+            443.0,
+            92.0,
+            443.0,
+            108.0,
+            144.0,
+            108.0
+          ],
+          "text": "## Part 2: Consequences of Inflation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            144.0,
+            119.0,
+            855.0,
+            155.0
+          ],
+          "poly": [
+            144.0,
+            119.0,
+            855.0,
+            119.0,
+            855.0,
+            155.0,
+            144.0,
+            155.0
+          ],
+          "text": "Inflation has both costs and benefits, depending on its rate, cause, and whether it is anticipated."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            142.0,
+            180.0,
+            853.0,
+            893.0
+          ],
+          "poly": [
+            142.0,
+            180.0,
+            853.0,
+            180.0,
+            853.0,
+            893.0,
+            142.0,
+            893.0
+          ],
+          "text": ""
+        },
+        {
+          "type": "table_caption",
+          "bbox": [
+            144.0,
+            167.0,
+            322.0,
+            183.0
+          ],
+          "poly": [
+            144.0,
+            167.0,
+            322.0,
+            167.0,
+            322.0,
+            183.0,
+            144.0,
+            183.0
+          ],
+          "text": "A.Costs of Inflation   \n\n<table><tr><td>Cost</td><td>Explanation</td><td>Real-World Impact</td></tr><tr><td>Reduce d Purchasing Power</td><td>Each unit of currency buys fewer goods.</td><td>A £100 salary in 2010 might only buy what £75 buys today if inflation was 3% annually.</td></tr><tr><td>Menu Costs</td><td>Firms incur costs to change prices — updating websites, printing new menus, changing price tags.</td><td>Small businesses spend time and money on frequent re-pricing during high inflation.</td></tr><tr><td>Shoe Leather Costs</td><td>People make more trips to banks to minimize cash holdings (since cash loses value).</td><td>People hold less cash, use more digital payments — increasing transaction effort.</td></tr><tr><td>Redistribution of Income</td><td>Borrowers win, lenders lose if interest rates don’t keep up with inflation.</td><td>Homeowners with fixed-rate mortgages benefit as real debt falls; savers see real value of savings drop.</td></tr><tr><td>Fiscal Drag (Bracket Creep)</td><td>Inflation pushes people into higher tax brackets even if real income hasn’t risen.</td><td>A worker earning £30,000 in 2020 may be taxed at 40% in 2025 just because nominal pay rose to £35,000 — even if real income is unchanged.</td></tr><tr><td>Inflationary Noise (Money Illusion)</td><td>People confuse nominal and real price changes.</td><td>A shop raises coffee from £2 to £2.20 — consumer thinks it’s more expensive, but if inflation is 10%, real price hasn’t changed. Firms may overproduce based on false signals.</td></tr></table>"
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            142.0,
+            88.0,
+            852.0,
+            504.0
+          ],
+          "poly": [
+            142.0,
+            88.0,
+            852.0,
+            88.0,
+            852.0,
+            504.0,
+            142.0,
+            504.0
+          ],
+          "html": "<table><tr><td>Cost</td><td>Explanation</td><td>Real-World Impact</td></tr><tr><td>Uncertainty &amp;amp; Discouraged Investment</td><td>Unanticipated<br>inflation makes planning difficult.</td><td>Firms delay investment in new factories or tech because future costs and revenues are unpredictable.</td></tr><tr><td>Wage-Price Spiral</td><td>Workers demand higher wages to keep up → firms raise prices to cover costs → inflation accelerates.</td><td>Seen in the 1970s UK and US — hard to break without recession.</td></tr><tr><td>Loss of International Competitiveness</td><td>If domestic inflation &gt; trading partners, exports become expensive, imports cheaper.</td><td>UK inflation at 8% vs Germany at 3% → UK goods less attractive abroad → trade deficit worsens.</td></tr></table>",
+          "text": "Cost Explanation Real-World Impact Uncertainty &amp;amp; Discouraged Investment Unanticipated inflation makes planning difficult. Firms delay investment in new factories or tech because future costs and revenues are unpredictable. Wage-Price Spiral Workers demand higher wages to keep up → firms raise prices to cover costs → inflation accelerates. Seen in the 1970s UK and US — hard to break without recession. Loss of International Competitiveness If domestic inflation &gt; trading partners, exports become expensive, imports cheaper. UK inflation at 8% vs Germany at 3% → UK goods less attractive abroad → trade deficit worsens."
+        },
+        {
+          "type": "table_caption",
+          "bbox": [
+            143.0,
+            545.0,
+            430.0,
+            558.0
+          ],
+          "poly": [
+            143.0,
+            545.0,
+            430.0,
+            545.0,
+            430.0,
+            558.0,
+            143.0,
+            558.0
+          ],
+          "text": "B. Potential Benefits of Inflation"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            142.0,
+            560.0,
+            852.0,
+            882.0
+          ],
+          "poly": [
+            142.0,
+            560.0,
+            852.0,
+            560.0,
+            852.0,
+            882.0,
+            142.0,
+            882.0
+          ],
+          "html": "<table><tr><td>Benefit</td><td>Explanation</td><td>Why It Matters</td></tr><tr><td>Stimula<br>tes<br>Output</td><td>Low, stable inflation signals<br>healthy demand → firms expand production.</td><td>Encourages investment and<br>hiring - helps avoid stagnation.</td></tr><tr><td>Reduce<br>s Real<br>Debt<br>Burden</td><td>Nominal debt stays fixed, but<br>inflation reduces its real value.</td><td>Governments and<br>households with loans<br>benefit - e.g., mortgages<br>become easier to repay.</td></tr><tr><td>Prevent<br>s Real<br>Wage<br>Rigidity</td><td>Allows firms to reduce real wages without cutting nominal wages.</td><td>During downturns, firms can<br>avoid layoffs by freezing wages while inflation erodes<br>real pay.</td></tr></table>",
+          "text": "Benefit Explanation Why It Matters Stimula tes Output Low, stable inflation signals healthy demand → firms expand production. Encourages investment and hiring - helps avoid stagnation. Reduce s Real Debt Burden Nominal debt stays fixed, but inflation reduces its real value. Governments and households with loans benefit - e.g., mortgages become easier to repay. Prevent s Real Wage Rigidity Allows firms to reduce real wages without cutting nominal wages. During downturns, firms can avoid layoffs by freezing wages while inflation erodes real pay."
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            142.0,
+            88.0,
+            852.0,
+            234.0
+          ],
+          "poly": [
+            142.0,
+            88.0,
+            852.0,
+            88.0,
+            852.0,
+            234.0,
+            142.0,
+            234.0
+          ],
+          "html": "<table><tr><td>Benefit</td><td>Explanation</td><td>Why It Matters</td></tr><tr><td>Avoids Deflatiory<br>Spiral</td><td>A little inflation prevents the dangerous cycle of falling prices → delayed spending → falling demand → recession.</td><td>Japan's “Lost Decade” (1990s-2000s) shows how hard it is to escape deflation.</td></tr></table>",
+          "text": "Benefit Explanation Why It Matters Avoids Deflatiory Spiral A little inflation prevents the dangerous cycle of falling prices → delayed spending → falling demand → recession. Japan's “Lost Decade” (1990s-2000s) shows how hard it is to escape deflation."
+        },
+        {
+          "type": "table_caption",
+          "bbox": [
+            143.0,
+            274.0,
+            618.0,
+            288.0
+          ],
+          "poly": [
+            143.0,
+            274.0,
+            618.0,
+            274.0,
+            618.0,
+            288.0,
+            143.0,
+            288.0
+          ],
+          "text": "C. Key Factors That Determine the Impact of Inflation"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            143.0,
+            290.0,
+            852.0,
+            718.0
+          ],
+          "poly": [
+            143.0,
+            290.0,
+            852.0,
+            290.0,
+            852.0,
+            718.0,
+            143.0,
+            718.0
+          ],
+          "html": "<table><tr><td>Factor</td><td>Effect</td></tr><tr><td>Rate of<br>Inflation</td><td>Low (1-3%) → manageable; High (&gt;10%) → destabilizing; Hyperinflation (&gt;50%/month) → economic collapse (e.g., Zimbabwe, Venezuela).</td></tr><tr><td>Anticipated<br>vs<br>Unanticipated</td><td>If people expect 3% inflation, contracts adjust (e.g., wages, loans). Unanticipated inflation causes unfair redistribution.</td></tr><tr><td>Cause</td><td>Demand-pull inflation (from strong growth) is less harmful than cost-push (from supply shocks like oil crisis).</td></tr><tr><td>Relative to Other<br>Countries</td><td>If UK inflation is 5% but Eurozone is 7%, UK exports become more competitive.</td></tr><tr><td>Stability</td><td>Volatile inflation (e.g., jumping from 2% to 8% to 4%) causes uncertainty → deters investment.</td></tr></table>",
+          "text": "Factor Effect Rate of Inflation Low (1-3%) → manageable; High (&gt;10%) → destabilizing; Hyperinflation (&gt;50%/month) → economic collapse (e.g., Zimbabwe, Venezuela). Anticipated vs Unanticipated If people expect 3% inflation, contracts adjust (e.g., wages, loans). Unanticipated inflation causes unfair redistribution. Cause Demand-pull inflation (from strong growth) is less harmful than cost-push (from supply shocks like oil crisis). Relative to Other Countries If UK inflation is 5% but Eurozone is 7%, UK exports become more competitive. Stability Volatile inflation (e.g., jumping from 2% to 8% to 4%) causes uncertainty → deters investment."
+        },
+        {
+          "type": "title",
+          "bbox": [
+            143.0,
+            757.0,
+            595.0,
+            772.0
+          ],
+          "poly": [
+            143.0,
+            757.0,
+            595.0,
+            757.0,
+            595.0,
+            772.0,
+            143.0,
+            772.0
+          ],
+          "text": "# Real-World Example: UK 2021-2023 Inflation Surge"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            786.0,
+            853.0,
+            820.0
+          ],
+          "poly": [
+            173.0,
+            786.0,
+            853.0,
+            786.0,
+            853.0,
+            820.0,
+            173.0,
+            820.0
+          ],
+          "text": "· **Cause**: Cost-push (energy prices after Ukraine war, supply chain issues post-COVID) + demand-pull (pent-up spending)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            833.0,
+            676.0,
+            847.0
+          ],
+          "poly": [
+            173.0,
+            833.0,
+            676.0,
+            833.0,
+            676.0,
+            847.0,
+            173.0,
+            847.0
+          ],
+          "text": "· **CPI peaked at 11.1% in Oct 2022** - highest in 40 years."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            173.0,
+            862.0,
+            347.0,
+            875.0
+          ],
+          "poly": [
+            173.0,
+            862.0,
+            347.0,
+            862.0,
+            347.0,
+            875.0,
+            173.0,
+            875.0
+          ],
+          "text": "· **Consequences:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            231.0,
+            891.0,
+            694.0,
+            905.0
+          ],
+          "poly": [
+            231.0,
+            891.0,
+            694.0,
+            891.0,
+            694.0,
+            905.0,
+            231.0,
+            905.0
+          ],
+          "text": "· Real wages fell sharply → households cut spending."
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "page_size": [
+        1224,
+        1584
+      ],
+      "preproc_blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            230.0,
+            90.0,
+            792.0,
+            108.0
+          ],
+          "poly": [
+            230.0,
+            90.0,
+            792.0,
+            90.0,
+            792.0,
+            108.0,
+            230.0,
+            108.0
+          ],
+          "text": "- Bank of England raised interest rates to \\(5.25\\%\\) to curb demand."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            230.0,
+            118.0,
+            853.0,
+            155.0
+          ],
+          "poly": [
+            230.0,
+            118.0,
+            853.0,
+            118.0,
+            853.0,
+            155.0,
+            230.0,
+            155.0
+          ],
+          "text": "- Pensioners and savers hurt; borrowers benefited slightly from fixed mortgages."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            174.0,
+            165.0,
+            853.0,
+            202.0
+          ],
+          "poly": [
+            174.0,
+            165.0,
+            853.0,
+            165.0,
+            853.0,
+            202.0,
+            174.0,
+            202.0
+          ],
+          "text": "- Policy Response: Focus on reducing inflation to \\(2\\%\\) target via monetary tightening."
+        }
+      ]
+    }
+  ]
+}

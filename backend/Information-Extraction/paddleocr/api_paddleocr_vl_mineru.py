@@ -28,9 +28,9 @@ except ImportError:
     raise ImportError("请安装 paddleocr: pip install paddleocr")
 
 # ============ 配置 ============
-VL_MODEL_DIR = "/home/data/nongwa/workspace/model/02_OcrRag/PaddleOCR-VL-0.9B"
-LAYOUT_MODEL_DIR = "/home/data/nongwa/workspace/model/02_OcrRag/PP-DocLayoutV2"
-GPU_ID = "1"
+VL_MODEL_DIR = "/home/ubuntu/paddle/PaddleOCR-VL-0.9B"
+LAYOUT_MODEL_DIR = "/home/ubuntu/paddle/PP-DocLayoutV2"
+GPU_ID = "0"
 PORT = 8802
 HOST = "0.0.0.0"
 # ===============================

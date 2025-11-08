@@ -1,0 +1,385 @@
+[
+  {
+    "type": "image",
+    "img_path": "images/196a43e15c9b054e7a54ac0d27c0818d2bff103dd7d12c389b3d2f812ed49c08.jpg",
+    "image_caption": [
+      "Figure 10.13: Derived demand "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      47,
+      103,
+      351,
+      416
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/8307a5a000fcead5c2e2c260e5c238b927b6b539c90c28800ffd04fcf31f6957.jpg",
+    "image_caption": [
+      "Figure 10.14: Joint supply "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      45,
+      458,
+      364,
+      770
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "10.4 The functions of price in resource allocation ",
+    "text_level": 1,
+    "bbox": [
+      47,
+      809,
+      375,
+      854
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "As this chapter has shown,prices have a very important role in the allocation of resources in the market economy. ",
+    "bbox": [
+      47,
+      864,
+      429,
+      893
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The price mechanism works automatically; this was referred to by the economist Adam Smith(1723-90)as ‘the invisible hand'.The principles behind this process remain good today. ",
+    "bbox": [
+      478,
+      103,
+      872,
+      161
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Rationing ",
+    "text_level": 1,
+    "bbox": [
+      478,
+      179,
+      573,
+      196
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "In other situations,the price system can ration (limit) products in the market. The process of rationing is automatic.For example,a producermay wish to limit the supplyof productsso that they remain exclusive in the market.Exclusive products are likely to have a high price, such as designer jewellery or an upmarket sports car. A form of rationing will take place because of the products' high price. Demand is limited and ensures that it is in line with the quantity supplied to the market. ",
+    "bbox": [
+      478,
+      204,
+      862,
+      334
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Signalling and the transmission of preferences ",
+    "text_level": 1,
+    "bbox": [
+      478,
+      351,
+      807,
+      387
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Prices also act as a signal to both producers and consumers. Arise in the quantity demanded results in an increase in price, signalling to (telling) producers that they should put more of their products onto the market.In turn, if consumers withhold their demand,prices can be expected to fall.This signals to producers that less should be produced.The price mechanism works in such a way that the outcome is a new equilibrium position with consumers' demand equal to producers'supply. ",
+    "bbox": [
+      478,
+      395,
+      872,
+      526
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The price mechanism allows the wants of consumers to be made known to producers. This is called the transmission of preferences and is automatic.If consumers do not buy a particular product because it is not liked or it is too expensive, then the message is transmitted back to producers.If they wish to stay in business,producers should react by either improving the product,reducing its price or both. ",
+    "bbox": [
+      478,
+      530,
+      872,
+      647
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "KEYTERMS ",
+    "text_level": 1,
+    "bbox": [
+      495,
+      666,
+      596,
+      683
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "rationing:wherea producer limits the supply of products in the market to ensure the products remain exclusive. ",
+    "bbox": [
+      495,
+      694,
+      813,
+      736
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "signalling: where decisions taken by buyers or sellers are determined by price. ",
+    "bbox": [
+      493,
+      741,
+      848,
+      770
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "transmission of preferences: the automatic way in which the market allows the wants of consumers to be made known to producers. ",
+    "bbox": [
+      493,
+      773,
+      852,
+      816
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "discarded",
+    "text": "10 The interaction of demand and supply ",
+    "bbox": [
+      544,
+      56,
+      875,
+      71
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "discarded",
+    "text": "97 ",
+    "bbox": [
+      816,
+      946,
+      874,
+      968
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The provision of incentive ",
+    "text_level": 1,
+    "bbox": [
+      122,
+      103,
+      372,
+      122
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Price also acts as an incentive to buyersand sellers.Low prices and special offers such as discounts generally encourage consumers to buymore goods.Thisisbecause consumers get more satisfaction from consuming a product when they think they are getting a good deal. ",
+    "bbox": [
+      120,
+      128,
+      516,
+      202
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Higher prices can stop consumers purchasing a good; however, they can encourage suppliers to produce more for the market in a way that low prices can discourage their willingness to supply.If low prices persist,suppliers may well decide to exit a market. ",
+    "bbox": [
+      120,
+      207,
+      513,
+      236
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      552,
+      102,
+      926,
+      146
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "KEYTERM ",
+    "text_level": 1,
+    "bbox": [
+      566,
+      167,
+      658,
+      184
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "incentive:where low or high prices influence consumption and production by encouraging buyers to consume and sellers to produce. ",
+    "bbox": [
+      565,
+      195,
+      916,
+      238
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "THINKLIKEANECONOMIST ",
+    "text_level": 1,
+    "bbox": [
+      137,
+      271,
+      387,
+      287
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Winners and losers in the global coffee market ",
+    "text_level": 1,
+    "bbox": [
+      135,
+      303,
+      411,
+      335
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "The global demand for drinking coffee continues to grow. China is the latest market to seea sharp increase in the number of retail coffee outlets.The coffee shop market is dominated by the US giant Starbucks,which has around 3600 outlets in 150 cities in China. In 2018,Coca Cola purchased Costa from its UKowners and now has over 500 stores and ambitious plans for expansion.Both Starbucks and Costa face serious competition from Chinese-owned Luckin Coffee which has entered the market setting up 1800 new outlets in 2018,giving ita total of over 2400 outlets. ",
+    "bbox": [
+      137,
+      340,
+      442,
+      535
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Demand for coffee continues to grow in wellestablished markets such as the USA and the UK. ",
+    "bbox": [
+      137,
+      540,
+      462,
+      568
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "image",
+    "img_path": "images/85896dcac3743881b86fa7d655f13eca86453d41a34356cacd91b8a7a21e1c0b.jpg",
+    "image_caption": [
+      "Figure10.15:Global price of coffee beans,2009-2019 (\\$per pound) "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      467,
+      300,
+      885,
+      503
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Source:FromMacrotrends,Coffee Prices-45Year Historical Chart ",
+    "bbox": [
+      468,
+      535,
+      908,
+      550
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Evenso,the economics ofthecoffee marketdo notseem toaddup.Coffe farmers atthe bottom ofthesupply chain are losing out.The reason is the faling price of coffee beans on the global commoditymarket (see Figure 10.15). ",
+    "bbox": [
+      132,
+      568,
+      915,
+      597
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Much of the world's productionofraw coffeeis grown bysmallfrmersin Brazil,Colombia,Vietnam,Kenyaand Tanzania.These farmers,ingeneral,areunabletoinfluence themarketprice.Somemayhavea'fairpricc'arrangement withaprocessorand others may haveaspeciality crop which commands apremium price,but theyare the exception. Forthevastmajority,theirlivelihoodsare dependentonthe globalprice,which is determinedonthe UScommodity market.The human costoffalling pricesis not something many people considerwhen enjoying their cofee-maybe they should! ",
+    "bbox": [
+      135,
+      599,
+      919,
+      685
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "1 Is the volatility of the world price of coffee only a question of supply and demand?   \n2 Should coffee drinkers be concerned about the human costs of low coffee prices?   \n3 What can be done to improve the well-being of coffee farmers and by whom? ",
+    "bbox": [
+      137,
+      689,
+      710,
+      743
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "discarded",
+    "text": "CAMBRIDGE INTERNATIONAL AS & A LEVEL ECONOMICS: COURSEBOOK ",
+    "bbox": [
+      142,
+      54,
+      743,
+      70
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "discarded",
+    "text": "98 ",
+    "bbox": [
+      120,
+      952,
+      142,
+      964
+    ],
+    "page_idx": 1
+  }
+]

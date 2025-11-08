@@ -1,0 +1,12 @@
+{
+  "file_id": "8513f103-58f5-4197-bba2-90a628b5221d",
+  "filename": "Section 1.pdf",
+  "extraction_mode": "paddleocr_vl",
+  "total_pages": 30,
+  "total_images": 47,
+  "extraction_time": "2025-11-07T22:52:01.919136",
+  "layout_files": {
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/8513f103-58f5-4197-bba2-90a628b5221d/paddleocr_vl_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/8513f103-58f5-4197-bba2-90a628b5221d/paddleocr_vl_content_list.json"
+  }
+}

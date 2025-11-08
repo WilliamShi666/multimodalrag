@@ -1,0 +1,13 @@
+{
+  "file_id": "e0e56409-e6c9-4c45-8cb8-d03c88dce6ed",
+  "filename": "Section 1.pdf",
+  "extraction_mode": "mineru",
+  "total_pages": 30,
+  "total_images": 24,
+  "extraction_time": "2025-11-07T23:09:13.646784",
+  "layout_files": {
+    "middle_json": "/home/ubuntu/multimodalrag/backend/output/extraction_results/e0e56409-e6c9-4c45-8cb8-d03c88dce6ed/mineru_middle_json.json",
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/e0e56409-e6c9-4c45-8cb8-d03c88dce6ed/mineru_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/e0e56409-e6c9-4c45-8cb8-d03c88dce6ed/mineru_content_list.json"
+  }
+}

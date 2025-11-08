@@ -24,26 +24,41 @@ import pymupdf4llm
 import fitz 
 from PIL import Image 
 from pdf2image import convert_from_bytes
-import uvicorn 
-import httpx 
+import uvicorn
+import httpx
+import logging
 from llm_extraction import PAGES_PER_REQUEST, CONCURRENT_REQUESTS
-from dotenv import load_dotenv 
+from dotenv import load_dotenv
 
-# 加载 backend/.env 文件
-env_path = Path(__file__).parent.parent.parent.parent / '.env'
+# 加载 backend/.env 文件（统一使用 backend/.env）
+# 注意：本文件位于 backend/Information-Extraction/unified/
+# 因此向上三级即为 backend 目录
+env_path = Path(__file__).parent.parent.parent / '.env'
 load_dotenv(dotenv_path=env_path, override=True)
+
+# 设置日志
+log_dir = Path(__file__).parent.parent.parent / 'logs'
+log_dir.mkdir(parents=True, exist_ok=True)
+logging.basicConfig(
+    filename=log_dir / 'upload.log',
+    level=logging.INFO,
+    format='%(asctime)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
 
 # ============ 配置 ============
 
 # 从环境变量读取配置，如果没有则使用默认值
 UPLOAD_BASE_DIR = Path(os.getenv(
     "UPLOAD_BASE_DIR",
-    "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG/backend/uploads"
+    # 回退到项目内默认路径，避免硬编码为其他环境的绝对路径
+    "/home/ubuntu/multimodalrag/backend/output/uploads"
 ))
 
 EXTRACTION_RESULTS_DIR = Path(os.getenv(
     "EXTRACTION_RESULTS_DIR",
-    "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG/backend/extraction_results"
+    # 回退到项目内默认路径
+    "/home/ubuntu/multimodalrag/backend/output/extraction_results"
 ))
 
 # 文件大小限制（MB）
@@ -79,7 +94,8 @@ EXTRACTION_RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 # 挂载静态文件目录（MinerU可视化图片）
 MINERU_VIZ_DIR = Path(os.getenv(
     "MINERU_VIZ_DIR",
-    "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/mineru_visualizations"
+    # 回退到项目内默认路径
+    "/home/ubuntu/multimodalrag/backend/mineru_visualizations"
 ))
 MINERU_VIZ_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -227,14 +243,14 @@ class PDFExtractionService:
                 buffer.seek(0)
                 img_base64 = base64.b64encode(buffer.read()).decode('utf-8')
                 
-                filename = img_file.name
+                img_filename = img_file.name
                 page_num = 1
-                match = re.search(r'(\d+)', filename)
+                match = re.search(r'(\d+)', img_filename)
                 if match:
                     page_num = int(match.group(1))
                 
                 images_data.append({
-                    "filename": filename,
+                    "filename": img_filename,
                     "base64": img_base64,
                     "page_num": page_num
                 })
@@ -255,14 +271,14 @@ class PDFExtractionService:
                 buffer.seek(0)
                 img_base64 = base64.b64encode(buffer.read()).decode('utf-8')
                 
-                filename = f"page_{page_num + 1}_full.png"
+                img_filename = f"page_{page_num + 1}_full.png"
                 images_data.append({
-                    "filename": filename,
+                    "filename": img_filename,
                     "base64": img_base64,
                     "page_num": page_num + 1
                 })
                 
-                markdown_parts.append(f"\n![{filename}](images/{filename})\n")
+                markdown_parts.append(f"\n![{img_filename}](images/{img_filename})\n")
                 pix = None
                 
             except Exception as e:
@@ -551,7 +567,7 @@ async def call_chunking_service(
         切分结果
     """
     try:
-        async with httpx.AsyncClient(timeout=300.0) as client:
+        async with httpx.AsyncClient(timeout=None) as client:
             response = await client.post(
                 f"{CHUNKING_SERVICE_URL}/chunk",
                 json={
@@ -656,7 +672,7 @@ async def call_milvus_api(
 
         collection_name = knowledge_base_id or "default_collection"
 
-        async with httpx.AsyncClient(timeout=300.0) as client:
+        async with httpx.AsyncClient(timeout=None) as client:
             # 调用 Milvus API 的 /upload_json 端点
             response = await client.post(
                 f"{MILVUS_API_URL}/upload_json",
@@ -728,6 +744,7 @@ async def upload_pdf(
     Returns:
         上传结果，包含文件信息、提取结果和切分结果（如果启用）
     """
+    logger.info(f"[V1] Upload started: file={file.filename}, kb_id={knowledge_base_id}, auto_extract={auto_extract}, extraction_mode={extraction_mode}")
     try:
         # 1. 验证文件类型
         if not file.filename or not file.filename.lower().endswith('.pdf'):
@@ -768,6 +785,7 @@ async def upload_pdf(
         # 5. 保存文件到本地
         with open(file_path, 'wb') as f:
             f.write(content)
+        logger.info(f"[V1] File saved: file_id={file_id}, path={file_path}, size={file_size}")
 
         # 6. 准备返回数据
         response_data = {
@@ -781,6 +799,7 @@ async def upload_pdf(
 
         # 7. 如果启用自动提取，执行提取操作
         if auto_extract:
+            logger.info(f"[V1] Starting extraction: mode={extraction_mode}, file_id={file_id}")
             try:
                 if extraction_mode == "fast":
                     extraction_result = await service.extract_fast(
@@ -840,9 +859,11 @@ async def upload_pdf(
                     'filename': extraction_result.get('filename', safe_filename),
                     'metadata': extraction_result.get('metadata', {})
                 }
+                logger.info(f"[V1] Extraction completed: file_id={file_id}, pages={extraction_result.get('metadata', {}).get('total_pages')}, images={extraction_result.get('metadata', {}).get('total_images')}")
 
                 # 9. 如果启用自动切分，执行切分操作
                 if auto_chunk and CHUNKING_SERVICE_ENABLED:
+                    logger.info(f"[V1] Starting chunking: method={chunking_method}, file_id={file_id}")
                     try:
                         chunking_result = await call_chunking_service(
                             markdown=extraction_result.get('markdown', ''),
@@ -870,9 +891,11 @@ async def upload_pdf(
                             'chunks': chunking_result.get('chunks', []),
                             'chunk_stats': chunking_result.get('chunk_stats', {})
                         }
+                        logger.info(f"[V1] Chunking completed: file_id={file_id}, total_chunks={chunking_result.get('chunk_stats', {}).get('total_chunks')}")
 
                         # 10. 如果启用了Milvus API，存储chunks到向量数据库
                         if MILVUS_API_ENABLED:
+                            logger.info(f"[V1] Starting Milvus storage: file_id={file_id}, kb_id={knowledge_base_id}")
                             try:
                                 chunks = chunking_result.get('chunks', [])
                                 storage_result = await call_milvus_api(
@@ -889,10 +912,12 @@ async def upload_pdf(
                                     'collection_name': storage_result.get('collection_name'),
                                     'storage_file_id': storage_result.get('file_id')
                                 }
+                                logger.info(f"[V1] Milvus storage completed: file_id={file_id}, inserted={storage_result.get('inserted_count')}")
 
                                 print(f"✓ 成功存储 {storage_result.get('inserted_count')} 个chunks到Milvus")
 
                             except Exception as storage_error:
+                                logger.error(f"[V1] Milvus storage failed: file_id={file_id}, error={storage_error}")
                                 print(f"✗ 存储到Milvus失败: {storage_error}")
                                 import traceback
                                 traceback.print_exc()
@@ -907,6 +932,7 @@ async def upload_pdf(
                             }
 
                     except Exception as chunk_error:
+                        logger.error(f"[V1] Chunking failed: file_id={file_id}, error={chunk_error}")
                         print(f"✗ 自动切分失败: {chunk_error}")
                         import traceback
                         traceback.print_exc()
@@ -921,6 +947,7 @@ async def upload_pdf(
                     }
 
             except Exception as e:
+                logger.error(f"[V1] Extraction failed: file_id={file_id}, error={e}")
                 print(f"✗ 自动提取失败: {e}")
                 import traceback
                 traceback.print_exc()
@@ -938,6 +965,7 @@ async def upload_pdf(
         if response_data.get('storage', {}).get('status') == 'completed':
             success_msg += "，已入库"
 
+        logger.info(f"[V1] Upload completed successfully: file_id={file_id}, {success_msg}")
         return UploadResponse(
             success=True,
             message=success_msg,
@@ -945,6 +973,7 @@ async def upload_pdf(
         )
 
     except Exception as e:
+        logger.error(f"[V1] Upload failed: file={file.filename}, error={e}")
         print(f"文件上传失败: {e}")
         import traceback
         traceback.print_exc()
@@ -989,10 +1018,11 @@ async def upload_pdf_v2(
     Returns:
         上传结果，包含文件信息、提取结果和切分结果（如果启用）
     """
+    logger.info(f"[V2] Upload started: file={file.filename}, kb_id={knowledge_base_id}, auto_extract={auto_extract}, extraction_mode={extraction_mode}")
     try:
         # 导入OCR v2提取器
         from ocr_v2_extractors import create_ocr_extractor
-        
+
         # 1. 验证文件类型
         if not file.filename or not file.filename.lower().endswith('.pdf'):
             return UploadResponse(
@@ -1037,6 +1067,7 @@ async def upload_pdf_v2(
         print(f"✓ 保存文件到: {file_path}")
         with open(file_path, 'wb') as f:
             f.write(content)
+        logger.info(f"[V2] File saved: file_id={file_id}, path={file_path}, size={file_size}")
 
         # 构建响应数据
         response_data = {
@@ -1053,6 +1084,7 @@ async def upload_pdf_v2(
 
         # 6. 如果启用了自动提取
         if auto_extract:
+            logger.info(f"[V2] Starting extraction: mode={extraction_mode}, file_id={file_id}")
             print(f"✓ 开始OCR 2.0提取，方法: {extraction_mode}")
             try:
                 # 创建OCR提取器
@@ -1085,7 +1117,31 @@ async def upload_pdf_v2(
                         }
                         json.dump(output_data, f, ensure_ascii=False, indent=2)
                     print(f"  ✓ 保存完整数据: {output_json_file}")
-                
+
+                # 2.5. 提取并保存 base64 图片到物理文件
+                images_dict = raw_data.get('images', {})
+                if images_dict:
+                    images_dir = extraction_dir / "images"
+                    images_dir.mkdir(exist_ok=True)
+
+                    saved_image_count = 0
+                    for img_path_str, img_base64 in images_dict.items():
+                        try:
+                            # 提取文件名 (e.g., "images/xxx.png" -> "xxx.png")
+                            img_filename = Path(img_path_str).name
+                            img_file_path = images_dir / img_filename
+
+                            # 解码 base64 并保存
+                            img_bytes = base64.b64decode(img_base64)
+                            with open(img_file_path, 'wb') as f:
+                                f.write(img_bytes)
+                            saved_image_count += 1
+                        except Exception as e:
+                            print(f"  ⚠ 保存图片失败 {img_filename}: {e}")
+
+                    if saved_image_count > 0:
+                        print(f"  ✓ 保存图片文件: {saved_image_count} 张 -> {images_dir}")
+
                 # 3. 分开保存 layout_info 的各个部分（如果存在）
                 layout_info = extraction_result.get('layout_info', {})
                 saved_layout_files = {}
@@ -1177,6 +1233,7 @@ async def upload_pdf_v2(
                         chunk_payload = {
                             'output_json': output_json_for_chunk,
                             'result_key': result_key,
+                            'file_id': file_id,  # 传递file_id用于构建图片URL
                             'config': {
                                 'method': chunking_method,  # ocr_aware 或 layout_based
                                 'chunk_size': chunk_size,
@@ -1189,7 +1246,7 @@ async def upload_pdf_v2(
                         }
 
                         print(f"\n🌐 调用切分服务...")
-                        async with httpx.AsyncClient(timeout=300.0) as client:
+                        async with httpx.AsyncClient(timeout=None) as client:
                             chunk_response = await client.post(chunk_url, json=chunk_payload)
                         
                         print(f"  - 响应状态码: {chunk_response.status_code}")
@@ -1266,7 +1323,7 @@ async def upload_pdf_v2(
                                     print(f"  - File ID: {file_id}")
                                     print(f"  - Result Key: {result_key}")
                                     
-                                    async with httpx.AsyncClient(timeout=300.0) as client:
+                                    async with httpx.AsyncClient(timeout=None) as client:
                                         storage_response = await client.post(storage_url, json=storage_payload)
                                     
                                     print(f"  - 响应状态码: {storage_response.status_code}")
@@ -1358,6 +1415,7 @@ async def upload_pdf_v2(
         if response_data.get('storage', {}).get('status') == 'completed':
             success_msg += "，已入库"
 
+        logger.info(f"[V2] Upload completed successfully: file_id={file_id}, {success_msg}")
         return UploadResponse(
             success=True,
             message=success_msg,
@@ -1365,6 +1423,7 @@ async def upload_pdf_v2(
         )
 
     except Exception as e:
+        logger.error(f"[V2] Upload failed: file={file.filename}, error={e}")
         print(f"文件上传失败 (OCR 2.0): {e}")
         import traceback
         traceback.print_exc()

@@ -1,0 +1,13 @@
+{
+  "file_id": "1ee59be8-f50b-47e8-b907-364e8a3e019d",
+  "filename": "IG Econ 4.8 Inflation and deflation.pdf",
+  "extraction_mode": "deepseek",
+  "total_pages": 13,
+  "total_images": 3,
+  "extraction_time": "2025-11-05T16:26:06.496710",
+  "layout_files": {
+    "middle_json": "/home/ubuntu/multimodalrag/backend/output/extraction_results/1ee59be8-f50b-47e8-b907-364e8a3e019d/deepseek_middle_json.json",
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/1ee59be8-f50b-47e8-b907-364e8a3e019d/deepseek_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/1ee59be8-f50b-47e8-b907-364e8a3e019d/deepseek_content_list.json"
+  }
+}

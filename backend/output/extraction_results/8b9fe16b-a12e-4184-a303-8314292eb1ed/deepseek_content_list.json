@@ -1,0 +1,808 @@
+[
+  {
+    "type": "title",
+    "bbox": [
+      145.0,
+      91.0,
+      377.0,
+      108.0
+    ],
+    "page_idx": 0,
+    "text": "#### 2.1-2.9 How markets work",
+    "text_level": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      145.0,
+      121.0,
+      845.0,
+      182.0
+    ],
+    "page_idx": 0,
+    "text": "Economy: an area where people and firms produce, trade and consume goods and services. This can vary in size- from your local town to your country, or the globe itself."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      145.0,
+      195.0,
+      492.0,
+      213.0
+    ],
+    "page_idx": 0,
+    "text": "## Microeconomics and Macroeconomics",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      145.0,
+      226.0,
+      848.0,
+      288.0
+    ],
+    "page_idx": 0,
+    "text": "Microeconomics is the study of individual markets. For example: studying the effect of a price change on the demand for a good. Microeconomic decision makers are producers and consumers (who directly operate in markets)"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      145.0,
+      300.0,
+      843.0,
+      384.0
+    ],
+    "page_idx": 0,
+    "text": "Macroeconomics is the study of an entire economy, as a whole. Examples include studying the total size of the economy or the unemployment rate, among other things. Macroeconomic decisions are made by the government of the particular economy - a town, state or country)"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      145.0,
+      397.0,
+      534.0,
+      415.0
+    ],
+    "page_idx": 0,
+    "text": "## The Role of Markets in Allocating Resources",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      428.0,
+      845.0,
+      532.0
+    ],
+    "page_idx": 0,
+    "text": "Resource allocation: the way in which economies decide what goods and services to provide, how to produce them and who to produce them for. These questions- what to produce, how to produce, and for whom to produce - are termed 'the basic economic questions'. In short, resource allocation is the way in which economies solve the three basic economics questions."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      545.0,
+      854.0,
+      607.0
+    ],
+    "page_idx": 0,
+    "text": "Market is any set of arrangement that brings together all the producers and consumers of a good or service, so they may engage in exchange. Example: a market for soft drinks."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      619.0,
+      849.0,
+      744.0
+    ],
+    "page_idx": 0,
+    "text": "Goods and services are bought and sold in a market at an equilibrium price where demand and supply are equal. This is called the price mechanism. It helps answer the three basic economic questions. Producers will produce the good that consumers demand the most, it will be produced in a way that is cost- efficient, and will be produced for those who are willing and able to buy the product. More on these topics below:"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      145.0,
+      758.0,
+      223.0,
+      775.0
+    ],
+    "page_idx": 0,
+    "text": "## Demand",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      789.0,
+      850.0,
+      893.0
+    ],
+    "page_idx": 0,
+    "text": "Demand is the want and willingness of consumers to buy a good or services at a given price. Effective demand is where the willingness to buy is backed by the ability to pay. For example, when you want a laptop but you don't have the money, it is called demand. When you do have the money to buy it, it is called effective demand."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      90.0,
+      852.0,
+      172.0
+    ],
+    "page_idx": 1,
+    "text": "The effective demand for a particular good or service is called quantity demanded. (Individual demand is the demand from one consumer, while market demand for a product is the total (aggregate) demand for the product, or the sum of all individual demands of consumers)."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      143.0,
+      185.0,
+      852.0,
+      312.0
+    ],
+    "page_idx": 1,
+    "text": "The law of demand states that an increase in price leads to a decrease in demand, and a decrease in price leads to an increase in demand (it's an inverse relationship between price and demand. However it's worth noting that an increase in demand leads to an increase in price and a decrease in demand leads to a decrease in price. The law of demand is established with respect to changes in price, not demand, hence the difference)."
+  },
+  {
+    "type": "image",
+    "bbox": [
+      147.0,
+      327.0,
+      515.0,
+      585.0
+    ],
+    "page_idx": 1,
+    "img_path": "images/10813dbc5bc84a138662e5a8a8dbbf59.png",
+    "image_caption": [
+      "This image displays a graph with two axes. The x-axis is labeled \"Quantity Demanded\" and the y-axis is labeled \"Price\". There is a straight line on the graph that passes through points A and B. Point A is labeled \"A\" and point B is labeled \"B\". There is a horizontal line that is parallel to the y-axis at the price level of 80. There is a vertical line that is parallel to the x-axis at the quantity demanded of 300. The graph is drawn in a simple, 2D style."
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "text",
+    "bbox": [
+      518.0,
+      575.0,
+      835.0,
+      593.0
+    ],
+    "page_idx": 1,
+    "text": "This is an example of a demand curve"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      596.0,
+      270.0,
+      613.0
+    ],
+    "page_idx": 1,
+    "text": "for Coca- Cola."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      617.0,
+      833.0,
+      656.0
+    ],
+    "page_idx": 1,
+    "text": "Here, a decrease in price from 80 to 60 has increased its quantity demanded from 300 to 500."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      660.0,
+      839.0,
+      722.0
+    ],
+    "page_idx": 1,
+    "text": "The increase in quantity demanded due to changes in price (without changes in other factors) is called an extension in demand. Here the extension in demand is from A to B."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      735.0,
+      850.0,
+      819.0
+    ],
+    "page_idx": 1,
+    "text": "In the above example, an increase in price from 60 to 80, will decreased the quantity demanded from 500 to 300. The decrease in quantity demanded due to the changes in price (without changes in other factors) is called a contraction in demand. Here the contraction in demand will be from B to A."
+  },
+  {
+    "type": "image",
+    "bbox": [
+      152.0,
+      90.0,
+      546.0,
+      333.0
+    ],
+    "page_idx": 2,
+    "img_path": "images/042585759f074de08b78bc8f8a27f573.png",
+    "image_caption": [
+      "这是一张展示价格与需求关系的图表。图表的背景是白色的，横轴（X轴）表示需求量，纵轴（Y轴）表示价格。\n\n1. **坐标轴**\n   - 横轴（X轴）从0到700，单位未明确标注，但通常可能是价格或数量。\n   - 纵轴（Y轴）从0到100，单位未明确标注，但通常可能是价格或数量。\n\n2. **曲线**\n   - 图中有一条红色的向下倾斜的曲线，表示需求与价格之间的关系。这条曲线从左上方向右下方延伸，表明随着价格的下降，需求量上升。\n\n3. **关键点**\n   - 在曲线上有两个标记点：A和B。\n     - A点位于曲线上方，表示需求量为60时的价格。\n     - B点位于曲线上方，表示需求量为60时的价格。\n   - 在曲线上方还有一段水平虚线，表示需求量为60时的价格。\n\n4. **文字**\n   - 在曲线上有两个字母标记：A和B。\n   - 在图表右侧有一个字母标记：D。\n   - 在图表左侧有一个字母标记：C。\n\n5. **其他元素**\n   - 没有其他明显的物体、背景、风景或手势。\n\n**风格**\n这张图是一幅简单的线条图，用于展示经济学中的需求曲线。它使用红色线条和黑色文字来清晰地表达数据关系，没有复杂的装饰或颜色变化。\n\n**总结**\n这张图表展示了需求与价格之间的关系，通过一条向下倾斜的红色曲线来表现。图中标记了两个重要的价格点A和B，以及一个水平虚线表示另一个价格点D。整体风格简洁明了，适合用于经济学教学或分析。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "image_caption",
+    "bbox": [
+      270.0,
+      343.0,
+      439.0,
+      359.0
+    ],
+    "page_idx": 2,
+    "text": "<center>Quantity Demanded </center>"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      553.0,
+      346.0,
+      826.0,
+      363.0
+    ],
+    "page_idx": 2,
+    "text": "In this example, there is a rise in"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      367.0,
+      855.0,
+      430.0
+    ],
+    "page_idx": 2,
+    "text": "the demand of Coca- Cola from 500 to 600, without any change in price. A rise in the demand for a product due to the changes in other factors (excluding price) causes the demand curve to shift to the right (from A to B)."
+  },
+  {
+    "type": "image",
+    "bbox": [
+      150.0,
+      446.0,
+      540.0,
+      688.0
+    ],
+    "page_idx": 2,
+    "img_path": "images/453a987638614696b7915f0f0b43c54d.png",
+    "image_caption": [
+      "这是一张展示价格与需求关系的图表。图表的背景是白色的，横轴（X轴）表示需求量，纵轴（Y轴）表示价格。\n\n1. **坐标轴**\n   - 横轴（X轴）从0到500，刻度间隔为100。\n   - 纵轴（Y轴）从0到100，刻度间隔为10。\n\n2. **曲线**\n   - 图中有一条红色的向下倾斜的曲线，表示需求量和价格之间的关系。这条曲线被称为需求曲线（Demand Curve）。\n\n3. **关键点**\n   - 在曲线上有两个标记点：\n     - 点A位于曲线上方，表示需求量为60时的价格。\n     - 点D位于曲线下方，表示需求量为400时的价格。\n   - 在曲线上方有一个矩形框，标注了两个字母：\n     - 左上角标注有字母“B”。\n     - 右下角标注有字母“A”。\n   - 在曲线下方有一个矩形框，标注了两个字母：\n     - 左下角标注有字母“D1”。\n     - 右上角没有标注字母。\n\n4. **其他元素**\n   - 在曲线上方靠近点A处，有一个小矩形框，标注了字母“A”。\n   - 在曲线上方靠近点D处，有一个小矩形框，标注了字母“D1”。\n\n5. **风格**\n   - 该图是一幅简单的线条画，用于展示经济学中的需求曲线概念。整体风格简洁明了，没有复杂的图案或颜色变化。\n\n6. **文字内容**\n   - 图中的文字均为黑色，分别标注在曲线上方的矩形框中。\n\n**总结**\n这张图表展示了需求曲线及其相关点，通过曲线上方的矩形框和下方的矩形框来强调特定的需求量和价格组合。这种图示常用于经济学教学和研究中，帮助理解市场需求和价格之间的关系。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "image_caption",
+    "bbox": [
+      270.0,
+      694.0,
+      436.0,
+      711.0
+    ],
+    "page_idx": 2,
+    "text": "<center>Quantity Demanded </center>"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      716.0,
+      844.0,
+      756.0
+    ],
+    "page_idx": 2,
+    "text": "In this example, there is a fall in demand of Coca- Cola from 500 to 400, without any change in price."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      758.0,
+      818.0,
+      799.0
+    ],
+    "page_idx": 2,
+    "text": "A fall in demand for a product due to the changes in other factors (excluding price) causes the demand curve to shift to the left (from A to B)."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      812.0,
+      271.0,
+      829.0
+    ],
+    "page_idx": 2,
+    "text": "Advertisement"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      843.0,
+      539.0,
+      861.0
+    ],
+    "page_idx": 2,
+    "text": "Factors that cause shifts in a demand curve:"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      90.0,
+      852.0,
+      156.0
+    ],
+    "page_idx": 3,
+    "text": "- Consumer incomes: a rise in consumers' incomes increases demand, causing a shift to right. Similarly, a fall in incomes will shift the demand curve to the left."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      163.0,
+      840.0,
+      205.0
+    ],
+    "page_idx": 3,
+    "text": "- Taxes on incomes: a rise in tax on incomes means less demand, causing a shift to the left; and vice versa."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      216.0,
+      852.0,
+      323.0
+    ],
+    "page_idx": 3,
+    "text": "- Price of substitutes: Substitutes are goods that can be used instead of a particular product. Example: tea and coffee are substitutes (they are used for similar purposes). A rise in the price of a substitute causes a rise in the demand for the product, causing the demand curve to shift to the right; and vice versa."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      334.0,
+      844.0,
+      440.0
+    ],
+    "page_idx": 3,
+    "text": "- Price of complements: Complements are goods that are used along with another product. For example, printers and ink cartridges are complements. A rise in the price of a complementary good will reduce the demand for the particular product, causing the demand curve to shift to the left; and vice versa."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      451.0,
+      830.0,
+      515.0
+    ],
+    "page_idx": 3,
+    "text": "- Changes in consumer tastes and fashion: for example, the demand for DVDs have fallen since the advent of streaming services like Netflix, which has caused the demand curve for DVDs to shift to the left."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      525.0,
+      843.0,
+      589.0
+    ],
+    "page_idx": 3,
+    "text": "- Degree of Advertising: when a good is very effectively advertised (Coke and Pepsi are good examples), its demand rises, causing a shift to the right. Lower advertising shifts the demand curve to the left."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      600.0,
+      822.0,
+      641.0
+    ],
+    "page_idx": 3,
+    "text": "- Change in population: A rise in the population will raise demand, and vice versa."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      653.0,
+      820.0,
+      693.0
+    ],
+    "page_idx": 3,
+    "text": "- Other factors, such as weather, natural disasters, laws, interest rates etc. can also shift the demand curve."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      707.0,
+      206.0,
+      725.0
+    ],
+    "page_idx": 3,
+    "text": "Supply"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      737.0,
+      841.0,
+      800.0
+    ],
+    "page_idx": 3,
+    "text": "Supply is the want and willingness of producers to supply a good or services at a given price. The amount of goods or services producers are willing to make and supply is called quantity supplied."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      801.0,
+      836.0,
+      865.0
+    ],
+    "page_idx": 3,
+    "text": "(Market supply refers to the amount of goods and services all producers supplying that particular product are willing to supply or the sum of individual supplies of all producers)."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      143.0,
+      89.0,
+      845.0,
+      216.0
+    ],
+    "page_idx": 4,
+    "text": "The law of supply states that an increase in price leads to a increase in supply, and a decrease in price leads to an decrease in supply (there is a positive relationship between price and supply. However it's also worth noting that, an increase in supply leads to a decrease in price and a decrease in supply leads to an increase in price. The law of supply is established with respect to changes in price, not supply, hence the difference)."
+  },
+  {
+    "type": "image",
+    "bbox": [
+      144.0,
+      229.0,
+      496.0,
+      470.0
+    ],
+    "page_idx": 4,
+    "img_path": "images/137b3111f0d64371b40ae451c88af170.png",
+    "image_caption": [
+      "这是一张展示价格与数量关系的图表。图表的背景是白色的，横轴表示“Quantity Supplied”（数量供应），纵轴表示“Price”（价格）。\n\n1. **坐标轴**\n   - 横轴（X轴）从0到800，标注有“Quantity Supplied”（数量供应）。\n   - 纵轴（Y轴）从0到100，标注有“Price”（价格）。\n\n2. **曲线**\n   - 一条绿色的曲线从左上方向右下方延伸，表示随着数量的增加，价格逐渐上升。\n\n3. **关键点**\n   - 在曲线上有三个标记点：\n     - A点位于大约400的位置，标注有“A”。\n     - B点位于大约600的位置，标注有“B”。\n     - S点位于大约800的位置，标注有“S”。\n\n4. **箭头**\n   - 在图的左侧有一个向上的箭头，旁边写着“Price”（价格）。\n\n5. **网格线**\n   - 图中有水平和垂直的虚线网格线，帮助更精确地定位数据点。\n\n6. **风格**\n   - 该图采用简单的线条和色块来展示数据，没有复杂的图案或装饰，属于一种简洁明了的图表形式。\n\n总结来说，这张图表展示了某种商品或服务的价格与其供应量之间的关系，通过一条上升的曲线清晰地表现出来。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "text",
+    "bbox": [
+      500.0,
+      454.0,
+      848.0,
+      472.0
+    ],
+    "page_idx": 4,
+    "text": "This is an example of a supply curve for a"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      476.0,
+      219.0,
+      493.0
+    ],
+    "page_idx": 4,
+    "text": "product."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      497.0,
+      825.0,
+      536.0
+    ],
+    "page_idx": 4,
+    "text": "Here, an increase in price from 60 to 80, has increased its quantity supplied from 500 to 700."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      540.0,
+      772.0,
+      580.0
+    ],
+    "page_idx": 4,
+    "text": "The increase in supply due to changes in price (without changes in other factors) is called an extension in supply."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      593.0,
+      270.0,
+      609.0
+    ],
+    "page_idx": 4,
+    "text": "Advertisement"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      623.0,
+      825.0,
+      685.0
+    ],
+    "page_idx": 4,
+    "text": "A decrease in price from 80 to 60, will decreased the supply from 700 to 500. The decrease in quantity supplied due to changes in price (without the changes in other factors) is called a contraction in supply."
+  },
+  {
+    "type": "image",
+    "bbox": [
+      151.0,
+      95.0,
+      473.0,
+      310.0
+    ],
+    "page_idx": 5,
+    "img_path": "images/45e8319b68da44bd902f971c13e71ae9.png",
+    "image_caption": [
+      "这是一张展示价格与数量关系的图表。图表的背景是白色的，横轴（X轴）表示数量，纵轴（Y轴）表示价格。图中包含两条绿色的斜线，分别从左上方向右下方延伸，并在中间部分相交。\n\n- **左上角**有一个标注为“A”的点，位于大约500个单位的数量处，价格约为70。\n- **右上角**有一个标注为“B”的点，位于大约700个单位的数量处，价格约为70。\n- 在两条绿色斜线的交叉处，有一个矩形框，框内标注了两个字母“S”和“S1”。\n  - “S”位于右上角，靠近“B”点。\n  - “S1”位于左上角，靠近“A”点。\n  \n整个图表展示了不同数量下的价格关系，通过两条斜线可以推测出随着数量的增加，价格保持不变或呈线性下降。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "image_caption",
+    "bbox": [
+      266.0,
+      306.0,
+      390.0,
+      321.0
+    ],
+    "page_idx": 5,
+    "text": "<center>Quantity Supplied </center>"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      330.0,
+      850.0,
+      392.0
+    ],
+    "page_idx": 5,
+    "text": "In this example, there is a rise in the supply of a product from 500 to 700, without any change in price. A rise in the supply for a product due to the changes in other factors (excluding price) causes a shift to the right."
+  },
+  {
+    "type": "image",
+    "bbox": [
+      158.0,
+      411.0,
+      485.0,
+      635.0
+    ],
+    "page_idx": 5,
+    "img_path": "images/822ce04507bd45b79e6ef5f7efe340df.png",
+    "image_caption": [
+      "这是一张展示价格与供应量关系的图表。图表的背景是白色的，横轴表示“Quantity Supplied”（供应量），纵轴表示“Price”（价格）。\n\n- **坐标轴**:\n  - 横轴（X轴）从0到800，标注为“Quantity Supplied”（供应量）。\n  - 纵轴（Y轴）从0到100，标注为“Price”（价格）。\n  \n- **曲线**:\n  - 一条绿色的曲线从左下角开始，逐渐上升至右上角，表示随着供应量的增加，价格也随之上升。\n\n- **关键点**:\n  - 在供应量的50处，有一个标记点B，对应的价格约为50。\n  - 在供应量的200处，有一个标记点A，对应的价格约为200。\n  - 在供应量的600处，有一个标记点S，对应的价格约为600。\n\n- **其他元素**:\n  - 在供应量的50处，有一条绿色的直线连接到点B，表示一条平行于横轴的直线。\n  - 在供应量的200处，有一条绿色的直线连接到点A，表示一条平行于横轴的直线。\n  - 在供应量的600处，有一条绿色的直线连接到点S，表示一条平行于横轴的直线。\n\n这张图通过简洁的线条和标注，清晰地展示了在不同供应量下，价格的变化趋势。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "image_caption",
+    "bbox": [
+      276.0,
+      624.0,
+      400.0,
+      639.0
+    ],
+    "page_idx": 5,
+    "text": "<center>Quantity Supplied </center>"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      653.0,
+      828.0,
+      715.0
+    ],
+    "page_idx": 5,
+    "text": "A fall in supply from 500 to 300, without any changes in price is also shown. A fall in the supply for a product due to the changes in other factors (excluding price) causes a shift to the left."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      728.0,
+      511.0,
+      747.0
+    ],
+    "page_idx": 5,
+    "text": "Factors that cause shifts in supply curve:"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      173.0,
+      759.0,
+      855.0,
+      864.0
+    ],
+    "page_idx": 5,
+    "text": "- Changes in cost of production: when the cost of factors to produce the good falls, producers can produce and supply more products cheaply, causing a shift in the supply curve to the right. A subsidy\\*, which lowers the cost of production also shifts the supply curve right. When cost of production rises, supply falls, causing the supply curve to shift to the left."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      170.0,
+      90.0,
+      849.0,
+      355.0
+    ],
+    "page_idx": 6,
+    "text": "- Changes in the quantity of resources available: when the amount of resources available rises, the supply rises; and vice versa.- Technological changes: an introduction of new technology will increase the ability to produce more products, causing a shift to the right in the supply curve.- The profitability of other products: if a certain product is seen to be more profitable than the one currently being produced, producers might shift to producing the more profitable product, reducing supply of the initial product (causing a shift to the left).- Other factors: weather, natural disasters, wars etc. can shift the supply curve left."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      367.0,
+      253.0,
+      384.0
+    ],
+    "page_idx": 6,
+    "text": "Market Price"
+  },
+  {
+    "type": "image",
+    "bbox": [
+      147.0,
+      396.0,
+      504.0,
+      632.0
+    ],
+    "page_idx": 6,
+    "img_path": "images/0d4c784be442461386e6b1b94e993cfc.png",
+    "image_caption": [
+      "这是一张供需图（Supply and Demand Curve）。图中包含以下元素：\n\n1. **坐标轴**:\n   - 横轴（X轴）表示“Quantity”（数量）。\n   - 纵轴（Y轴）表示“Price”（价格）。\n\n2. **曲线**:\n   - 一条红色的向下倾斜的线，从左上方向右下方延伸，代表需求曲线（Demand Curve）。这条线的起点在左上角，终点在右下角。\n\n3. **点**:\n   - 在需求曲线的起点处，有一个标记为“P”的点，表示初始价格。\n   - 在需求曲线的终点处，有一个标记为“Q”的点，表示最终价格。\n\n4. **箭头**:\n   - 从点“P”到点“Q”有一条红色的向下箭头，表示需求量的减少。\n\n5. **文字**:\n   - 在图的右上角有字母“S”，位于需求曲线的右上方。\n   - 在图的左下角有字母“D”，位于需求曲线的左下方。\n\n6. **其他细节**:\n   - 图中有两条绿色的斜线，分别从点“P”和点“Q”延伸到点“S”，表示需求曲线向下倾斜的特性。\n\n这张图展示了需求曲线及其特性，即随着价格的下降，消费者愿意购买的数量增加。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "text",
+    "bbox": [
+      515.0,
+      620.0,
+      819.0,
+      638.0
+    ],
+    "page_idx": 6,
+    "text": "The market equilibrium price is the"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      642.0,
+      725.0,
+      660.0
+    ],
+    "page_idx": 6,
+    "text": "price at which the demand and supply curves in a given market meet."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      672.0,
+      503.0,
+      690.0
+    ],
+    "page_idx": 6,
+    "text": "In this diagram, \\(\\mathsf{P}^*\\) is the equilibrium price."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      703.0,
+      856.0,
+      744.0
+    ],
+    "page_idx": 6,
+    "text": "Disequilibrium price is the price at which market demand and supply curves do not meet, which in this diagram, is any price other than \\(\\mathsf{P}^*\\) ."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      757.0,
+      275.0,
+      775.0
+    ],
+    "page_idx": 6,
+    "text": "Price Changes"
+  },
+  {
+    "type": "image",
+    "bbox": [
+      156.0,
+      98.0,
+      500.0,
+      328.0
+    ],
+    "page_idx": 7,
+    "img_path": "images/2ee011a277b544659c6ca07d03cf91f5.png",
+    "image_caption": [
+      "This image displays a graph with two lines. The first line is a green line that goes from the point (4, 1.5) to the point (8, 2.5). The second line is a red line that goes from the point (4, 1.5) to the point (10, 2.5). The green line is labeled \"Surplus\" and the red line is labeled \"Shortage\". The graph has a title, \"Quantity\", and the axes are labeled \"Price\" and \"Quantity\". The style of the image is simple and straightforward. The lines are clear and easy to follow, and the labels are concise and informative."
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "text",
+    "bbox": [
+      515.0,
+      322.0,
+      810.0,
+      340.0
+    ],
+    "page_idx": 7,
+    "text": "In this diagram, two disequilibrium"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      344.0,
+      428.0,
+      362.0
+    ],
+    "page_idx": 7,
+    "text": "prices are marked- 2.50 and 1.50."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      364.0,
+      844.0,
+      426.0
+    ],
+    "page_idx": 7,
+    "text": "At price 2.50, the demand is 4 while the supply is 10. There is excess supply relative to the demand. When the price is above the equilibrium price, a surplus is experienced. (Surplus means 'excess')."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      437.0,
+      833.0,
+      500.0
+    ],
+    "page_idx": 7,
+    "text": "At price 1.50, the demand is 10 while the supply is only 4. There is excess demand relative to supply. When the price is below the equilibrium price, a shortage is experienced."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      502.0,
+      795.0,
+      543.0
+    ],
+    "page_idx": 7,
+    "text": "(This shortage and surplus is said in terms of the supply being short or excess respectively)."
+  }
+]

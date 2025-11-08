@@ -1,0 +1,6367 @@
+{
+  "pdf_info": [
+    {
+      "preproc_blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            29,
+            82,
+            215,
+            330
+          ],
+          "blocks": [
+            {
+              "type": "image_body",
+              "bbox": [
+                29,
+                82,
+                215,
+                330
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    29,
+                    82,
+                    215,
+                    330
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        29,
+                        82,
+                        215,
+                        330
+                      ],
+                      "score": 0.955,
+                      "type": "image",
+                      "image_path": "196a43e15c9b054e7a54ac0d27c0818d2bff103dd7d12c389b3d2f812ed49c08.jpg"
+                    }
+                  ]
+                }
+              ],
+              "index": 9.5,
+              "virtual_lines": [
+                {
+                  "bbox": [
+                    29,
+                    82,
+                    215,
+                    94.4
+                  ],
+                  "spans": [],
+                  "index": 0
+                },
+                {
+                  "bbox": [
+                    29,
+                    94.4,
+                    215,
+                    106.80000000000001
+                  ],
+                  "spans": [],
+                  "index": 1
+                },
+                {
+                  "bbox": [
+                    29,
+                    106.80000000000001,
+                    215,
+                    119.20000000000002
+                  ],
+                  "spans": [],
+                  "index": 2
+                },
+                {
+                  "bbox": [
+                    29,
+                    119.20000000000002,
+                    215,
+                    131.60000000000002
+                  ],
+                  "spans": [],
+                  "index": 3
+                },
+                {
+                  "bbox": [
+                    29,
+                    131.60000000000002,
+                    215,
+                    144.00000000000003
+                  ],
+                  "spans": [],
+                  "index": 4
+                },
+                {
+                  "bbox": [
+                    29,
+                    144.00000000000003,
+                    215,
+                    156.40000000000003
+                  ],
+                  "spans": [],
+                  "index": 5
+                },
+                {
+                  "bbox": [
+                    29,
+                    156.40000000000003,
+                    215,
+                    168.80000000000004
+                  ],
+                  "spans": [],
+                  "index": 6
+                },
+                {
+                  "bbox": [
+                    29,
+                    168.80000000000004,
+                    215,
+                    181.20000000000005
+                  ],
+                  "spans": [],
+                  "index": 7
+                },
+                {
+                  "bbox": [
+                    29,
+                    181.20000000000005,
+                    215,
+                    193.60000000000005
+                  ],
+                  "spans": [],
+                  "index": 8
+                },
+                {
+                  "bbox": [
+                    29,
+                    193.60000000000005,
+                    215,
+                    206.00000000000006
+                  ],
+                  "spans": [],
+                  "index": 9
+                },
+                {
+                  "bbox": [
+                    29,
+                    206.00000000000006,
+                    215,
+                    218.40000000000006
+                  ],
+                  "spans": [],
+                  "index": 10
+                },
+                {
+                  "bbox": [
+                    29,
+                    218.40000000000006,
+                    215,
+                    230.80000000000007
+                  ],
+                  "spans": [],
+                  "index": 11
+                },
+                {
+                  "bbox": [
+                    29,
+                    230.80000000000007,
+                    215,
+                    243.20000000000007
+                  ],
+                  "spans": [],
+                  "index": 12
+                },
+                {
+                  "bbox": [
+                    29,
+                    243.20000000000007,
+                    215,
+                    255.60000000000008
+                  ],
+                  "spans": [],
+                  "index": 13
+                },
+                {
+                  "bbox": [
+                    29,
+                    255.60000000000008,
+                    215,
+                    268.00000000000006
+                  ],
+                  "spans": [],
+                  "index": 14
+                },
+                {
+                  "bbox": [
+                    29,
+                    268.00000000000006,
+                    215,
+                    280.40000000000003
+                  ],
+                  "spans": [],
+                  "index": 15
+                },
+                {
+                  "bbox": [
+                    29,
+                    280.40000000000003,
+                    215,
+                    292.8
+                  ],
+                  "spans": [],
+                  "index": 16
+                },
+                {
+                  "bbox": [
+                    29,
+                    292.8,
+                    215,
+                    305.2
+                  ],
+                  "spans": [],
+                  "index": 17
+                },
+                {
+                  "bbox": [
+                    29,
+                    305.2,
+                    215,
+                    317.59999999999997
+                  ],
+                  "spans": [],
+                  "index": 18
+                },
+                {
+                  "bbox": [
+                    29,
+                    317.59999999999997,
+                    215,
+                    329.99999999999994
+                  ],
+                  "spans": [],
+                  "index": 19
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "bbox": [
+                30,
+                335,
+                159,
+                347
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    29,
+                    334,
+                    159,
+                    348
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        29,
+                        334,
+                        159,
+                        348
+                      ],
+                      "score": 0.983,
+                      "content": "Figure 10.13: Derived demand",
+                      "type": "text"
+                    }
+                  ],
+                  "index": 20
+                }
+              ],
+              "index": 20
+            }
+          ],
+          "index": 14.75
+        },
+        {
+          "type": "image",
+          "bbox": [
+            28,
+            363,
+            223,
+            610
+          ],
+          "blocks": [
+            {
+              "type": "image_body",
+              "bbox": [
+                28,
+                363,
+                223,
+                610
+              ],
+              "group_id": 1,
+              "lines": [
+                {
+                  "bbox": [
+                    28,
+                    363,
+                    223,
+                    610
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        28,
+                        363,
+                        223,
+                        610
+                      ],
+                      "score": 0.961,
+                      "type": "image",
+                      "image_path": "8307a5a000fcead5c2e2c260e5c238b927b6b539c90c28800ffd04fcf31f6957.jpg"
+                    }
+                  ]
+                }
+              ],
+              "index": 30.5,
+              "virtual_lines": [
+                {
+                  "bbox": [
+                    28,
+                    363,
+                    223,
+                    375.35
+                  ],
+                  "spans": [],
+                  "index": 21
+                },
+                {
+                  "bbox": [
+                    28,
+                    375.35,
+                    223,
+                    387.70000000000005
+                  ],
+                  "spans": [],
+                  "index": 22
+                },
+                {
+                  "bbox": [
+                    28,
+                    387.70000000000005,
+                    223,
+                    400.05000000000007
+                  ],
+                  "spans": [],
+                  "index": 23
+                },
+                {
+                  "bbox": [
+                    28,
+                    400.05000000000007,
+                    223,
+                    412.4000000000001
+                  ],
+                  "spans": [],
+                  "index": 24
+                },
+                {
+                  "bbox": [
+                    28,
+                    412.4000000000001,
+                    223,
+                    424.7500000000001
+                  ],
+                  "spans": [],
+                  "index": 25
+                },
+                {
+                  "bbox": [
+                    28,
+                    424.7500000000001,
+                    223,
+                    437.10000000000014
+                  ],
+                  "spans": [],
+                  "index": 26
+                },
+                {
+                  "bbox": [
+                    28,
+                    437.10000000000014,
+                    223,
+                    449.45000000000016
+                  ],
+                  "spans": [],
+                  "index": 27
+                },
+                {
+                  "bbox": [
+                    28,
+                    449.45000000000016,
+                    223,
+                    461.8000000000002
+                  ],
+                  "spans": [],
+                  "index": 28
+                },
+                {
+                  "bbox": [
+                    28,
+                    461.8000000000002,
+                    223,
+                    474.1500000000002
+                  ],
+                  "spans": [],
+                  "index": 29
+                },
+                {
+                  "bbox": [
+                    28,
+                    474.1500000000002,
+                    223,
+                    486.5000000000002
+                  ],
+                  "spans": [],
+                  "index": 30
+                },
+                {
+                  "bbox": [
+                    28,
+                    486.5000000000002,
+                    223,
+                    498.85000000000025
+                  ],
+                  "spans": [],
+                  "index": 31
+                },
+                {
+                  "bbox": [
+                    28,
+                    498.85000000000025,
+                    223,
+                    511.2000000000003
+                  ],
+                  "spans": [],
+                  "index": 32
+                },
+                {
+                  "bbox": [
+                    28,
+                    511.2000000000003,
+                    223,
+                    523.5500000000003
+                  ],
+                  "spans": [],
+                  "index": 33
+                },
+                {
+                  "bbox": [
+                    28,
+                    523.5500000000003,
+                    223,
+                    535.9000000000003
+                  ],
+                  "spans": [],
+                  "index": 34
+                },
+                {
+                  "bbox": [
+                    28,
+                    535.9000000000003,
+                    223,
+                    548.2500000000003
+                  ],
+                  "spans": [],
+                  "index": 35
+                },
+                {
+                  "bbox": [
+                    28,
+                    548.2500000000003,
+                    223,
+                    560.6000000000004
+                  ],
+                  "spans": [],
+                  "index": 36
+                },
+                {
+                  "bbox": [
+                    28,
+                    560.6000000000004,
+                    223,
+                    572.9500000000004
+                  ],
+                  "spans": [],
+                  "index": 37
+                },
+                {
+                  "bbox": [
+                    28,
+                    572.9500000000004,
+                    223,
+                    585.3000000000004
+                  ],
+                  "spans": [],
+                  "index": 38
+                },
+                {
+                  "bbox": [
+                    28,
+                    585.3000000000004,
+                    223,
+                    597.6500000000004
+                  ],
+                  "spans": [],
+                  "index": 39
+                },
+                {
+                  "bbox": [
+                    28,
+                    597.6500000000004,
+                    223,
+                    610.0000000000005
+                  ],
+                  "spans": [],
+                  "index": 40
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "bbox": [
+                29,
+                614,
+                140,
+                627
+              ],
+              "group_id": 1,
+              "lines": [
+                {
+                  "bbox": [
+                    28,
+                    612,
+                    140,
+                    628
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        28,
+                        612,
+                        140,
+                        628
+                      ],
+                      "score": 0.988,
+                      "content": "Figure 10.14: Joint supply",
+                      "type": "text"
+                    }
+                  ],
+                  "index": 41
+                }
+              ],
+              "index": 41
+            }
+          ],
+          "index": 35.75
+        },
+        {
+          "type": "title",
+          "bbox": [
+            29,
+            641,
+            230,
+            677
+          ],
+          "lines": [
+            {
+              "bbox": [
+                29,
+                639,
+                231,
+                660
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    29,
+                    639,
+                    231,
+                    660
+                  ],
+                  "score": 0.995,
+                  "content": "10.4 The functions of price in",
+                  "type": "text"
+                }
+              ],
+              "index": 42
+            },
+            {
+              "bbox": [
+                28,
+                659,
+                162,
+                677
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    28,
+                    659,
+                    162,
+                    677
+                  ],
+                  "score": 0.977,
+                  "content": "resource allocation",
+                  "type": "text"
+                }
+              ],
+              "index": 43
+            }
+          ],
+          "index": 42.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            29,
+            685,
+            263,
+            708
+          ],
+          "lines": [
+            {
+              "bbox": [
+                28,
+                683,
+                258,
+                698
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    28,
+                    683,
+                    258,
+                    698
+                  ],
+                  "score": 0.989,
+                  "content": "As this chapter has shown,prices have a very important",
+                  "type": "text"
+                }
+              ],
+              "index": 44
+            },
+            {
+              "bbox": [
+                28,
+                695,
+                263,
+                709
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    28,
+                    695,
+                    263,
+                    709
+                  ],
+                  "score": 0.994,
+                  "content": "role in the allocation of resources in the market economy.",
+                  "type": "text"
+                }
+              ],
+              "index": 45
+            }
+          ],
+          "index": 44.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            82,
+            534,
+            128
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                81,
+                504,
+                94
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    81,
+                    504,
+                    94
+                  ],
+                  "score": 0.972,
+                  "content": "The price mechanism works automatically; this was",
+                  "type": "text"
+                }
+              ],
+              "index": 46
+            },
+            {
+              "bbox": [
+                292,
+                93,
+                534,
+                106
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    93,
+                    534,
+                    106
+                  ],
+                  "score": 0.972,
+                  "content": "referred to by the economist Adam Smith(1723-90)as ‘the",
+                  "type": "text"
+                }
+              ],
+              "index": 47
+            },
+            {
+              "bbox": [
+                292,
+                104,
+                527,
+                118
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    104,
+                    527,
+                    118
+                  ],
+                  "score": 0.986,
+                  "content": "invisible hand'.The principles behind this process remain",
+                  "type": "text"
+                }
+              ],
+              "index": 48
+            },
+            {
+              "bbox": [
+                292,
+                117,
+                343,
+                129
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    117,
+                    343,
+                    129
+                  ],
+                  "score": 0.995,
+                  "content": "good today.",
+                  "type": "text"
+                }
+              ],
+              "index": 49
+            }
+          ],
+          "index": 47.5
+        },
+        {
+          "type": "title",
+          "bbox": [
+            293,
+            142,
+            351,
+            156
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                138,
+                354,
+                160
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    138,
+                    354,
+                    160
+                  ],
+                  "score": 1.0,
+                  "content": "Rationing",
+                  "type": "text"
+                }
+              ],
+              "index": 50
+            }
+          ],
+          "index": 50
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            162,
+            528,
+            265
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                161,
+                510,
+                173
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    161,
+                    510,
+                    173
+                  ],
+                  "score": 0.989,
+                  "content": "In other situations,the price system can ration (limit)",
+                  "type": "text"
+                }
+              ],
+              "index": 51
+            },
+            {
+              "bbox": [
+                293,
+                173,
+                499,
+                185
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    173,
+                    499,
+                    185
+                  ],
+                  "score": 0.967,
+                  "content": "products in the market. The process of rationing is",
+                  "type": "text"
+                }
+              ],
+              "index": 52
+            },
+            {
+              "bbox": [
+                293,
+                185,
+                527,
+                196
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    185,
+                    527,
+                    196
+                  ],
+                  "score": 0.971,
+                  "content": "automatic.For example,a producermay wish to limit the",
+                  "type": "text"
+                }
+              ],
+              "index": 53
+            },
+            {
+              "bbox": [
+                292,
+                196,
+                515,
+                207
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    196,
+                    515,
+                    207
+                  ],
+                  "score": 0.961,
+                  "content": "supplyof productsso that they remain exclusive in the",
+                  "type": "text"
+                }
+              ],
+              "index": 54
+            },
+            {
+              "bbox": [
+                292,
+                207,
+                527,
+                219
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    207,
+                    527,
+                    219
+                  ],
+                  "score": 0.984,
+                  "content": "market.Exclusive products are likely to have a high price,",
+                  "type": "text"
+                }
+              ],
+              "index": 55
+            },
+            {
+              "bbox": [
+                292,
+                219,
+                518,
+                231
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    219,
+                    518,
+                    231
+                  ],
+                  "score": 0.963,
+                  "content": "such as designer jewellery or an upmarket sports car. A",
+                  "type": "text"
+                }
+              ],
+              "index": 56
+            },
+            {
+              "bbox": [
+                292,
+                230,
+                527,
+                242
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    230,
+                    527,
+                    242
+                  ],
+                  "score": 0.968,
+                  "content": "form of rationing will take place because of the products'",
+                  "type": "text"
+                }
+              ],
+              "index": 57
+            },
+            {
+              "bbox": [
+                293,
+                242,
+                527,
+                253
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    242,
+                    527,
+                    253
+                  ],
+                  "score": 0.97,
+                  "content": "high price. Demand is limited and ensures that it is in line",
+                  "type": "text"
+                }
+              ],
+              "index": 58
+            },
+            {
+              "bbox": [
+                293,
+                254,
+                461,
+                265
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    254,
+                    461,
+                    265
+                  ],
+                  "score": 0.978,
+                  "content": "with the quantity supplied to the market.",
+                  "type": "text"
+                }
+              ],
+              "index": 59
+            }
+          ],
+          "index": 55
+        },
+        {
+          "type": "title",
+          "bbox": [
+            293,
+            278,
+            494,
+            307
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                276,
+                496,
+                294
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    276,
+                    496,
+                    294
+                  ],
+                  "score": 0.999,
+                  "content": "Signalling and the transmission of",
+                  "type": "text"
+                }
+              ],
+              "index": 60
+            },
+            {
+              "bbox": [
+                292,
+                292,
+                367,
+                309
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    292,
+                    367,
+                    309
+                  ],
+                  "score": 1.0,
+                  "content": "preferences",
+                  "type": "text"
+                }
+              ],
+              "index": 61
+            }
+          ],
+          "index": 60.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            313,
+            534,
+            417
+          ],
+          "lines": [
+            {
+              "bbox": [
+                293,
+                313,
+                536,
+                325
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    313,
+                    536,
+                    325
+                  ],
+                  "score": 0.983,
+                  "content": "Prices also act as a signal to both producers and consumers.",
+                  "type": "text"
+                }
+              ],
+              "index": 62
+            },
+            {
+              "bbox": [
+                293,
+                325,
+                522,
+                336
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    325,
+                    522,
+                    336
+                  ],
+                  "score": 0.97,
+                  "content": "Arise in the quantity demanded results in an increase in",
+                  "type": "text"
+                }
+              ],
+              "index": 63
+            },
+            {
+              "bbox": [
+                293,
+                336,
+                514,
+                347
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    336,
+                    514,
+                    347
+                  ],
+                  "score": 0.964,
+                  "content": "price, signalling to (telling) producers that they should",
+                  "type": "text"
+                }
+              ],
+              "index": 64
+            },
+            {
+              "bbox": [
+                292,
+                348,
+                515,
+                358
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    348,
+                    515,
+                    358
+                  ],
+                  "score": 0.97,
+                  "content": "put more of their products onto the market.In turn, if",
+                  "type": "text"
+                }
+              ],
+              "index": 65
+            },
+            {
+              "bbox": [
+                292,
+                359,
+                528,
+                371
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    359,
+                    528,
+                    371
+                  ],
+                  "score": 0.993,
+                  "content": "consumers withhold their demand,prices can be expected",
+                  "type": "text"
+                }
+              ],
+              "index": 66
+            },
+            {
+              "bbox": [
+                293,
+                370,
+                502,
+                382
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    370,
+                    502,
+                    382
+                  ],
+                  "score": 0.982,
+                  "content": "to fall.This signals to producers that less should be",
+                  "type": "text"
+                }
+              ],
+              "index": 67
+            },
+            {
+              "bbox": [
+                293,
+                382,
+                526,
+                393
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    382,
+                    526,
+                    393
+                  ],
+                  "score": 0.983,
+                  "content": "produced.The price mechanism works in such a way that",
+                  "type": "text"
+                }
+              ],
+              "index": 68
+            },
+            {
+              "bbox": [
+                293,
+                393,
+                532,
+                405
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    393,
+                    532,
+                    405
+                  ],
+                  "score": 0.976,
+                  "content": "the outcome is a new equilibrium position with consumers'",
+                  "type": "text"
+                }
+              ],
+              "index": 69
+            },
+            {
+              "bbox": [
+                293,
+                405,
+                438,
+                417
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    405,
+                    438,
+                    417
+                  ],
+                  "score": 0.98,
+                  "content": "demand equal to producers'supply.",
+                  "type": "text"
+                }
+              ],
+              "index": 70
+            }
+          ],
+          "index": 66
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            420,
+            534,
+            513
+          ],
+          "lines": [
+            {
+              "bbox": [
+                293,
+                421,
+                530,
+                432
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    421,
+                    530,
+                    432
+                  ],
+                  "score": 0.973,
+                  "content": "The price mechanism allows the wants of consumers to be",
+                  "type": "text"
+                }
+              ],
+              "index": 71
+            },
+            {
+              "bbox": [
+                293,
+                432,
+                535,
+                443
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    432,
+                    535,
+                    443
+                  ],
+                  "score": 0.958,
+                  "content": "made known to producers. This is called the transmission of",
+                  "type": "text"
+                }
+              ],
+              "index": 72
+            },
+            {
+              "bbox": [
+                293,
+                443,
+                521,
+                455
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    443,
+                    521,
+                    455
+                  ],
+                  "score": 0.99,
+                  "content": "preferences and is automatic.If consumers do not buy a",
+                  "type": "text"
+                }
+              ],
+              "index": 73
+            },
+            {
+              "bbox": [
+                292,
+                455,
+                502,
+                466
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    455,
+                    502,
+                    466
+                  ],
+                  "score": 0.969,
+                  "content": "particular product because it is not liked or it is too",
+                  "type": "text"
+                }
+              ],
+              "index": 74
+            },
+            {
+              "bbox": [
+                292,
+                467,
+                497,
+                478
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    467,
+                    497,
+                    478
+                  ],
+                  "score": 0.963,
+                  "content": "expensive, then the message is transmitted back to",
+                  "type": "text"
+                }
+              ],
+              "index": 75
+            },
+            {
+              "bbox": [
+                293,
+                478,
+                508,
+                489
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    478,
+                    508,
+                    489
+                  ],
+                  "score": 0.981,
+                  "content": "producers.If they wish to stay in business,producers",
+                  "type": "text"
+                }
+              ],
+              "index": 76
+            },
+            {
+              "bbox": [
+                293,
+                489,
+                527,
+                501
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    489,
+                    527,
+                    501
+                  ],
+                  "score": 0.984,
+                  "content": "should react by either improving the product,reducing its",
+                  "type": "text"
+                }
+              ],
+              "index": 77
+            },
+            {
+              "bbox": [
+                292,
+                501,
+                351,
+                511
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    501,
+                    351,
+                    511
+                  ],
+                  "score": 0.965,
+                  "content": "price or both.",
+                  "type": "text"
+                }
+              ],
+              "index": 78
+            }
+          ],
+          "index": 74.5
+        },
+        {
+          "type": "title",
+          "bbox": [
+            303,
+            528,
+            365,
+            541
+          ],
+          "lines": [
+            {
+              "bbox": [
+                301,
+                527,
+                367,
+                542
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    301,
+                    527,
+                    367,
+                    542
+                  ],
+                  "score": 0.994,
+                  "content": "KEYTERMS",
+                  "type": "text"
+                }
+              ],
+              "index": 79
+            }
+          ],
+          "index": 79
+        },
+        {
+          "type": "text",
+          "bbox": [
+            303,
+            550,
+            498,
+            583
+          ],
+          "lines": [
+            {
+              "bbox": [
+                302,
+                549,
+                498,
+                562
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    549,
+                    498,
+                    562
+                  ],
+                  "score": 0.983,
+                  "content": "rationing:wherea producer limits the supply of",
+                  "type": "text"
+                }
+              ],
+              "index": 80
+            },
+            {
+              "bbox": [
+                302,
+                561,
+                489,
+                573
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    561,
+                    489,
+                    573
+                  ],
+                  "score": 0.994,
+                  "content": "products in the market to ensure the products",
+                  "type": "text"
+                }
+              ],
+              "index": 81
+            },
+            {
+              "bbox": [
+                302,
+                573,
+                374,
+                583
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    573,
+                    374,
+                    583
+                  ],
+                  "score": 0.973,
+                  "content": "remain exclusive.",
+                  "type": "text"
+                }
+              ],
+              "index": 82
+            }
+          ],
+          "index": 81
+        },
+        {
+          "type": "text",
+          "bbox": [
+            302,
+            587,
+            519,
+            610
+          ],
+          "lines": [
+            {
+              "bbox": [
+                302,
+                586,
+                519,
+                600
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    586,
+                    519,
+                    600
+                  ],
+                  "score": 0.974,
+                  "content": "signalling: where decisions taken by buyers or sellers",
+                  "type": "text"
+                }
+              ],
+              "index": 83
+            },
+            {
+              "bbox": [
+                302,
+                598,
+                404,
+                610
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    598,
+                    404,
+                    610
+                  ],
+                  "score": 0.974,
+                  "content": "are determined by price.",
+                  "type": "text"
+                }
+              ],
+              "index": 84
+            }
+          ],
+          "index": 83.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            302,
+            613,
+            522,
+            647
+          ],
+          "lines": [
+            {
+              "bbox": [
+                302,
+                612,
+                509,
+                625
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    612,
+                    509,
+                    625
+                  ],
+                  "score": 0.994,
+                  "content": "transmission of preferences: the automatic way in",
+                  "type": "text"
+                }
+              ],
+              "index": 85
+            },
+            {
+              "bbox": [
+                302,
+                623,
+                522,
+                636
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    623,
+                    522,
+                    636
+                  ],
+                  "score": 0.974,
+                  "content": "which the market allows the wants of consumers to be",
+                  "type": "text"
+                }
+              ],
+              "index": 86
+            },
+            {
+              "bbox": [
+                302,
+                634,
+                414,
+                648
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    634,
+                    414,
+                    648
+                  ],
+                  "score": 0.976,
+                  "content": "made known to producers.",
+                  "type": "text"
+                }
+              ],
+              "index": 87
+            }
+          ],
+          "index": 86
+        }
+      ],
+      "page_idx": 0,
+      "page_size": [
+        612,
+        792
+      ],
+      "discarded_blocks": [
+        {
+          "type": "discarded",
+          "bbox": [
+            333,
+            45,
+            536,
+            57
+          ],
+          "lines": [
+            {
+              "bbox": [
+                331,
+                41,
+                537,
+                59
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    331,
+                    41,
+                    537,
+                    59
+                  ],
+                  "score": 0.987,
+                  "content": "10 The interaction of demand and supply",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "discarded",
+          "bbox": [
+            500,
+            750,
+            535,
+            767
+          ],
+          "lines": [
+            {
+              "bbox": [
+                502,
+                752,
+                516,
+                765
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    502,
+                    752,
+                    516,
+                    765
+                  ],
+                  "score": 1.0,
+                  "content": "97",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "para_blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            29,
+            82,
+            215,
+            330
+          ],
+          "blocks": [
+            {
+              "type": "image_body",
+              "bbox": [
+                29,
+                82,
+                215,
+                330
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    29,
+                    82,
+                    215,
+                    330
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        29,
+                        82,
+                        215,
+                        330
+                      ],
+                      "score": 0.955,
+                      "type": "image",
+                      "image_path": "196a43e15c9b054e7a54ac0d27c0818d2bff103dd7d12c389b3d2f812ed49c08.jpg"
+                    }
+                  ]
+                }
+              ],
+              "index": 9.5,
+              "virtual_lines": [
+                {
+                  "bbox": [
+                    29,
+                    82,
+                    215,
+                    94.4
+                  ],
+                  "spans": [],
+                  "index": 0
+                },
+                {
+                  "bbox": [
+                    29,
+                    94.4,
+                    215,
+                    106.80000000000001
+                  ],
+                  "spans": [],
+                  "index": 1
+                },
+                {
+                  "bbox": [
+                    29,
+                    106.80000000000001,
+                    215,
+                    119.20000000000002
+                  ],
+                  "spans": [],
+                  "index": 2
+                },
+                {
+                  "bbox": [
+                    29,
+                    119.20000000000002,
+                    215,
+                    131.60000000000002
+                  ],
+                  "spans": [],
+                  "index": 3
+                },
+                {
+                  "bbox": [
+                    29,
+                    131.60000000000002,
+                    215,
+                    144.00000000000003
+                  ],
+                  "spans": [],
+                  "index": 4
+                },
+                {
+                  "bbox": [
+                    29,
+                    144.00000000000003,
+                    215,
+                    156.40000000000003
+                  ],
+                  "spans": [],
+                  "index": 5
+                },
+                {
+                  "bbox": [
+                    29,
+                    156.40000000000003,
+                    215,
+                    168.80000000000004
+                  ],
+                  "spans": [],
+                  "index": 6
+                },
+                {
+                  "bbox": [
+                    29,
+                    168.80000000000004,
+                    215,
+                    181.20000000000005
+                  ],
+                  "spans": [],
+                  "index": 7
+                },
+                {
+                  "bbox": [
+                    29,
+                    181.20000000000005,
+                    215,
+                    193.60000000000005
+                  ],
+                  "spans": [],
+                  "index": 8
+                },
+                {
+                  "bbox": [
+                    29,
+                    193.60000000000005,
+                    215,
+                    206.00000000000006
+                  ],
+                  "spans": [],
+                  "index": 9
+                },
+                {
+                  "bbox": [
+                    29,
+                    206.00000000000006,
+                    215,
+                    218.40000000000006
+                  ],
+                  "spans": [],
+                  "index": 10
+                },
+                {
+                  "bbox": [
+                    29,
+                    218.40000000000006,
+                    215,
+                    230.80000000000007
+                  ],
+                  "spans": [],
+                  "index": 11
+                },
+                {
+                  "bbox": [
+                    29,
+                    230.80000000000007,
+                    215,
+                    243.20000000000007
+                  ],
+                  "spans": [],
+                  "index": 12
+                },
+                {
+                  "bbox": [
+                    29,
+                    243.20000000000007,
+                    215,
+                    255.60000000000008
+                  ],
+                  "spans": [],
+                  "index": 13
+                },
+                {
+                  "bbox": [
+                    29,
+                    255.60000000000008,
+                    215,
+                    268.00000000000006
+                  ],
+                  "spans": [],
+                  "index": 14
+                },
+                {
+                  "bbox": [
+                    29,
+                    268.00000000000006,
+                    215,
+                    280.40000000000003
+                  ],
+                  "spans": [],
+                  "index": 15
+                },
+                {
+                  "bbox": [
+                    29,
+                    280.40000000000003,
+                    215,
+                    292.8
+                  ],
+                  "spans": [],
+                  "index": 16
+                },
+                {
+                  "bbox": [
+                    29,
+                    292.8,
+                    215,
+                    305.2
+                  ],
+                  "spans": [],
+                  "index": 17
+                },
+                {
+                  "bbox": [
+                    29,
+                    305.2,
+                    215,
+                    317.59999999999997
+                  ],
+                  "spans": [],
+                  "index": 18
+                },
+                {
+                  "bbox": [
+                    29,
+                    317.59999999999997,
+                    215,
+                    329.99999999999994
+                  ],
+                  "spans": [],
+                  "index": 19
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "bbox": [
+                30,
+                335,
+                159,
+                347
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    29,
+                    334,
+                    159,
+                    348
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        29,
+                        334,
+                        159,
+                        348
+                      ],
+                      "score": 0.983,
+                      "content": "Figure 10.13: Derived demand",
+                      "type": "text"
+                    }
+                  ],
+                  "index": 20
+                }
+              ],
+              "index": 20
+            }
+          ],
+          "index": 14.75
+        },
+        {
+          "type": "image",
+          "bbox": [
+            28,
+            363,
+            223,
+            610
+          ],
+          "blocks": [
+            {
+              "type": "image_body",
+              "bbox": [
+                28,
+                363,
+                223,
+                610
+              ],
+              "group_id": 1,
+              "lines": [
+                {
+                  "bbox": [
+                    28,
+                    363,
+                    223,
+                    610
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        28,
+                        363,
+                        223,
+                        610
+                      ],
+                      "score": 0.961,
+                      "type": "image",
+                      "image_path": "8307a5a000fcead5c2e2c260e5c238b927b6b539c90c28800ffd04fcf31f6957.jpg"
+                    }
+                  ]
+                }
+              ],
+              "index": 30.5,
+              "virtual_lines": [
+                {
+                  "bbox": [
+                    28,
+                    363,
+                    223,
+                    375.35
+                  ],
+                  "spans": [],
+                  "index": 21
+                },
+                {
+                  "bbox": [
+                    28,
+                    375.35,
+                    223,
+                    387.70000000000005
+                  ],
+                  "spans": [],
+                  "index": 22
+                },
+                {
+                  "bbox": [
+                    28,
+                    387.70000000000005,
+                    223,
+                    400.05000000000007
+                  ],
+                  "spans": [],
+                  "index": 23
+                },
+                {
+                  "bbox": [
+                    28,
+                    400.05000000000007,
+                    223,
+                    412.4000000000001
+                  ],
+                  "spans": [],
+                  "index": 24
+                },
+                {
+                  "bbox": [
+                    28,
+                    412.4000000000001,
+                    223,
+                    424.7500000000001
+                  ],
+                  "spans": [],
+                  "index": 25
+                },
+                {
+                  "bbox": [
+                    28,
+                    424.7500000000001,
+                    223,
+                    437.10000000000014
+                  ],
+                  "spans": [],
+                  "index": 26
+                },
+                {
+                  "bbox": [
+                    28,
+                    437.10000000000014,
+                    223,
+                    449.45000000000016
+                  ],
+                  "spans": [],
+                  "index": 27
+                },
+                {
+                  "bbox": [
+                    28,
+                    449.45000000000016,
+                    223,
+                    461.8000000000002
+                  ],
+                  "spans": [],
+                  "index": 28
+                },
+                {
+                  "bbox": [
+                    28,
+                    461.8000000000002,
+                    223,
+                    474.1500000000002
+                  ],
+                  "spans": [],
+                  "index": 29
+                },
+                {
+                  "bbox": [
+                    28,
+                    474.1500000000002,
+                    223,
+                    486.5000000000002
+                  ],
+                  "spans": [],
+                  "index": 30
+                },
+                {
+                  "bbox": [
+                    28,
+                    486.5000000000002,
+                    223,
+                    498.85000000000025
+                  ],
+                  "spans": [],
+                  "index": 31
+                },
+                {
+                  "bbox": [
+                    28,
+                    498.85000000000025,
+                    223,
+                    511.2000000000003
+                  ],
+                  "spans": [],
+                  "index": 32
+                },
+                {
+                  "bbox": [
+                    28,
+                    511.2000000000003,
+                    223,
+                    523.5500000000003
+                  ],
+                  "spans": [],
+                  "index": 33
+                },
+                {
+                  "bbox": [
+                    28,
+                    523.5500000000003,
+                    223,
+                    535.9000000000003
+                  ],
+                  "spans": [],
+                  "index": 34
+                },
+                {
+                  "bbox": [
+                    28,
+                    535.9000000000003,
+                    223,
+                    548.2500000000003
+                  ],
+                  "spans": [],
+                  "index": 35
+                },
+                {
+                  "bbox": [
+                    28,
+                    548.2500000000003,
+                    223,
+                    560.6000000000004
+                  ],
+                  "spans": [],
+                  "index": 36
+                },
+                {
+                  "bbox": [
+                    28,
+                    560.6000000000004,
+                    223,
+                    572.9500000000004
+                  ],
+                  "spans": [],
+                  "index": 37
+                },
+                {
+                  "bbox": [
+                    28,
+                    572.9500000000004,
+                    223,
+                    585.3000000000004
+                  ],
+                  "spans": [],
+                  "index": 38
+                },
+                {
+                  "bbox": [
+                    28,
+                    585.3000000000004,
+                    223,
+                    597.6500000000004
+                  ],
+                  "spans": [],
+                  "index": 39
+                },
+                {
+                  "bbox": [
+                    28,
+                    597.6500000000004,
+                    223,
+                    610.0000000000005
+                  ],
+                  "spans": [],
+                  "index": 40
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "bbox": [
+                29,
+                614,
+                140,
+                627
+              ],
+              "group_id": 1,
+              "lines": [
+                {
+                  "bbox": [
+                    28,
+                    612,
+                    140,
+                    628
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        28,
+                        612,
+                        140,
+                        628
+                      ],
+                      "score": 0.988,
+                      "content": "Figure 10.14: Joint supply",
+                      "type": "text"
+                    }
+                  ],
+                  "index": 41
+                }
+              ],
+              "index": 41
+            }
+          ],
+          "index": 35.75
+        },
+        {
+          "type": "title",
+          "bbox": [
+            29,
+            641,
+            230,
+            677
+          ],
+          "lines": [
+            {
+              "bbox": [
+                29,
+                639,
+                231,
+                660
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    29,
+                    639,
+                    231,
+                    660
+                  ],
+                  "score": 0.995,
+                  "content": "10.4 The functions of price in",
+                  "type": "text"
+                }
+              ],
+              "index": 42
+            },
+            {
+              "bbox": [
+                28,
+                659,
+                162,
+                677
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    28,
+                    659,
+                    162,
+                    677
+                  ],
+                  "score": 0.977,
+                  "content": "resource allocation",
+                  "type": "text"
+                }
+              ],
+              "index": 43
+            }
+          ],
+          "index": 42.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            29,
+            685,
+            263,
+            708
+          ],
+          "lines": [
+            {
+              "bbox": [
+                28,
+                683,
+                258,
+                698
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    28,
+                    683,
+                    258,
+                    698
+                  ],
+                  "score": 0.989,
+                  "content": "As this chapter has shown,prices have a very important",
+                  "type": "text"
+                }
+              ],
+              "index": 44
+            },
+            {
+              "bbox": [
+                28,
+                695,
+                263,
+                709
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    28,
+                    695,
+                    263,
+                    709
+                  ],
+                  "score": 0.994,
+                  "content": "role in the allocation of resources in the market economy.",
+                  "type": "text"
+                }
+              ],
+              "index": 45
+            }
+          ],
+          "index": 44.5,
+          "bbox_fs": [
+            28,
+            683,
+            263,
+            709
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            82,
+            534,
+            128
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                81,
+                504,
+                94
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    81,
+                    504,
+                    94
+                  ],
+                  "score": 0.972,
+                  "content": "The price mechanism works automatically; this was",
+                  "type": "text"
+                }
+              ],
+              "index": 46
+            },
+            {
+              "bbox": [
+                292,
+                93,
+                534,
+                106
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    93,
+                    534,
+                    106
+                  ],
+                  "score": 0.972,
+                  "content": "referred to by the economist Adam Smith(1723-90)as ‘the",
+                  "type": "text"
+                }
+              ],
+              "index": 47
+            },
+            {
+              "bbox": [
+                292,
+                104,
+                527,
+                118
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    104,
+                    527,
+                    118
+                  ],
+                  "score": 0.986,
+                  "content": "invisible hand'.The principles behind this process remain",
+                  "type": "text"
+                }
+              ],
+              "index": 48
+            },
+            {
+              "bbox": [
+                292,
+                117,
+                343,
+                129
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    117,
+                    343,
+                    129
+                  ],
+                  "score": 0.995,
+                  "content": "good today.",
+                  "type": "text"
+                }
+              ],
+              "index": 49
+            }
+          ],
+          "index": 47.5,
+          "bbox_fs": [
+            292,
+            81,
+            534,
+            129
+          ]
+        },
+        {
+          "type": "title",
+          "bbox": [
+            293,
+            142,
+            351,
+            156
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                138,
+                354,
+                160
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    138,
+                    354,
+                    160
+                  ],
+                  "score": 1.0,
+                  "content": "Rationing",
+                  "type": "text"
+                }
+              ],
+              "index": 50
+            }
+          ],
+          "index": 50
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            162,
+            528,
+            265
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                161,
+                510,
+                173
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    161,
+                    510,
+                    173
+                  ],
+                  "score": 0.989,
+                  "content": "In other situations,the price system can ration (limit)",
+                  "type": "text"
+                }
+              ],
+              "index": 51
+            },
+            {
+              "bbox": [
+                293,
+                173,
+                499,
+                185
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    173,
+                    499,
+                    185
+                  ],
+                  "score": 0.967,
+                  "content": "products in the market. The process of rationing is",
+                  "type": "text"
+                }
+              ],
+              "index": 52
+            },
+            {
+              "bbox": [
+                293,
+                185,
+                527,
+                196
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    185,
+                    527,
+                    196
+                  ],
+                  "score": 0.971,
+                  "content": "automatic.For example,a producermay wish to limit the",
+                  "type": "text"
+                }
+              ],
+              "index": 53
+            },
+            {
+              "bbox": [
+                292,
+                196,
+                515,
+                207
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    196,
+                    515,
+                    207
+                  ],
+                  "score": 0.961,
+                  "content": "supplyof productsso that they remain exclusive in the",
+                  "type": "text"
+                }
+              ],
+              "index": 54
+            },
+            {
+              "bbox": [
+                292,
+                207,
+                527,
+                219
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    207,
+                    527,
+                    219
+                  ],
+                  "score": 0.984,
+                  "content": "market.Exclusive products are likely to have a high price,",
+                  "type": "text"
+                }
+              ],
+              "index": 55
+            },
+            {
+              "bbox": [
+                292,
+                219,
+                518,
+                231
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    219,
+                    518,
+                    231
+                  ],
+                  "score": 0.963,
+                  "content": "such as designer jewellery or an upmarket sports car. A",
+                  "type": "text"
+                }
+              ],
+              "index": 56
+            },
+            {
+              "bbox": [
+                292,
+                230,
+                527,
+                242
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    230,
+                    527,
+                    242
+                  ],
+                  "score": 0.968,
+                  "content": "form of rationing will take place because of the products'",
+                  "type": "text"
+                }
+              ],
+              "index": 57
+            },
+            {
+              "bbox": [
+                293,
+                242,
+                527,
+                253
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    242,
+                    527,
+                    253
+                  ],
+                  "score": 0.97,
+                  "content": "high price. Demand is limited and ensures that it is in line",
+                  "type": "text"
+                }
+              ],
+              "index": 58
+            },
+            {
+              "bbox": [
+                293,
+                254,
+                461,
+                265
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    254,
+                    461,
+                    265
+                  ],
+                  "score": 0.978,
+                  "content": "with the quantity supplied to the market.",
+                  "type": "text"
+                }
+              ],
+              "index": 59
+            }
+          ],
+          "index": 55,
+          "bbox_fs": [
+            292,
+            161,
+            527,
+            265
+          ]
+        },
+        {
+          "type": "title",
+          "bbox": [
+            293,
+            278,
+            494,
+            307
+          ],
+          "lines": [
+            {
+              "bbox": [
+                292,
+                276,
+                496,
+                294
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    276,
+                    496,
+                    294
+                  ],
+                  "score": 0.999,
+                  "content": "Signalling and the transmission of",
+                  "type": "text"
+                }
+              ],
+              "index": 60
+            },
+            {
+              "bbox": [
+                292,
+                292,
+                367,
+                309
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    292,
+                    367,
+                    309
+                  ],
+                  "score": 1.0,
+                  "content": "preferences",
+                  "type": "text"
+                }
+              ],
+              "index": 61
+            }
+          ],
+          "index": 60.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            313,
+            534,
+            417
+          ],
+          "lines": [
+            {
+              "bbox": [
+                293,
+                313,
+                536,
+                325
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    313,
+                    536,
+                    325
+                  ],
+                  "score": 0.983,
+                  "content": "Prices also act as a signal to both producers and consumers.",
+                  "type": "text"
+                }
+              ],
+              "index": 62
+            },
+            {
+              "bbox": [
+                293,
+                325,
+                522,
+                336
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    325,
+                    522,
+                    336
+                  ],
+                  "score": 0.97,
+                  "content": "Arise in the quantity demanded results in an increase in",
+                  "type": "text"
+                }
+              ],
+              "index": 63
+            },
+            {
+              "bbox": [
+                293,
+                336,
+                514,
+                347
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    336,
+                    514,
+                    347
+                  ],
+                  "score": 0.964,
+                  "content": "price, signalling to (telling) producers that they should",
+                  "type": "text"
+                }
+              ],
+              "index": 64
+            },
+            {
+              "bbox": [
+                292,
+                348,
+                515,
+                358
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    348,
+                    515,
+                    358
+                  ],
+                  "score": 0.97,
+                  "content": "put more of their products onto the market.In turn, if",
+                  "type": "text"
+                }
+              ],
+              "index": 65
+            },
+            {
+              "bbox": [
+                292,
+                359,
+                528,
+                371
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    359,
+                    528,
+                    371
+                  ],
+                  "score": 0.993,
+                  "content": "consumers withhold their demand,prices can be expected",
+                  "type": "text"
+                }
+              ],
+              "index": 66
+            },
+            {
+              "bbox": [
+                293,
+                370,
+                502,
+                382
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    370,
+                    502,
+                    382
+                  ],
+                  "score": 0.982,
+                  "content": "to fall.This signals to producers that less should be",
+                  "type": "text"
+                }
+              ],
+              "index": 67
+            },
+            {
+              "bbox": [
+                293,
+                382,
+                526,
+                393
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    382,
+                    526,
+                    393
+                  ],
+                  "score": 0.983,
+                  "content": "produced.The price mechanism works in such a way that",
+                  "type": "text"
+                }
+              ],
+              "index": 68
+            },
+            {
+              "bbox": [
+                293,
+                393,
+                532,
+                405
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    393,
+                    532,
+                    405
+                  ],
+                  "score": 0.976,
+                  "content": "the outcome is a new equilibrium position with consumers'",
+                  "type": "text"
+                }
+              ],
+              "index": 69
+            },
+            {
+              "bbox": [
+                293,
+                405,
+                438,
+                417
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    405,
+                    438,
+                    417
+                  ],
+                  "score": 0.98,
+                  "content": "demand equal to producers'supply.",
+                  "type": "text"
+                }
+              ],
+              "index": 70
+            }
+          ],
+          "index": 66,
+          "bbox_fs": [
+            292,
+            313,
+            536,
+            417
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            293,
+            420,
+            534,
+            513
+          ],
+          "lines": [
+            {
+              "bbox": [
+                293,
+                421,
+                530,
+                432
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    421,
+                    530,
+                    432
+                  ],
+                  "score": 0.973,
+                  "content": "The price mechanism allows the wants of consumers to be",
+                  "type": "text"
+                }
+              ],
+              "index": 71
+            },
+            {
+              "bbox": [
+                293,
+                432,
+                535,
+                443
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    432,
+                    535,
+                    443
+                  ],
+                  "score": 0.958,
+                  "content": "made known to producers. This is called the transmission of",
+                  "type": "text"
+                }
+              ],
+              "index": 72
+            },
+            {
+              "bbox": [
+                293,
+                443,
+                521,
+                455
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    443,
+                    521,
+                    455
+                  ],
+                  "score": 0.99,
+                  "content": "preferences and is automatic.If consumers do not buy a",
+                  "type": "text"
+                }
+              ],
+              "index": 73
+            },
+            {
+              "bbox": [
+                292,
+                455,
+                502,
+                466
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    455,
+                    502,
+                    466
+                  ],
+                  "score": 0.969,
+                  "content": "particular product because it is not liked or it is too",
+                  "type": "text"
+                }
+              ],
+              "index": 74
+            },
+            {
+              "bbox": [
+                292,
+                467,
+                497,
+                478
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    467,
+                    497,
+                    478
+                  ],
+                  "score": 0.963,
+                  "content": "expensive, then the message is transmitted back to",
+                  "type": "text"
+                }
+              ],
+              "index": 75
+            },
+            {
+              "bbox": [
+                293,
+                478,
+                508,
+                489
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    478,
+                    508,
+                    489
+                  ],
+                  "score": 0.981,
+                  "content": "producers.If they wish to stay in business,producers",
+                  "type": "text"
+                }
+              ],
+              "index": 76
+            },
+            {
+              "bbox": [
+                293,
+                489,
+                527,
+                501
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    293,
+                    489,
+                    527,
+                    501
+                  ],
+                  "score": 0.984,
+                  "content": "should react by either improving the product,reducing its",
+                  "type": "text"
+                }
+              ],
+              "index": 77
+            },
+            {
+              "bbox": [
+                292,
+                501,
+                351,
+                511
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    292,
+                    501,
+                    351,
+                    511
+                  ],
+                  "score": 0.965,
+                  "content": "price or both.",
+                  "type": "text"
+                }
+              ],
+              "index": 78
+            }
+          ],
+          "index": 74.5,
+          "bbox_fs": [
+            292,
+            421,
+            535,
+            511
+          ]
+        },
+        {
+          "type": "title",
+          "bbox": [
+            303,
+            528,
+            365,
+            541
+          ],
+          "lines": [
+            {
+              "bbox": [
+                301,
+                527,
+                367,
+                542
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    301,
+                    527,
+                    367,
+                    542
+                  ],
+                  "score": 0.994,
+                  "content": "KEYTERMS",
+                  "type": "text"
+                }
+              ],
+              "index": 79
+            }
+          ],
+          "index": 79
+        },
+        {
+          "type": "text",
+          "bbox": [
+            303,
+            550,
+            498,
+            583
+          ],
+          "lines": [
+            {
+              "bbox": [
+                302,
+                549,
+                498,
+                562
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    549,
+                    498,
+                    562
+                  ],
+                  "score": 0.983,
+                  "content": "rationing:wherea producer limits the supply of",
+                  "type": "text"
+                }
+              ],
+              "index": 80
+            },
+            {
+              "bbox": [
+                302,
+                561,
+                489,
+                573
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    561,
+                    489,
+                    573
+                  ],
+                  "score": 0.994,
+                  "content": "products in the market to ensure the products",
+                  "type": "text"
+                }
+              ],
+              "index": 81
+            },
+            {
+              "bbox": [
+                302,
+                573,
+                374,
+                583
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    573,
+                    374,
+                    583
+                  ],
+                  "score": 0.973,
+                  "content": "remain exclusive.",
+                  "type": "text"
+                }
+              ],
+              "index": 82
+            }
+          ],
+          "index": 81,
+          "bbox_fs": [
+            302,
+            549,
+            498,
+            583
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            302,
+            587,
+            519,
+            610
+          ],
+          "lines": [
+            {
+              "bbox": [
+                302,
+                586,
+                519,
+                600
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    586,
+                    519,
+                    600
+                  ],
+                  "score": 0.974,
+                  "content": "signalling: where decisions taken by buyers or sellers",
+                  "type": "text"
+                }
+              ],
+              "index": 83
+            },
+            {
+              "bbox": [
+                302,
+                598,
+                404,
+                610
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    598,
+                    404,
+                    610
+                  ],
+                  "score": 0.974,
+                  "content": "are determined by price.",
+                  "type": "text"
+                }
+              ],
+              "index": 84
+            }
+          ],
+          "index": 83.5,
+          "bbox_fs": [
+            302,
+            586,
+            519,
+            610
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            302,
+            613,
+            522,
+            647
+          ],
+          "lines": [
+            {
+              "bbox": [
+                302,
+                612,
+                509,
+                625
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    612,
+                    509,
+                    625
+                  ],
+                  "score": 0.994,
+                  "content": "transmission of preferences: the automatic way in",
+                  "type": "text"
+                }
+              ],
+              "index": 85
+            },
+            {
+              "bbox": [
+                302,
+                623,
+                522,
+                636
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    623,
+                    522,
+                    636
+                  ],
+                  "score": 0.974,
+                  "content": "which the market allows the wants of consumers to be",
+                  "type": "text"
+                }
+              ],
+              "index": 86
+            },
+            {
+              "bbox": [
+                302,
+                634,
+                414,
+                648
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    302,
+                    634,
+                    414,
+                    648
+                  ],
+                  "score": 0.976,
+                  "content": "made known to producers.",
+                  "type": "text"
+                }
+              ],
+              "index": 87
+            }
+          ],
+          "index": 86,
+          "bbox_fs": [
+            302,
+            612,
+            522,
+            648
+          ]
+        }
+      ]
+    },
+    {
+      "preproc_blocks": [
+        {
+          "type": "title",
+          "bbox": [
+            75,
+            82,
+            228,
+            97
+          ],
+          "lines": [
+            {
+              "bbox": [
+                73,
+                80,
+                230,
+                98
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    80,
+                    230,
+                    98
+                  ],
+                  "score": 0.985,
+                  "content": "The provision of incentive",
+                  "type": "text"
+                }
+              ],
+              "index": 0
+            }
+          ],
+          "index": 0
+        },
+        {
+          "type": "text",
+          "bbox": [
+            74,
+            102,
+            316,
+            160
+          ],
+          "lines": [
+            {
+              "bbox": [
+                74,
+                102,
+                301,
+                113
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    102,
+                    301,
+                    113
+                  ],
+                  "score": 0.964,
+                  "content": "Price also acts as an incentive to buyersand sellers.Low",
+                  "type": "text"
+                }
+              ],
+              "index": 1
+            },
+            {
+              "bbox": [
+                73,
+                113,
+                285,
+                126
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    113,
+                    285,
+                    126
+                  ],
+                  "score": 0.99,
+                  "content": "prices and special offers such as discounts generally",
+                  "type": "text"
+                }
+              ],
+              "index": 2
+            },
+            {
+              "bbox": [
+                73,
+                126,
+                307,
+                136
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    126,
+                    307,
+                    136
+                  ],
+                  "score": 0.976,
+                  "content": "encourage consumers to buymore goods.Thisisbecause",
+                  "type": "text"
+                }
+              ],
+              "index": 3
+            },
+            {
+              "bbox": [
+                73,
+                137,
+                316,
+                148
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    137,
+                    316,
+                    148
+                  ],
+                  "score": 0.979,
+                  "content": "consumers get more satisfaction from consuming a product",
+                  "type": "text"
+                }
+              ],
+              "index": 4
+            },
+            {
+              "bbox": [
+                74,
+                148,
+                258,
+                160
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    148,
+                    258,
+                    160
+                  ],
+                  "score": 0.948,
+                  "content": "when they think they are getting a good deal.",
+                  "type": "text"
+                }
+              ],
+              "index": 5
+            }
+          ],
+          "index": 3
+        },
+        {
+          "type": "text",
+          "bbox": [
+            74,
+            164,
+            314,
+            187
+          ],
+          "lines": [
+            {
+              "bbox": [
+                74,
+                163,
+                293,
+                176
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    163,
+                    293,
+                    176
+                  ],
+                  "score": 0.995,
+                  "content": "Higher prices can stop consumers purchasing a good;",
+                  "type": "text"
+                }
+              ],
+              "index": 6
+            },
+            {
+              "bbox": [
+                74,
+                175,
+                315,
+                187
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    175,
+                    315,
+                    187
+                  ],
+                  "score": 0.983,
+                  "content": "however, they can encourage suppliers to produce more for",
+                  "type": "text"
+                }
+              ],
+              "index": 7
+            }
+          ],
+          "index": 6.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            338,
+            81,
+            567,
+            116
+          ],
+          "lines": [
+            {
+              "bbox": [
+                338,
+                82,
+                563,
+                93
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    338,
+                    82,
+                    563,
+                    93
+                  ],
+                  "score": 0.944,
+                  "content": "the market in a way that low prices can discourage their",
+                  "type": "text"
+                }
+              ],
+              "index": 8
+            },
+            {
+              "bbox": [
+                338,
+                93,
+                566,
+                105
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    338,
+                    93,
+                    566,
+                    105
+                  ],
+                  "score": 0.986,
+                  "content": "willingness to supply.If low prices persist,suppliers may",
+                  "type": "text"
+                }
+              ],
+              "index": 9
+            },
+            {
+              "bbox": [
+                337,
+                105,
+                452,
+                116
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    337,
+                    105,
+                    452,
+                    116
+                  ],
+                  "score": 0.966,
+                  "content": "well decide to exit a market.",
+                  "type": "text"
+                }
+              ],
+              "index": 10
+            }
+          ],
+          "index": 9
+        },
+        {
+          "type": "title",
+          "bbox": [
+            347,
+            133,
+            403,
+            146
+          ],
+          "lines": [
+            {
+              "bbox": [
+                345,
+                132,
+                405,
+                148
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    345,
+                    132,
+                    405,
+                    148
+                  ],
+                  "score": 0.995,
+                  "content": "KEYTERM",
+                  "type": "text"
+                }
+              ],
+              "index": 11
+            }
+          ],
+          "index": 11
+        },
+        {
+          "type": "text",
+          "bbox": [
+            346,
+            155,
+            561,
+            189
+          ],
+          "lines": [
+            {
+              "bbox": [
+                347,
+                155,
+                530,
+                166
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    347,
+                    155,
+                    530,
+                    166
+                  ],
+                  "score": 0.967,
+                  "content": "incentive:where low or high prices influence",
+                  "type": "text"
+                }
+              ],
+              "index": 12
+            },
+            {
+              "bbox": [
+                347,
+                166,
+                561,
+                178
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    347,
+                    166,
+                    561,
+                    178
+                  ],
+                  "score": 0.988,
+                  "content": "consumption and production by encouraging buyers",
+                  "type": "text"
+                }
+              ],
+              "index": 13
+            },
+            {
+              "bbox": [
+                347,
+                177,
+                492,
+                189
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    347,
+                    177,
+                    492,
+                    189
+                  ],
+                  "score": 0.972,
+                  "content": "to consume and sellers to produce.",
+                  "type": "text"
+                }
+              ],
+              "index": 14
+            }
+          ],
+          "index": 13
+        },
+        {
+          "type": "title",
+          "bbox": [
+            84,
+            215,
+            237,
+            228
+          ],
+          "lines": [
+            {
+              "bbox": [
+                83,
+                215,
+                238,
+                228
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    215,
+                    238,
+                    228
+                  ],
+                  "score": 0.986,
+                  "content": "THINKLIKEANECONOMIST",
+                  "type": "text"
+                }
+              ],
+              "index": 15
+            }
+          ],
+          "index": 15
+        },
+        {
+          "type": "title",
+          "bbox": [
+            83,
+            240,
+            252,
+            266
+          ],
+          "lines": [
+            {
+              "bbox": [
+                83,
+                239,
+                253,
+                254
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    239,
+                    253,
+                    254
+                  ],
+                  "score": 0.975,
+                  "content": "Winners and losers in the global",
+                  "type": "text"
+                }
+              ],
+              "index": 16
+            },
+            {
+              "bbox": [
+                83,
+                252,
+                160,
+                267
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    252,
+                    160,
+                    267
+                  ],
+                  "score": 0.976,
+                  "content": "coffee market",
+                  "type": "text"
+                }
+              ],
+              "index": 17
+            }
+          ],
+          "index": 16.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            84,
+            270,
+            271,
+            424
+          ],
+          "lines": [
+            {
+              "bbox": [
+                84,
+                270,
+                241,
+                282
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    270,
+                    241,
+                    282
+                  ],
+                  "score": 0.962,
+                  "content": "The global demand for drinking coffee",
+                  "type": "text"
+                }
+              ],
+              "index": 18
+            },
+            {
+              "bbox": [
+                84,
+                282,
+                265,
+                291
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    282,
+                    265,
+                    291
+                  ],
+                  "score": 0.957,
+                  "content": "continues to grow. China is the latest market",
+                  "type": "text"
+                }
+              ],
+              "index": 19
+            },
+            {
+              "bbox": [
+                83,
+                292,
+                270,
+                303
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    292,
+                    270,
+                    303
+                  ],
+                  "score": 0.965,
+                  "content": "to seea sharp increase in the number of retail",
+                  "type": "text"
+                }
+              ],
+              "index": 20
+            },
+            {
+              "bbox": [
+                84,
+                303,
+                250,
+                314
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    303,
+                    250,
+                    314
+                  ],
+                  "score": 0.98,
+                  "content": "coffee outlets.The coffee shop market is",
+                  "type": "text"
+                }
+              ],
+              "index": 21
+            },
+            {
+              "bbox": [
+                83,
+                314,
+                264,
+                325
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    314,
+                    264,
+                    325
+                  ],
+                  "score": 0.984,
+                  "content": "dominated by the US giant Starbucks,which",
+                  "type": "text"
+                }
+              ],
+              "index": 22
+            },
+            {
+              "bbox": [
+                83,
+                325,
+                271,
+                336
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    325,
+                    271,
+                    336
+                  ],
+                  "score": 0.958,
+                  "content": "has around 3600 outlets in 150 cities in China.",
+                  "type": "text"
+                }
+              ],
+              "index": 23
+            },
+            {
+              "bbox": [
+                83,
+                335,
+                254,
+                347
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    335,
+                    254,
+                    347
+                  ],
+                  "score": 0.979,
+                  "content": "In 2018,Coca Cola purchased Costa from",
+                  "type": "text"
+                }
+              ],
+              "index": 24
+            },
+            {
+              "bbox": [
+                83,
+                347,
+                259,
+                358
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    347,
+                    259,
+                    358
+                  ],
+                  "score": 0.95,
+                  "content": "its UKowners and now has over 500 stores",
+                  "type": "text"
+                }
+              ],
+              "index": 25
+            },
+            {
+              "bbox": [
+                83,
+                358,
+                248,
+                369
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    358,
+                    248,
+                    369
+                  ],
+                  "score": 0.961,
+                  "content": "and ambitious plans for expansion.Both",
+                  "type": "text"
+                }
+              ],
+              "index": 26
+            },
+            {
+              "bbox": [
+                83,
+                369,
+                270,
+                380
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    369,
+                    270,
+                    380
+                  ],
+                  "score": 0.986,
+                  "content": "Starbucks and Costa face serious competition",
+                  "type": "text"
+                }
+              ],
+              "index": 27
+            },
+            {
+              "bbox": [
+                83,
+                380,
+                253,
+                391
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    380,
+                    253,
+                    391
+                  ],
+                  "score": 0.957,
+                  "content": "from Chinese-owned Luckin Coffee which",
+                  "type": "text"
+                }
+              ],
+              "index": 28
+            },
+            {
+              "bbox": [
+                83,
+                391,
+                264,
+                402
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    391,
+                    264,
+                    402
+                  ],
+                  "score": 0.958,
+                  "content": "has entered the market setting up 1800 new",
+                  "type": "text"
+                }
+              ],
+              "index": 29
+            },
+            {
+              "bbox": [
+                83,
+                401,
+                265,
+                414
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    401,
+                    265,
+                    414
+                  ],
+                  "score": 0.969,
+                  "content": "outlets in 2018,giving ita total of over 2400",
+                  "type": "text"
+                }
+              ],
+              "index": 30
+            },
+            {
+              "bbox": [
+                83,
+                412,
+                117,
+                424
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    412,
+                    117,
+                    424
+                  ],
+                  "score": 0.999,
+                  "content": "outlets.",
+                  "type": "text"
+                }
+              ],
+              "index": 31
+            }
+          ],
+          "index": 24.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            84,
+            428,
+            283,
+            450
+          ],
+          "lines": [
+            {
+              "bbox": [
+                84,
+                428,
+                268,
+                439
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    428,
+                    268,
+                    439
+                  ],
+                  "score": 0.969,
+                  "content": "Demand for coffee continues to grow in well-",
+                  "type": "text"
+                }
+              ],
+              "index": 32
+            },
+            {
+              "bbox": [
+                84,
+                439,
+                284,
+                450
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    439,
+                    284,
+                    450
+                  ],
+                  "score": 0.971,
+                  "content": "established markets such as the USA and the UK.",
+                  "type": "text"
+                }
+              ],
+              "index": 33
+            }
+          ],
+          "index": 32.5
+        },
+        {
+          "type": "image",
+          "bbox": [
+            286,
+            238,
+            542,
+            399
+          ],
+          "blocks": [
+            {
+              "type": "image_body",
+              "bbox": [
+                286,
+                238,
+                542,
+                399
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    286,
+                    238,
+                    542,
+                    399
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        286,
+                        238,
+                        542,
+                        399
+                      ],
+                      "score": 0.967,
+                      "type": "image",
+                      "image_path": "85896dcac3743881b86fa7d655f13eca86453d41a34356cacd91b8a7a21e1c0b.jpg"
+                    }
+                  ]
+                }
+              ],
+              "index": 35,
+              "virtual_lines": [
+                {
+                  "bbox": [
+                    286,
+                    238,
+                    542,
+                    291.6666666666667
+                  ],
+                  "spans": [],
+                  "index": 34
+                },
+                {
+                  "bbox": [
+                    286,
+                    291.6666666666667,
+                    542,
+                    345.33333333333337
+                  ],
+                  "spans": [],
+                  "index": 35
+                },
+                {
+                  "bbox": [
+                    286,
+                    345.33333333333337,
+                    542,
+                    399.00000000000006
+                  ],
+                  "spans": [],
+                  "index": 36
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "bbox": [
+                289,
+                405,
+                564,
+                416
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    287,
+                    403,
+                    565,
+                    418
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        287,
+                        403,
+                        565,
+                        418
+                      ],
+                      "score": 0.978,
+                      "content": "Figure10.15:Global price of coffee beans,2009-2019 ($per pound)",
+                      "type": "text"
+                    }
+                  ],
+                  "index": 37
+                }
+              ],
+              "index": 37
+            }
+          ],
+          "index": 36.0
+        },
+        {
+          "type": "text",
+          "bbox": [
+            287,
+            424,
+            556,
+            436
+          ],
+          "lines": [
+            {
+              "bbox": [
+                287,
+                424,
+                557,
+                436
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    287,
+                    424,
+                    557,
+                    436
+                  ],
+                  "score": 0.977,
+                  "content": "Source:FromMacrotrends,Coffee Prices-45Year Historical Chart",
+                  "type": "text"
+                }
+              ],
+              "index": 38
+            }
+          ],
+          "index": 38
+        },
+        {
+          "type": "text",
+          "bbox": [
+            81,
+            450,
+            560,
+            473
+          ],
+          "lines": [
+            {
+              "bbox": [
+                83,
+                448,
+                562,
+                461
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    448,
+                    562,
+                    461
+                  ],
+                  "score": 0.969,
+                  "content": "Evenso,the economics ofthecoffee marketdo notseem toaddup.Coffe farmers atthe bottom ofthesupply chain",
+                  "type": "text"
+                }
+              ],
+              "index": 39
+            },
+            {
+              "bbox": [
+                83,
+                460,
+                541,
+                473
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    460,
+                    541,
+                    473
+                  ],
+                  "score": 0.959,
+                  "content": "are losing out.The reason is the faling price of coffee beans on the global commoditymarket (see Figure 10.15).",
+                  "type": "text"
+                }
+              ],
+              "index": 40
+            }
+          ],
+          "index": 39.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            83,
+            475,
+            563,
+            543
+          ],
+          "lines": [
+            {
+              "bbox": [
+                82,
+                474,
+                536,
+                489
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    474,
+                    536,
+                    489
+                  ],
+                  "score": 0.954,
+                  "content": "Much of the world's productionofraw coffeeis grown bysmallfrmersin Brazil,Colombia,Vietnam,Kenyaand",
+                  "type": "text"
+                }
+              ],
+              "index": 41
+            },
+            {
+              "bbox": [
+                83,
+                487,
+                566,
+                500
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    487,
+                    566,
+                    500
+                  ],
+                  "score": 0.973,
+                  "content": "Tanzania.These farmers,ingeneral,areunabletoinfluence themarketprice.Somemayhavea'fairpricc'arrangement",
+                  "type": "text"
+                }
+              ],
+              "index": 42
+            },
+            {
+              "bbox": [
+                82,
+                498,
+                560,
+                510
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    498,
+                    560,
+                    510
+                  ],
+                  "score": 0.965,
+                  "content": "withaprocessorand others may haveaspeciality crop which commands apremium price,but theyare the exception.",
+                  "type": "text"
+                }
+              ],
+              "index": 43
+            },
+            {
+              "bbox": [
+                82,
+                508,
+                555,
+                522
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    508,
+                    555,
+                    522
+                  ],
+                  "score": 0.982,
+                  "content": "Forthevastmajority,theirlivelihoodsare dependentonthe globalprice,which is determinedonthe UScommodity",
+                  "type": "text"
+                }
+              ],
+              "index": 44
+            },
+            {
+              "bbox": [
+                82,
+                519,
+                556,
+                534
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    519,
+                    556,
+                    534
+                  ],
+                  "score": 0.966,
+                  "content": "market.The human costoffalling pricesis not something many people considerwhen enjoying their cofee-maybe",
+                  "type": "text"
+                }
+              ],
+              "index": 45
+            },
+            {
+              "bbox": [
+                83,
+                531,
+                137,
+                544
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    531,
+                    137,
+                    544
+                  ],
+                  "score": 0.972,
+                  "content": "they should!",
+                  "type": "text"
+                }
+              ],
+              "index": 46
+            }
+          ],
+          "index": 43.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            84,
+            546,
+            435,
+            589
+          ],
+          "lines": [
+            {
+              "bbox": [
+                84,
+                545,
+                433,
+                558
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    549,
+                    91,
+                    555
+                  ],
+                  "score": 0.998,
+                  "content": "1",
+                  "type": "text"
+                },
+                {
+                  "bbox": [
+                    100,
+                    545,
+                    433,
+                    558
+                  ],
+                  "score": 0.97,
+                  "content": "Is the volatility of the world price of coffee only a question of supply and demand?",
+                  "type": "text"
+                }
+              ],
+              "index": 47
+            },
+            {
+              "bbox": [
+                84,
+                561,
+                434,
+                573
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    562,
+                    92,
+                    572
+                  ],
+                  "score": 0.998,
+                  "content": "2",
+                  "type": "text"
+                },
+                {
+                  "bbox": [
+                    102,
+                    561,
+                    434,
+                    573
+                  ],
+                  "score": 0.986,
+                  "content": "Should coffee drinkers be concerned about the human costs of low coffee prices?",
+                  "type": "text"
+                }
+              ],
+              "index": 48
+            },
+            {
+              "bbox": [
+                84,
+                576,
+                419,
+                589
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    577,
+                    92,
+                    586
+                  ],
+                  "score": 0.999,
+                  "content": "3",
+                  "type": "text"
+                },
+                {
+                  "bbox": [
+                    102,
+                    576,
+                    419,
+                    589
+                  ],
+                  "score": 0.979,
+                  "content": "What can be done to improve the well-being of coffee farmers and by whom?",
+                  "type": "text"
+                }
+              ],
+              "index": 49
+            }
+          ],
+          "index": 48
+        }
+      ],
+      "page_idx": 1,
+      "page_size": [
+        612,
+        792
+      ],
+      "discarded_blocks": [
+        {
+          "type": "discarded",
+          "bbox": [
+            87,
+            43,
+            455,
+            56
+          ],
+          "lines": [
+            {
+              "bbox": [
+                97,
+                41,
+                456,
+                57
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    97,
+                    41,
+                    456,
+                    57
+                  ],
+                  "score": 0.989,
+                  "content": "CAMBRIDGE INTERNATIONAL AS & A LEVEL ECONOMICS: COURSEBOOK",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "discarded",
+          "bbox": [
+            74,
+            754,
+            87,
+            764
+          ],
+          "lines": [
+            {
+              "bbox": [
+                73,
+                753,
+                88,
+                766
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    753,
+                    88,
+                    766
+                  ],
+                  "score": 1.0,
+                  "content": "98",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "para_blocks": [
+        {
+          "type": "title",
+          "bbox": [
+            75,
+            82,
+            228,
+            97
+          ],
+          "lines": [
+            {
+              "bbox": [
+                73,
+                80,
+                230,
+                98
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    80,
+                    230,
+                    98
+                  ],
+                  "score": 0.985,
+                  "content": "The provision of incentive",
+                  "type": "text"
+                }
+              ],
+              "index": 0
+            }
+          ],
+          "index": 0
+        },
+        {
+          "type": "text",
+          "bbox": [
+            74,
+            102,
+            316,
+            160
+          ],
+          "lines": [
+            {
+              "bbox": [
+                74,
+                102,
+                301,
+                113
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    102,
+                    301,
+                    113
+                  ],
+                  "score": 0.964,
+                  "content": "Price also acts as an incentive to buyersand sellers.Low",
+                  "type": "text"
+                }
+              ],
+              "index": 1
+            },
+            {
+              "bbox": [
+                73,
+                113,
+                285,
+                126
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    113,
+                    285,
+                    126
+                  ],
+                  "score": 0.99,
+                  "content": "prices and special offers such as discounts generally",
+                  "type": "text"
+                }
+              ],
+              "index": 2
+            },
+            {
+              "bbox": [
+                73,
+                126,
+                307,
+                136
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    126,
+                    307,
+                    136
+                  ],
+                  "score": 0.976,
+                  "content": "encourage consumers to buymore goods.Thisisbecause",
+                  "type": "text"
+                }
+              ],
+              "index": 3
+            },
+            {
+              "bbox": [
+                73,
+                137,
+                316,
+                148
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    73,
+                    137,
+                    316,
+                    148
+                  ],
+                  "score": 0.979,
+                  "content": "consumers get more satisfaction from consuming a product",
+                  "type": "text"
+                }
+              ],
+              "index": 4
+            },
+            {
+              "bbox": [
+                74,
+                148,
+                258,
+                160
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    148,
+                    258,
+                    160
+                  ],
+                  "score": 0.948,
+                  "content": "when they think they are getting a good deal.",
+                  "type": "text"
+                }
+              ],
+              "index": 5
+            }
+          ],
+          "index": 3,
+          "bbox_fs": [
+            73,
+            102,
+            316,
+            160
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            74,
+            164,
+            314,
+            187
+          ],
+          "lines": [
+            {
+              "bbox": [
+                74,
+                163,
+                293,
+                176
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    163,
+                    293,
+                    176
+                  ],
+                  "score": 0.995,
+                  "content": "Higher prices can stop consumers purchasing a good;",
+                  "type": "text"
+                }
+              ],
+              "index": 6
+            },
+            {
+              "bbox": [
+                74,
+                175,
+                315,
+                187
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    74,
+                    175,
+                    315,
+                    187
+                  ],
+                  "score": 0.983,
+                  "content": "however, they can encourage suppliers to produce more for",
+                  "type": "text"
+                }
+              ],
+              "index": 7
+            },
+            {
+              "bbox": [
+                338,
+                82,
+                563,
+                93
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    338,
+                    82,
+                    563,
+                    93
+                  ],
+                  "score": 0.944,
+                  "content": "the market in a way that low prices can discourage their",
+                  "type": "text"
+                }
+              ],
+              "index": 8
+            },
+            {
+              "bbox": [
+                338,
+                93,
+                566,
+                105
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    338,
+                    93,
+                    566,
+                    105
+                  ],
+                  "score": 0.986,
+                  "content": "willingness to supply.If low prices persist,suppliers may",
+                  "type": "text"
+                }
+              ],
+              "index": 9
+            },
+            {
+              "bbox": [
+                337,
+                105,
+                452,
+                116
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    337,
+                    105,
+                    452,
+                    116
+                  ],
+                  "score": 0.966,
+                  "content": "well decide to exit a market.",
+                  "type": "text"
+                }
+              ],
+              "index": 10
+            }
+          ],
+          "index": 6.5,
+          "bbox_fs": [
+            74,
+            163,
+            315,
+            187
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            338,
+            81,
+            567,
+            116
+          ],
+          "lines": [],
+          "index": 9,
+          "bbox_fs": [
+            337,
+            82,
+            566,
+            116
+          ],
+          "lines_deleted": true
+        },
+        {
+          "type": "title",
+          "bbox": [
+            347,
+            133,
+            403,
+            146
+          ],
+          "lines": [
+            {
+              "bbox": [
+                345,
+                132,
+                405,
+                148
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    345,
+                    132,
+                    405,
+                    148
+                  ],
+                  "score": 0.995,
+                  "content": "KEYTERM",
+                  "type": "text"
+                }
+              ],
+              "index": 11
+            }
+          ],
+          "index": 11
+        },
+        {
+          "type": "text",
+          "bbox": [
+            346,
+            155,
+            561,
+            189
+          ],
+          "lines": [
+            {
+              "bbox": [
+                347,
+                155,
+                530,
+                166
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    347,
+                    155,
+                    530,
+                    166
+                  ],
+                  "score": 0.967,
+                  "content": "incentive:where low or high prices influence",
+                  "type": "text"
+                }
+              ],
+              "index": 12
+            },
+            {
+              "bbox": [
+                347,
+                166,
+                561,
+                178
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    347,
+                    166,
+                    561,
+                    178
+                  ],
+                  "score": 0.988,
+                  "content": "consumption and production by encouraging buyers",
+                  "type": "text"
+                }
+              ],
+              "index": 13
+            },
+            {
+              "bbox": [
+                347,
+                177,
+                492,
+                189
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    347,
+                    177,
+                    492,
+                    189
+                  ],
+                  "score": 0.972,
+                  "content": "to consume and sellers to produce.",
+                  "type": "text"
+                }
+              ],
+              "index": 14
+            }
+          ],
+          "index": 13,
+          "bbox_fs": [
+            347,
+            155,
+            561,
+            189
+          ]
+        },
+        {
+          "type": "title",
+          "bbox": [
+            84,
+            215,
+            237,
+            228
+          ],
+          "lines": [
+            {
+              "bbox": [
+                83,
+                215,
+                238,
+                228
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    215,
+                    238,
+                    228
+                  ],
+                  "score": 0.986,
+                  "content": "THINKLIKEANECONOMIST",
+                  "type": "text"
+                }
+              ],
+              "index": 15
+            }
+          ],
+          "index": 15
+        },
+        {
+          "type": "title",
+          "bbox": [
+            83,
+            240,
+            252,
+            266
+          ],
+          "lines": [
+            {
+              "bbox": [
+                83,
+                239,
+                253,
+                254
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    239,
+                    253,
+                    254
+                  ],
+                  "score": 0.975,
+                  "content": "Winners and losers in the global",
+                  "type": "text"
+                }
+              ],
+              "index": 16
+            },
+            {
+              "bbox": [
+                83,
+                252,
+                160,
+                267
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    252,
+                    160,
+                    267
+                  ],
+                  "score": 0.976,
+                  "content": "coffee market",
+                  "type": "text"
+                }
+              ],
+              "index": 17
+            }
+          ],
+          "index": 16.5
+        },
+        {
+          "type": "text",
+          "bbox": [
+            84,
+            270,
+            271,
+            424
+          ],
+          "lines": [
+            {
+              "bbox": [
+                84,
+                270,
+                241,
+                282
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    270,
+                    241,
+                    282
+                  ],
+                  "score": 0.962,
+                  "content": "The global demand for drinking coffee",
+                  "type": "text"
+                }
+              ],
+              "index": 18
+            },
+            {
+              "bbox": [
+                84,
+                282,
+                265,
+                291
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    282,
+                    265,
+                    291
+                  ],
+                  "score": 0.957,
+                  "content": "continues to grow. China is the latest market",
+                  "type": "text"
+                }
+              ],
+              "index": 19
+            },
+            {
+              "bbox": [
+                83,
+                292,
+                270,
+                303
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    292,
+                    270,
+                    303
+                  ],
+                  "score": 0.965,
+                  "content": "to seea sharp increase in the number of retail",
+                  "type": "text"
+                }
+              ],
+              "index": 20
+            },
+            {
+              "bbox": [
+                84,
+                303,
+                250,
+                314
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    303,
+                    250,
+                    314
+                  ],
+                  "score": 0.98,
+                  "content": "coffee outlets.The coffee shop market is",
+                  "type": "text"
+                }
+              ],
+              "index": 21
+            },
+            {
+              "bbox": [
+                83,
+                314,
+                264,
+                325
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    314,
+                    264,
+                    325
+                  ],
+                  "score": 0.984,
+                  "content": "dominated by the US giant Starbucks,which",
+                  "type": "text"
+                }
+              ],
+              "index": 22
+            },
+            {
+              "bbox": [
+                83,
+                325,
+                271,
+                336
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    325,
+                    271,
+                    336
+                  ],
+                  "score": 0.958,
+                  "content": "has around 3600 outlets in 150 cities in China.",
+                  "type": "text"
+                }
+              ],
+              "index": 23
+            },
+            {
+              "bbox": [
+                83,
+                335,
+                254,
+                347
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    335,
+                    254,
+                    347
+                  ],
+                  "score": 0.979,
+                  "content": "In 2018,Coca Cola purchased Costa from",
+                  "type": "text"
+                }
+              ],
+              "index": 24
+            },
+            {
+              "bbox": [
+                83,
+                347,
+                259,
+                358
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    347,
+                    259,
+                    358
+                  ],
+                  "score": 0.95,
+                  "content": "its UKowners and now has over 500 stores",
+                  "type": "text"
+                }
+              ],
+              "index": 25
+            },
+            {
+              "bbox": [
+                83,
+                358,
+                248,
+                369
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    358,
+                    248,
+                    369
+                  ],
+                  "score": 0.961,
+                  "content": "and ambitious plans for expansion.Both",
+                  "type": "text"
+                }
+              ],
+              "index": 26
+            },
+            {
+              "bbox": [
+                83,
+                369,
+                270,
+                380
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    369,
+                    270,
+                    380
+                  ],
+                  "score": 0.986,
+                  "content": "Starbucks and Costa face serious competition",
+                  "type": "text"
+                }
+              ],
+              "index": 27
+            },
+            {
+              "bbox": [
+                83,
+                380,
+                253,
+                391
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    380,
+                    253,
+                    391
+                  ],
+                  "score": 0.957,
+                  "content": "from Chinese-owned Luckin Coffee which",
+                  "type": "text"
+                }
+              ],
+              "index": 28
+            },
+            {
+              "bbox": [
+                83,
+                391,
+                264,
+                402
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    391,
+                    264,
+                    402
+                  ],
+                  "score": 0.958,
+                  "content": "has entered the market setting up 1800 new",
+                  "type": "text"
+                }
+              ],
+              "index": 29
+            },
+            {
+              "bbox": [
+                83,
+                401,
+                265,
+                414
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    401,
+                    265,
+                    414
+                  ],
+                  "score": 0.969,
+                  "content": "outlets in 2018,giving ita total of over 2400",
+                  "type": "text"
+                }
+              ],
+              "index": 30
+            },
+            {
+              "bbox": [
+                83,
+                412,
+                117,
+                424
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    412,
+                    117,
+                    424
+                  ],
+                  "score": 0.999,
+                  "content": "outlets.",
+                  "type": "text"
+                }
+              ],
+              "index": 31
+            }
+          ],
+          "index": 24.5,
+          "bbox_fs": [
+            83,
+            270,
+            271,
+            424
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            84,
+            428,
+            283,
+            450
+          ],
+          "lines": [
+            {
+              "bbox": [
+                84,
+                428,
+                268,
+                439
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    428,
+                    268,
+                    439
+                  ],
+                  "score": 0.969,
+                  "content": "Demand for coffee continues to grow in well-",
+                  "type": "text"
+                }
+              ],
+              "index": 32
+            },
+            {
+              "bbox": [
+                84,
+                439,
+                284,
+                450
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    439,
+                    284,
+                    450
+                  ],
+                  "score": 0.971,
+                  "content": "established markets such as the USA and the UK.",
+                  "type": "text"
+                }
+              ],
+              "index": 33
+            }
+          ],
+          "index": 32.5,
+          "bbox_fs": [
+            84,
+            428,
+            284,
+            450
+          ]
+        },
+        {
+          "type": "image",
+          "bbox": [
+            286,
+            238,
+            542,
+            399
+          ],
+          "blocks": [
+            {
+              "type": "image_body",
+              "bbox": [
+                286,
+                238,
+                542,
+                399
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    286,
+                    238,
+                    542,
+                    399
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        286,
+                        238,
+                        542,
+                        399
+                      ],
+                      "score": 0.967,
+                      "type": "image",
+                      "image_path": "85896dcac3743881b86fa7d655f13eca86453d41a34356cacd91b8a7a21e1c0b.jpg"
+                    }
+                  ]
+                }
+              ],
+              "index": 35,
+              "virtual_lines": [
+                {
+                  "bbox": [
+                    286,
+                    238,
+                    542,
+                    291.6666666666667
+                  ],
+                  "spans": [],
+                  "index": 34
+                },
+                {
+                  "bbox": [
+                    286,
+                    291.6666666666667,
+                    542,
+                    345.33333333333337
+                  ],
+                  "spans": [],
+                  "index": 35
+                },
+                {
+                  "bbox": [
+                    286,
+                    345.33333333333337,
+                    542,
+                    399.00000000000006
+                  ],
+                  "spans": [],
+                  "index": 36
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "bbox": [
+                289,
+                405,
+                564,
+                416
+              ],
+              "group_id": 0,
+              "lines": [
+                {
+                  "bbox": [
+                    287,
+                    403,
+                    565,
+                    418
+                  ],
+                  "spans": [
+                    {
+                      "bbox": [
+                        287,
+                        403,
+                        565,
+                        418
+                      ],
+                      "score": 0.978,
+                      "content": "Figure10.15:Global price of coffee beans,2009-2019 ($per pound)",
+                      "type": "text"
+                    }
+                  ],
+                  "index": 37
+                }
+              ],
+              "index": 37
+            }
+          ],
+          "index": 36.0
+        },
+        {
+          "type": "text",
+          "bbox": [
+            287,
+            424,
+            556,
+            436
+          ],
+          "lines": [
+            {
+              "bbox": [
+                287,
+                424,
+                557,
+                436
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    287,
+                    424,
+                    557,
+                    436
+                  ],
+                  "score": 0.977,
+                  "content": "Source:FromMacrotrends,Coffee Prices-45Year Historical Chart",
+                  "type": "text"
+                }
+              ],
+              "index": 38
+            }
+          ],
+          "index": 38,
+          "bbox_fs": [
+            287,
+            424,
+            557,
+            436
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            81,
+            450,
+            560,
+            473
+          ],
+          "lines": [
+            {
+              "bbox": [
+                83,
+                448,
+                562,
+                461
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    448,
+                    562,
+                    461
+                  ],
+                  "score": 0.969,
+                  "content": "Evenso,the economics ofthecoffee marketdo notseem toaddup.Coffe farmers atthe bottom ofthesupply chain",
+                  "type": "text"
+                }
+              ],
+              "index": 39
+            },
+            {
+              "bbox": [
+                83,
+                460,
+                541,
+                473
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    460,
+                    541,
+                    473
+                  ],
+                  "score": 0.959,
+                  "content": "are losing out.The reason is the faling price of coffee beans on the global commoditymarket (see Figure 10.15).",
+                  "type": "text"
+                }
+              ],
+              "index": 40
+            }
+          ],
+          "index": 39.5,
+          "bbox_fs": [
+            83,
+            448,
+            562,
+            473
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            83,
+            475,
+            563,
+            543
+          ],
+          "lines": [
+            {
+              "bbox": [
+                82,
+                474,
+                536,
+                489
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    474,
+                    536,
+                    489
+                  ],
+                  "score": 0.954,
+                  "content": "Much of the world's productionofraw coffeeis grown bysmallfrmersin Brazil,Colombia,Vietnam,Kenyaand",
+                  "type": "text"
+                }
+              ],
+              "index": 41
+            },
+            {
+              "bbox": [
+                83,
+                487,
+                566,
+                500
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    487,
+                    566,
+                    500
+                  ],
+                  "score": 0.973,
+                  "content": "Tanzania.These farmers,ingeneral,areunabletoinfluence themarketprice.Somemayhavea'fairpricc'arrangement",
+                  "type": "text"
+                }
+              ],
+              "index": 42
+            },
+            {
+              "bbox": [
+                82,
+                498,
+                560,
+                510
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    498,
+                    560,
+                    510
+                  ],
+                  "score": 0.965,
+                  "content": "withaprocessorand others may haveaspeciality crop which commands apremium price,but theyare the exception.",
+                  "type": "text"
+                }
+              ],
+              "index": 43
+            },
+            {
+              "bbox": [
+                82,
+                508,
+                555,
+                522
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    508,
+                    555,
+                    522
+                  ],
+                  "score": 0.982,
+                  "content": "Forthevastmajority,theirlivelihoodsare dependentonthe globalprice,which is determinedonthe UScommodity",
+                  "type": "text"
+                }
+              ],
+              "index": 44
+            },
+            {
+              "bbox": [
+                82,
+                519,
+                556,
+                534
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    82,
+                    519,
+                    556,
+                    534
+                  ],
+                  "score": 0.966,
+                  "content": "market.The human costoffalling pricesis not something many people considerwhen enjoying their cofee-maybe",
+                  "type": "text"
+                }
+              ],
+              "index": 45
+            },
+            {
+              "bbox": [
+                83,
+                531,
+                137,
+                544
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    83,
+                    531,
+                    137,
+                    544
+                  ],
+                  "score": 0.972,
+                  "content": "they should!",
+                  "type": "text"
+                }
+              ],
+              "index": 46
+            }
+          ],
+          "index": 43.5,
+          "bbox_fs": [
+            82,
+            474,
+            566,
+            544
+          ]
+        },
+        {
+          "type": "index",
+          "bbox": [
+            84,
+            546,
+            435,
+            589
+          ],
+          "lines": [
+            {
+              "bbox": [
+                84,
+                545,
+                433,
+                558
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    549,
+                    91,
+                    555
+                  ],
+                  "score": 0.998,
+                  "content": "1",
+                  "type": "text"
+                },
+                {
+                  "bbox": [
+                    100,
+                    545,
+                    433,
+                    558
+                  ],
+                  "score": 0.97,
+                  "content": "Is the volatility of the world price of coffee only a question of supply and demand?",
+                  "type": "text"
+                }
+              ],
+              "index": 47,
+              "is_list_start_line": true
+            },
+            {
+              "bbox": [
+                84,
+                561,
+                434,
+                573
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    562,
+                    92,
+                    572
+                  ],
+                  "score": 0.998,
+                  "content": "2",
+                  "type": "text"
+                },
+                {
+                  "bbox": [
+                    102,
+                    561,
+                    434,
+                    573
+                  ],
+                  "score": 0.986,
+                  "content": "Should coffee drinkers be concerned about the human costs of low coffee prices?",
+                  "type": "text"
+                }
+              ],
+              "index": 48,
+              "is_list_start_line": true
+            },
+            {
+              "bbox": [
+                84,
+                576,
+                419,
+                589
+              ],
+              "spans": [
+                {
+                  "bbox": [
+                    84,
+                    577,
+                    92,
+                    586
+                  ],
+                  "score": 0.999,
+                  "content": "3",
+                  "type": "text"
+                },
+                {
+                  "bbox": [
+                    102,
+                    576,
+                    419,
+                    589
+                  ],
+                  "score": 0.979,
+                  "content": "What can be done to improve the well-being of coffee farmers and by whom?",
+                  "type": "text"
+                }
+              ],
+              "index": 49,
+              "is_list_start_line": true
+            }
+          ],
+          "index": 48,
+          "bbox_fs": [
+            84,
+            545,
+            434,
+            589
+          ]
+        }
+      ]
+    }
+  ],
+  "_backend": "pipeline",
+  "_version_name": "2.6.3"
+}

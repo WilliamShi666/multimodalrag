@@ -30,9 +30,31 @@ except ImportError:
     PYPDFIUM2_AVAILABLE = False
     print("警告: pypdfium2 未安装，PDF渲染功能将不可用")
 
-# 加载环境变量
-env_path = Path(__file__).parent.parent.parent.parent / '.env'
+# 加载环境变量（统一使用 backend/.env）
+# 本文件位于 backend/Information-Extraction/unified/
+env_path = Path(__file__).parent.parent.parent / '.env'
 load_dotenv(dotenv_path=env_path, override=True)
+
+
+def _get_timeout_from_env(env_var: str, default: Optional[str] = None) -> Optional[float]:
+    """
+    将环境变量解析为可选的超时时间；返回None表示不限制超时。
+    接受空字符串、'0'、'none'、'null'、'off'来禁用超时。
+    """
+    raw_value = os.getenv(env_var, default)
+    if raw_value is None:
+        return None
+
+    value = raw_value.strip().lower()
+    if value in ("", "0", "none", "null", "off"):
+        return None
+
+    try:
+        timeout = float(value)
+        return timeout if timeout > 0 else None
+    except ValueError:
+        print(f"警告: 环境变量 {env_var} 的值无法解析为数字 ({raw_value})，将禁用超时")
+        return None
 
 
 
@@ -64,12 +86,13 @@ class MinerUExtractor(BaseOCRExtractor):
         self.api_url = os.getenv("MINERU_API_URL", "http://192.168.110.131:10010/file_parse")
         self.vllm_url = os.getenv("VLLM_SERVER_URL", "http://192.168.110.131:30000")
         self.backend = os.getenv("MINERU_BACKEND", "pipeline")
-        self.timeout = int(os.getenv("MINERU_TIMEOUT", "600"))
+        self.timeout = _get_timeout_from_env("MINERU_TIMEOUT")
         
         # 可视化输出目录
         self.viz_base_dir = Path(os.getenv(
             "MINERU_VIZ_DIR",
-            "/home/MuyuWorkSpace/01_TrafficProject/Multimodal_RAG_OCR/backend/mineru_visualizations"
+            # 回退到项目内默认路径
+            "/home/ubuntu/multimodalrag/backend/mineru_visualizations"
         ))
         self.viz_base_dir.mkdir(parents=True, exist_ok=True)
         
@@ -654,7 +677,7 @@ class PaddleOCRExtractor(BaseOCRExtractor):
     def __init__(self):
         # PaddleOCR-VL API配置
         self.api_url = os.getenv("PADDLEOCR_VL_API_URL", "http://localhost:8802/parse")
-        self.timeout = int(os.getenv("PADDLEOCR_VL_TIMEOUT", "600"))
+        self.timeout = _get_timeout_from_env("PADDLEOCR_VL_TIMEOUT")
         
         # 可视化输出目录
         self.viz_base_dir = Path(os.getenv(
@@ -819,6 +842,7 @@ class DeepSeekOCRExtractor(BaseOCRExtractor):
         self.image_size = int(os.getenv("DEEPSEEK_OCR_IMAGE_SIZE", "640"))
         self.enable_image_description = os.getenv("DEEPSEEK_ENABLE_IMAGE_DESC", "true").lower() == "true"
         self.draw_bbox = os.getenv("DEEPSEEK_DRAW_BBOX", "true").lower() == "true"
+        self.timeout = _get_timeout_from_env("DEEPSEEK_OCR_TIMEOUT")
         
     async def extract(self, pdf_path: Path) -> Dict[str, Any]:
         """使用DeepSeek OCR提取PDF（MinerU格式）"""
@@ -846,7 +870,7 @@ class DeepSeekOCRExtractor(BaseOCRExtractor):
                     files=files,
                     data=data,
                     headers=headers,
-                    timeout=600
+                    timeout=self.timeout
                 )
                 
             if response.status_code != 200:
@@ -1018,4 +1042,3 @@ __all__ = [
     'DeepSeekOCRExtractor',
     'create_ocr_extractor'
 ]
-

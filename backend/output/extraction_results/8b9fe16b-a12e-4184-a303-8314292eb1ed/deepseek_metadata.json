@@ -1,0 +1,13 @@
+{
+  "file_id": "8b9fe16b-a12e-4184-a303-8314292eb1ed",
+  "filename": "Section 2_Demand, Supply, and Price mechanism.pdf",
+  "extraction_mode": "deepseek",
+  "total_pages": 8,
+  "total_images": 8,
+  "extraction_time": "2025-11-07T23:51:46.605457",
+  "layout_files": {
+    "middle_json": "/home/ubuntu/multimodalrag/backend/output/extraction_results/8b9fe16b-a12e-4184-a303-8314292eb1ed/deepseek_middle_json.json",
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/8b9fe16b-a12e-4184-a303-8314292eb1ed/deepseek_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/8b9fe16b-a12e-4184-a303-8314292eb1ed/deepseek_content_list.json"
+  }
+}

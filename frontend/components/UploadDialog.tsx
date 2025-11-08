@@ -174,10 +174,12 @@ export function UploadDialog({ isOpen, onClose, onUpload, preselectedKB, isV2 = 
     setUploading(true);
     // 根据版本获取上传端点
     const uploadEndpoint = getUploadEndpoint(isV2);
+    console.log('[Upload] Starting upload:', { endpoint: uploadEndpoint, files: files.length, kb: selectedKB });
 
     try {
       // 逐个上传文件
       for (const file of files) {
+        console.log('[Upload] Processing file:', file.name);
         setUploadProgress((prev) => ({ ...prev, [file.name]: 'uploading' }));
 
         const formData = new FormData();
@@ -192,12 +194,15 @@ export function UploadDialog({ isOpen, onClose, onUpload, preselectedKB, isV2 = 
         formData.append('max_page_span', config.maxPageSpan.toString());
 
         try {
+          console.log('[Upload] Sending request:', file.name);
           const response = await fetch(uploadEndpoint, {
             method: 'POST',
             body: formData,
           });
 
+          console.log('[Upload] Response received:', { status: response.status, file: file.name });
           const result = await response.json();
+          console.log('[Upload] Response data:', result);
 
           if (result.success) {
             setUploadProgress((prev) => ({ ...prev, [file.name]: 'success' }));
@@ -229,14 +234,26 @@ export function UploadDialog({ isOpen, onClose, onUpload, preselectedKB, isV2 = 
             });
           }
         } catch (error) {
+          console.error('[Upload] Error:', { file: file.name, error });
           setUploadProgress((prev) => ({ ...prev, [file.name]: 'error' }));
+
+          let errorMsg = '网络错误';
+          if (error instanceof Error) {
+            if (error.name === 'AbortError') {
+              errorMsg = '上传已取消或连接被中断';
+            } else {
+              errorMsg = error.message;
+            }
+          }
+
           toast.error(`${file.name} 上传失败`, {
-            description: error instanceof Error ? error.message : '网络错误',
+            description: errorMsg,
           });
         }
       }
 
       // 所有文件上传完成后，调用父组件的回调
+      console.log('[Upload] All files processed');
       onUpload(files, selectedKB, config);
 
       // 延迟关闭对话框，让用户看到结果
@@ -247,10 +264,12 @@ export function UploadDialog({ isOpen, onClose, onUpload, preselectedKB, isV2 = 
       }, 1500);
 
     } catch (error) {
+      console.error('[Upload] Fatal error:', error);
       toast.error('上传过程中发生错误', {
         description: error instanceof Error ? error.message : '请稍后重试',
       });
     } finally {
+      console.log('[Upload] Upload process finished');
       setUploading(false);
     }
   };

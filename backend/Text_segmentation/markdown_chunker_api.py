@@ -28,6 +28,44 @@ SERVICE_HOST = os.getenv("CHUNK_SERVICE_HOST", "0.0.0.0")
 
 # ==================== V2 辅助函数（用于 OCR 2.0）====================
 
+def extract_image_references(text: str, file_id: Optional[str] = None) -> List[Dict[str, str]]:
+    """
+    从markdown文本中提取图片引用
+
+    Args:
+        text: Markdown文本
+        file_id: 文件ID（用于构建完整URL）
+
+    Returns:
+        图片引用列表，每个元素包含：
+        - filename: 图片文件名
+        - path: 相对路径（如 "images/xxx.png"）
+        - url: 完整URL（如果提供了file_id）
+        - alt_text: 图片alt文本
+    """
+    # 匹配 markdown 图片语法: ![alt](path)
+    pattern = r'!\[([^\]]*)\]\(([^)]+)\)'
+    matches = re.findall(pattern, text)
+
+    images = []
+    for alt_text, img_path in matches:
+        # 只处理本地图片路径（images/xxx.png 格式）
+        if 'images/' in img_path and not img_path.startswith('http'):
+            filename = img_path.split('/')[-1]
+            image_info = {
+                "filename": filename,
+                "path": img_path,
+                "alt_text": alt_text
+            }
+
+            # 如果提供了file_id，构建完整URL
+            if file_id:
+                image_info["url"] = f"/document/{file_id}/images/{filename}"
+
+            images.append(image_info)
+
+    return images
+
 def split_pages_v2(md_text: str) -> tuple:
     """按{{第N页}}分页"""
     pattern = re.compile(r"\{\{第(\d+)页\}\}")
@@ -136,8 +174,8 @@ def add_cross_page_bridges_v2(chunks: List[Dict], bridge_span: int) -> List[Dict
                     out.append(bridge)
     return out
 
-def chunk_ocr_aware(md_text: str, chunk_size: int, chunk_overlap: int, 
-                    merge_tolerance: float, max_page_span: int, bridge_span: int) -> Dict:
+def chunk_ocr_aware(md_text: str, chunk_size: int, chunk_overlap: int,
+                    merge_tolerance: float, max_page_span: int, bridge_span: int, file_id: Optional[str] = None) -> Dict:
     """OCR感知切分（V2）"""
     if not LANGCHAIN_AVAILABLE:
         raise Exception("langchain_text_splitters 未安装，无法使用 V2 切分方法")
@@ -151,7 +189,7 @@ def chunk_ocr_aware(md_text: str, chunk_size: int, chunk_overlap: int,
         for sub in sub_texts:
             t = sub.strip()
             if t:
-                raw_chunks.append({
+                chunk = {
                     "page_start": page_no,
                     "page_end": page_no,
                     "pages": [page_no],
@@ -160,15 +198,26 @@ def chunk_ocr_aware(md_text: str, chunk_size: int, chunk_overlap: int,
                     "continued": False,
                     "cross_page_bridge": False,
                     "is_table_like": t.startswith("|") or "\n|" in t
-                })
-    
+                }
+                # 提取图片引用
+                images = extract_image_references(t, file_id)
+                if images:
+                    chunk["images"] = images
+                raw_chunks.append(chunk)
+
     merged = smart_merge_chunks_v2(raw_chunks, chunk_size, merge_tolerance, max_page_span)
     with_bridges = add_cross_page_bridges_v2(merged, bridge_span)
-    
+
+    # 为每个chunk提取图片引用（合并后可能包含更多图片）
+    for chunk in with_bridges:
+        images = extract_image_references(chunk["text"], file_id)
+        if images:
+            chunk["images"] = images
+
     return {"full_text": full_text_clean, "chunks": with_bridges}
 
 def chunk_layout_based(md_text: str, chunk_size: int, chunk_overlap: int,
-                       merge_tolerance: float, max_page_span: int, bridge_span: int) -> Dict:
+                       merge_tolerance: float, max_page_span: int, bridge_span: int, file_id: Optional[str] = None) -> Dict:
     """版面感知切分（V2）"""
     if not LANGCHAIN_AVAILABLE:
         raise Exception("langchain_text_splitters 未安装，无法使用 V2 切分方法")
@@ -212,11 +261,21 @@ def chunk_layout_based(md_text: str, chunk_size: int, chunk_overlap: int,
                     }
                     if hd_meta:
                         chunk["headers"] = hd_meta
+                    # 提取图片引用
+                    images = extract_image_references(t, file_id)
+                    if images:
+                        chunk["images"] = images
                     raw_chunks.append(chunk)
-    
+
     merged = smart_merge_chunks_v2(raw_chunks, chunk_size, merge_tolerance, max_page_span)
     with_bridges = add_cross_page_bridges_v2(merged, bridge_span)
-    
+
+    # 为每个chunk提取图片引用（合并后可能包含更多图片）
+    for chunk in with_bridges:
+        images = extract_image_references(chunk["text"], file_id)
+        if images:
+            chunk["images"] = images
+
     return {"full_text": full_text_clean, "chunks": with_bridges}
 
 # ==================== FastAPI App ====================
@@ -509,7 +568,8 @@ async def chunk_from_output_json(request: Dict[str, Any]):
         output_json = request.get("output_json", {})
         result_key = request.get("result_key")
         config_dict = request.get("config", {})
-        
+        file_id = request.get("file_id")  # 提取file_id用于构建图片URL
+
         # 提取配置
         method = config_dict.get("method", "ocr_aware")
         chunk_size = config_dict.get("chunk_size", 1500)
@@ -558,7 +618,8 @@ async def chunk_from_output_json(request: Dict[str, Any]):
                 chunk_overlap=chunk_overlap,
                 merge_tolerance=merge_tolerance,
                 max_page_span=max_page_span,
-                bridge_span=bridge_span if add_bridges else 0
+                bridge_span=bridge_span if add_bridges else 0,
+                file_id=file_id
             )
         elif method == "layout_based":
             # 标题层级感知：基于 Markdown 标题结构切分
@@ -570,7 +631,8 @@ async def chunk_from_output_json(request: Dict[str, Any]):
                 chunk_overlap=chunk_overlap,
                 merge_tolerance=merge_tolerance,
                 max_page_span=max_page_span,
-                bridge_span=bridge_span if add_bridges else 0
+                bridge_span=bridge_span if add_bridges else 0,
+                file_id=file_id
             )
         else:
             raise HTTPException(status_code=400, detail=f"不支持的切分方法: {method}")

@@ -1,0 +1,1099 @@
+[
+  {
+    "type": "sub_title",
+    "bbox": [
+      375.0,
+      91.0,
+      621.0,
+      107.0
+    ],
+    "page_idx": 0,
+    "text": "## IG 4.3 & AS 5.2 Fiscal Policy",
+    "text_level": 2
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      121.0,
+      472.0,
+      140.0
+    ],
+    "page_idx": 0,
+    "text": "## Definition of the Government Budget",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      143.0,
+      152.0,
+      853.0,
+      258.0
+    ],
+    "page_idx": 0,
+    "text": "The government budget is an annual financial plan that outlines the government's expected revenue (mainly from taxation) and expenditure (spending on public services, transfers, and capital projects) for a fiscal year. It serves as the central tool of fiscal policy — the use of taxation and public spending to influence the economy. The budget can result in three outcomes:"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      172.0,
+      270.0,
+      545.0,
+      351.0
+    ],
+    "page_idx": 0,
+    "text": "Budget surplus: Revenue \\(>\\) Expenditure Budget deficit: Expenditure \\(>\\) Revenue Balanced budget: Revenue \\(=\\) Expenditure"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      364.0,
+      825.0,
+      448.0
+    ],
+    "page_idx": 0,
+    "text": "Governments typically aim for a structural balance over the economic cycle, accepting cyclical deficits during recessions to stimulate demand. The budget reflects not just economic priorities but also political choices, social values, and long- term sustainability goals."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      492.0,
+      457.0,
+      510.0
+    ],
+    "page_idx": 0,
+    "text": "## Reasons for Government Spending",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      523.0,
+      759.0,
+      542.0
+    ],
+    "page_idx": 0,
+    "text": "Governments spend for multiple economic, social, and political reasons:"
+  },
+  {
+    "type": "table_caption",
+    "bbox": [
+      144.0,
+      555.0,
+      722.0,
+      574.0
+    ],
+    "page_idx": 0,
+    "text": "Main Areas of Government Spending & Their Reasons and Effects   \n\n<table><tr><td>Area</td><td>Reason for Spending</td><td>Economic Effects</td></tr><tr><td>Public<br>Goods (e.g.,<br>defence, law<br>enforcement,<br>national<br>infrastructure)</td><td>Non-excludable and non-<br>rivalrous; private markets<br>underprovide them due<br>to free-rider problem</td><td>Enhances national<br>security, enables<br>economic activity (e.g.,<br>roads help trade), boosts<br>long-term productivity</td></tr><tr><td>Merit<br>Goods (e.g.,<br>education,<br>healthcare)</td><td>Consumers underinvest<br>in them due to imperfect<br>information or short-term</td><td>Improves human capital →<br>higher productivity,<br>innovation, and long-run<br>growth; reduces inequality</td></tr></table>"
+  },
+  {
+    "type": "table",
+    "bbox": [
+      142.0,
+      88.0,
+      852.0,
+      712.0
+    ],
+    "page_idx": 1,
+    "table_body": "<table><tr><td>Area</td><td>Reason for Spending</td><td>Economic Effects</td></tr><tr><td></td><td>thinking; positive externalities</td><td></td></tr><tr><td>Transfer<br>Payments (e.g.,<br>unemployment<br>benefits,<br>pensions, child<br>benefits)</td><td>Reduce poverty and<br>income inequality;<br>provide income security</td><td>Increases disposable<br>income for low-income<br>households → supports<br>aggregate demand;<br>reduces social unrest</td></tr><tr><td>Capital<br>Investment (e.g.,<br>schools,<br>hospitals, high-speed rail)</td><td>Increases long-run<br>aggregate supply (LRAS)</td><td>Enhances infrastructure →<br>lowers business costs,<br>improves efficiency,<br>attracts investment</td></tr><tr><td>Subsidies &amp;<br>Support for<br>Industries</td><td>Correct market failures,<br>protect strategic sectors<br>(e.g., agriculture,<br>renewable energy)</td><td>Can promote innovation<br>and sustainability; risk of<br>inefficiency or “crony<br>capitalism” if misdirected</td></tr><tr><td>Public Sector<br>Wages (e.g.,<br>teachers, nurses,<br>police)</td><td>Deliver essential services</td><td>Maintains social stability<br>and human development;<br>high wage bills can strain<br>budgets</td></tr></table>",
+    "table_caption": [],
+    "table_footnote": []
+  },
+  {
+    "type": "title",
+    "bbox": [
+      143.0,
+      744.0,
+      289.0,
+      757.0
+    ],
+    "page_idx": 1,
+    "text": "# Key Distinction:",
+    "text_level": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      173.0,
+      776.0,
+      777.0,
+      811.0
+    ],
+    "page_idx": 1,
+    "text": "· Exhaustive spending (e.g., buying equipment, paying salaries) uses resources → counted in GDP."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      173.0,
+      828.0,
+      834.0,
+      863.0
+    ],
+    "page_idx": 1,
+    "text": "· Non-exhaustive spending (e.g., welfare payments) transfers income → not counted in GDP."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      90.0,
+      837.0,
+      172.0
+    ],
+    "page_idx": 2,
+    "text": "Real- World Example: In 2020, many governments increased healthcare spending during the COVID- 19 pandemic — a response to market failure (under- provision of public health) and a tool to protect aggregate demand as private spending collapsed."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      145.0,
+      217.0,
+      331.0,
+      234.0
+    ],
+    "page_idx": 2,
+    "text": "## Reasons for Taxation",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      145.0,
+      248.0,
+      852.0,
+      288.0
+    ],
+    "page_idx": 2,
+    "text": "Taxation is the primary source of government revenue, and its purposes extend far beyond simply funding spending:"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      176.0,
+      302.0,
+      387.0,
+      319.0
+    ],
+    "page_idx": 2,
+    "text": "## 1. Revenue Generation",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      201.0,
+      323.0,
+      787.0,
+      362.0
+    ],
+    "page_idx": 2,
+    "text": "To finance public goods and services that markets fail to provide (e.g., defence, roads, schools)."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      174.0,
+      376.0,
+      463.0,
+      395.0
+    ],
+    "page_idx": 2,
+    "text": "## 2. Influence Aggregate Demand",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      231.0,
+      408.0,
+      850.0,
+      500.0
+    ],
+    "page_idx": 2,
+    "text": "To reduce demand (combat inflation): Raise taxes \\(\\rightarrow\\) reduce disposable income \\(\\rightarrow\\) lower consumption. To increase demand (combat recession): Cut taxes \\(\\rightarrow\\) boost spending \\(\\rightarrow\\) stimulate growth."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      174.0,
+      514.0,
+      532.0,
+      531.0
+    ],
+    "page_idx": 2,
+    "text": "## 3. Redistribution of Income and Wealth",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      201.0,
+      536.0,
+      824.0,
+      575.0
+    ],
+    "page_idx": 2,
+    "text": "Progressive taxation (taxing the rich more) + transfer payments narrow the income gap \\(\\rightarrow\\) promote equity and social cohesion."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      174.0,
+      589.0,
+      661.0,
+      607.0
+    ],
+    "page_idx": 2,
+    "text": "## 4. Discourage Harmful Consumption (Demerit Goods)",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      201.0,
+      610.0,
+      850.0,
+      649.0
+    ],
+    "page_idx": 2,
+    "text": "\"Sin taxes\" on tobacco, alcohol, sugary drinks, and carbon emissions reduce negative externalities \\(\\rightarrow\\) improve public health and environment."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      174.0,
+      663.0,
+      457.0,
+      680.0
+    ],
+    "page_idx": 2,
+    "text": "## 5. Protect Domestic Industries",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      201.0,
+      684.0,
+      842.0,
+      723.0
+    ],
+    "page_idx": 2,
+    "text": "Tariffs on imports can shield local firms from foreign competition \\(\\rightarrow\\) preserve jobs and strategic industries."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      174.0,
+      737.0,
+      416.0,
+      754.0
+    ],
+    "page_idx": 2,
+    "text": "## 6. Correct Market Failures",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      201.0,
+      758.0,
+      833.0,
+      797.0
+    ],
+    "page_idx": 2,
+    "text": "Taxes internalize external costs (e.g., pollution taxes force firms to account for environmental damage)."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      811.0,
+      840.0,
+      873.0
+    ],
+    "page_idx": 2,
+    "text": "Key Insight: While governments could print money to fund spending, this leads to hyperinflation (e.g., Zimbabwe, Venezuela). Taxation is a more sustainable, less distortionary tool to withdraw purchasing power from the economy."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      92.0,
+      346.0,
+      107.0
+    ],
+    "page_idx": 3,
+    "text": "## Classification of Taxes",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      123.0,
+      463.0,
+      140.0
+    ],
+    "page_idx": 3,
+    "text": "Taxes are classified in two main ways:"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      153.0,
+      445.0,
+      170.0
+    ],
+    "page_idx": 3,
+    "text": "## 1. By Incidence: Direct vs Indirect",
+    "text_level": 2
+  },
+  {
+    "type": "table",
+    "bbox": [
+      143.0,
+      182.0,
+      853.0,
+      430.0
+    ],
+    "page_idx": 3,
+    "table_body": "<table><tr><td>Type</td><td>Definition</td><td>Examples</td><td>Burden</td></tr><tr><td>Direct Taxes</td><td>Paid directly by the person/entity on whom it is levied</td><td>Income tax, corporate tax, capital gains tax, inheritance tax</td><td>Cannot be shifted; borne by taxpayer</td></tr><tr><td>Indirect Taxes</td><td>Levied on goods/services; passed on to consumers</td><td>VAT, sales tax, excise duty on petrol, customs duties</td><td>Easily shifted; borne by final consumer</td></tr></table>",
+    "table_caption": [],
+    "table_footnote": []
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      433.0,
+      707.0,
+      451.0
+    ],
+    "page_idx": 3,
+    "text": "Direct taxes are usually progressive (higher earners pay more)."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      456.0,
+      833.0,
+      475.0
+    ],
+    "page_idx": 3,
+    "text": "Indirect taxes are usually regressive (take a larger \\(\\%\\) of income from the poor)."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      143.0,
+      488.0,
+      664.0,
+      507.0
+    ],
+    "page_idx": 3,
+    "text": "## 2. By Rate Structure: Progressive, Regressive, Proportional",
+    "text_level": 2
+  },
+  {
+    "type": "table",
+    "bbox": [
+      143.0,
+      518.0,
+      853.0,
+      833.0
+    ],
+    "page_idx": 3,
+    "table_body": "<table><tr><td>Type</td><td>Definition</td><td>Example</td><td>Effect on Inequality</td></tr><tr><td>Progressive Tax</td><td>Tax rate increases as income increases</td><td>Income tax (e.g., 20% on £20k, 40% on £50k)</td><td>Reduces inequality</td></tr><tr><td>Regressive Tax</td><td>Tax rate decreases as income increases</td><td>VAT, sales tax — poor spend higher % of income on necessities</td><td>Increases inequality</td></tr></table>",
+    "table_caption": [],
+    "table_footnote": []
+  },
+  {
+    "type": "table",
+    "bbox": [
+      143.0,
+      88.0,
+      853.0,
+      270.0
+    ],
+    "page_idx": 4,
+    "table_body": "<table><tr><td>Type</td><td>Definition</td><td>Example</td><td>Effect on Inequality</td></tr><tr><td>Propo<br>rtiona<br>l (Flat)<br>Tax</td><td>Same tax<br>rate for all<br>income<br>levels</td><td>Flat income tax at<br>20% regardless of<br>earnings</td><td>Neutral on inequality — but<br>still regressive<br>in impact because lower<br>earners spend more of<br>income</td></tr></table>",
+    "table_caption": [],
+    "table_footnote": []
+  },
+  {
+    "type": "title",
+    "bbox": [
+      168.0,
+      274.0,
+      553.0,
+      290.0
+    ],
+    "page_idx": 4,
+    "text": "# Marginal vs Average Tax Rate (AS Content):",
+    "text_level": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      174.0,
+      305.0,
+      576.0,
+      320.0
+    ],
+    "page_idx": 4,
+    "text": "· **Marginal Rate (MRT):** Tax on last £1 earned."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      174.0,
+      337.0,
+      621.0,
+      352.0
+    ],
+    "page_idx": 4,
+    "text": "· **Average Rate (ART):** Total tax paid ÷ total income."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      202.0,
+      359.0,
+      499.0,
+      373.0
+    ],
+    "page_idx": 4,
+    "text": "In progressive systems: **MRT** **&gt;** **ART**"
+  },
+  {
+    "type": "title",
+    "bbox": [
+      143.0,
+      421.0,
+      550.0,
+      436.0
+    ],
+    "page_idx": 4,
+    "text": "# Principles of Taxation: Qualities of a Good Tax",
+    "text_level": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      143.0,
+      453.0,
+      807.0,
+      468.0
+    ],
+    "page_idx": 4,
+    "text": "Economist Adam Smith's **Four** **Canons** **of** **Taxation** remain foundational today:"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      174.0,
+      485.0,
+      355.0,
+      500.0
+    ],
+    "page_idx": 4,
+    "text": "## 1. Equity (Fairness)",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      232.0,
+      516.0,
+      725.0,
+      530.0
+    ],
+    "page_idx": 4,
+    "text": "· **Vertical equity:** Those with more income pay more tax."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      232.0,
+      547.0,
+      785.0,
+      562.0
+    ],
+    "page_idx": 4,
+    "text": "· **Horizontal equity**: People in similar situations pay similar tax."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      260.0,
+      569.0,
+      555.0,
+      582.0
+    ],
+    "page_idx": 4,
+    "text": "→ Progressive taxes best meet this."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      173.0,
+      600.0,
+      291.0,
+      614.0
+    ],
+    "page_idx": 4,
+    "text": "## 2. Certainty",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      202.0,
+      622.0,
+      689.0,
+      636.0
+    ],
+    "page_idx": 4,
+    "text": "Taxpayers should know when, how much, and how to pay."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      202.0,
+      643.0,
+      737.0,
+      657.0
+    ],
+    "page_idx": 4,
+    "text": "→ Complex tax codes reduce compliance and increase evasion."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      173.0,
+      675.0,
+      325.0,
+      688.0
+    ],
+    "page_idx": 4,
+    "text": "## 3. Convenience",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      202.0,
+      696.0,
+      825.0,
+      710.0
+    ],
+    "page_idx": 4,
+    "text": "Tax should be collected at a time and in a manner convenient to the payer."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      202.0,
+      717.0,
+      823.0,
+      752.0
+    ],
+    "page_idx": 4,
+    "text": "→ Pay-as-you-earn (PAYE) income tax is convenient; annual property tax is less so."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      173.0,
+      770.0,
+      395.0,
+      785.0
+    ],
+    "page_idx": 4,
+    "text": "## 4. Economy (Efficiency)",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      202.0,
+      792.0,
+      755.0,
+      806.0
+    ],
+    "page_idx": 4,
+    "text": "The cost of collecting tax should be low relative to revenue raised."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      202.0,
+      813.0,
+      736.0,
+      828.0
+    ],
+    "page_idx": 4,
+    "text": "→ Digital tax systems (e.g., e-filing) reduce administrative costs."
+  },
+  {
+    "type": "title",
+    "bbox": [
+      143.0,
+      845.0,
+      312.0,
+      858.0
+    ],
+    "page_idx": 4,
+    "text": "# Modern Additions:",
+    "text_level": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      89.0,
+      815.0,
+      192.0
+    ],
+    "page_idx": 5,
+    "text": "- Neutrality: Taxes should not distort economic decisions (e.g., avoid high taxes on savings).- Flexibility: Tax system should adapt to changing economic conditions.- Transparency: Taxpayers should understand how tax revenue is used."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      145.0,
+      207.0,
+      830.0,
+      249.0
+    ],
+    "page_idx": 5,
+    "text": "! A tax may be efficient but unfair (e.g., flat sales tax), or fair but inefficient (e.g., complex inheritance tax). The challenge is balancing these principles."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      293.0,
+      311.0,
+      311.0
+    ],
+    "page_idx": 5,
+    "text": "## Impact of Taxation",
+    "text_level": 2
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      325.0,
+      286.0,
+      342.0
+    ],
+    "page_idx": 5,
+    "text": "## On Consumers:",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      355.0,
+      852.0,
+      481.0
+    ],
+    "page_idx": 5,
+    "text": "- Higher prices from indirect taxes \\(\\rightarrow\\) reduced purchasing power.- Reduced consumption of demerit goods (e.g., smokers cut back due to high cigarette taxes).- Disincentive to work if marginal tax rates are too high \\(\\rightarrow\\) \"poverty trap\" if benefits are withdrawn sharply with income rise."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      494.0,
+      274.0,
+      511.0
+    ],
+    "page_idx": 5,
+    "text": "## On Producers:",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      524.0,
+      819.0,
+      638.0
+    ],
+    "page_idx": 5,
+    "text": "- Higher costs from corporate taxes or indirect taxes \\(\\rightarrow\\) lower profits.- Reduced investment if after-tax returns are low.- Supply curve shifts left with indirect taxes \\(\\rightarrow\\) higher prices, lower output.- Incentive to innovate if tax breaks are given for R&D or green tech."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      651.0,
+      293.0,
+      668.0
+    ],
+    "page_idx": 5,
+    "text": "## On Government:",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      171.0,
+      682.0,
+      810.0,
+      787.0
+    ],
+    "page_idx": 5,
+    "text": "- Revenue increase \\(\\rightarrow\\) enables public investment, social safety nets.- Budget surplus/deficit affects national debt and credit ratings.- Fiscal policy tool — taxes can stabilize business cycles (e.g., tax cuts in recession)."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      800.0,
+      400.0,
+      817.0
+    ],
+    "page_idx": 5,
+    "text": "On the Economy as a Whole:"
+  },
+  {
+    "type": "table",
+    "bbox": [
+      142.0,
+      88.0,
+      853.0,
+      475.0
+    ],
+    "page_idx": 6,
+    "table_body": "<table><tr><td>Positive Impacts</td><td>Negative Impacts</td></tr><tr><td>Funds public goods → boosts productivity</td><td>High taxes may reduce work effort and entrepreneurship</td></tr><tr><td>Reduces inequality → social stability</td><td>Distortions (e.g., tax avoidance, underground economy)</td></tr><tr><td>Corrects market failures (e.g., carbon tax)</td><td>Administrative complexity → compliance costs</td></tr><tr><td>Stimulates demand via tax cuts</td><td>May crowd out private investment if deficits rise</td></tr><tr><td>Encourages savings/investment via tax allowances</td><td>Inflationary if tax cuts fuel demand without supply response</td></tr></table>",
+    "table_caption": [],
+    "table_footnote": []
+  },
+  {
+    "type": "title",
+    "bbox": [
+      145.0,
+      510.0,
+      307.0,
+      523.0
+    ],
+    "page_idx": 6,
+    "text": "# Real-World Case:",
+    "text_level": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      143.0,
+      530.0,
+      853.0,
+      610.0
+    ],
+    "page_idx": 6,
+    "text": "In 2017, the U.S. cut corporate tax rates from 35% to 21%. Goal: Boost investment and wages. Outcome: Corporate profits surged, but wage growth was modest, and the deficit widened — showing the trade-off between growth incentives and fiscal **sustainability.**"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      90.0,
+      477.0,
+      109.0
+    ],
+    "page_idx": 7,
+    "text": "## Fiscal Policy: A Thorough Explanation",
+    "text_level": 2
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      122.0,
+      235.0,
+      139.0
+    ],
+    "page_idx": 7,
+    "text": "## Definition",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      152.0,
+      848.0,
+      258.0
+    ],
+    "page_idx": 7,
+    "text": "Fiscal policy refers to the use of government taxation and spending to influence aggregate demand (AD) and achieve broader macroeconomic objectives such as stable economic growth, low unemployment, and price stability. It is formally outlined in the government's annual budget, which details planned revenue (taxes) and expenditure (public services, infrastructure, welfare, etc.)."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      271.0,
+      300.0,
+      288.0
+    ],
+    "page_idx": 7,
+    "text": "Key related terms:"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      172.0,
+      301.0,
+      666.0,
+      384.0
+    ],
+    "page_idx": 7,
+    "text": "Budget surplus: Tax revenue \\(>\\) government spending Budget deficit: Government spending \\(>\\) tax revenue Balanced budget: Tax revenue \\(=\\) government spending"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      144.0,
+      427.0,
+      363.0,
+      445.0
+    ],
+    "page_idx": 7,
+    "text": "## How Fiscal Policy Works",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      459.0,
+      533.0,
+      477.0
+    ],
+    "page_idx": 7,
+    "text": "Fiscal policy operates through two main tools:"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      175.0,
+      491.0,
+      434.0,
+      509.0
+    ],
+    "page_idx": 7,
+    "text": "## 1. Government Spending (G)",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      201.0,
+      512.0,
+      838.0,
+      594.0
+    ],
+    "page_idx": 7,
+    "text": "Increases in public spending (e.g., on infrastructure, education, healthcare) directly raise aggregate demand. For example, building a new highway creates jobs, increases incomes, and stimulates demand for materials and services."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      174.0,
+      609.0,
+      306.0,
+      626.0
+    ],
+    "page_idx": 7,
+    "text": "## 2. Taxation (T)",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      201.0,
+      629.0,
+      838.0,
+      690.0
+    ],
+    "page_idx": 7,
+    "text": "Lowering taxes (e.g., income tax, VAT) increases households' and firms' disposable income, encouraging consumption and investment. Conversely, raising taxes reduces spending power."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      704.0,
+      499.0,
+      721.0
+    ],
+    "page_idx": 7,
+    "text": "These tools can be used in two directions:"
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      175.0,
+      737.0,
+      413.0,
+      755.0
+    ],
+    "page_idx": 7,
+    "text": "## Expansionary Fiscal Policy",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      172.0,
+      768.0,
+      850.0,
+      904.0
+    ],
+    "page_idx": 7,
+    "text": "- Goal: Stimulate the economy during a recession or period of low growth.- Tools: Increase government spending and/or cut taxes.- Effect: Shifts the Aggregate Demand (AD) curve to the right.- Outcome: Higher real GDP and higher price level (risk of inflation if economy is near full capacity)."
+  },
+  {
+    "type": "title",
+    "bbox": [
+      144.0,
+      91.0,
+      468.0,
+      109.0
+    ],
+    "page_idx": 8,
+    "text": "# Diagram: Expansionary Fiscal Policy",
+    "text_level": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      156.0,
+      128.0,
+      448.0,
+      145.0
+    ],
+    "page_idx": 8,
+    "text": "Expansionary Fiscal Policy - AD/AS"
+  },
+  {
+    "type": "image",
+    "bbox": [
+      195.0,
+      165.0,
+      825.0,
+      495.0
+    ],
+    "page_idx": 8,
+    "img_path": "images/edab7670cd3b455f8d0c2d67caf78223.png",
+    "image_caption": [
+      "这张图片展示了一个经济学中的IS-LM模型图，用于说明经济增长与通货膨胀之间的关系。\n\n在图中：\n- X轴表示真实GDP (Y)，单位是货币数量。\n- Y轴表示价格水平 (PL)。\n- 两条曲线分别代表的是投资需求曲线 (IRR) 和总需求曲线 (AD)。\n  - 投资需求曲线 (IRR) 用黑色实线表示，标记为 \"IRR\"。\n  - 总需求曲线 (AD) 用黑色虚线表示，标记为 \"AD\"。\n- 两条曲线相交于一点，该点被标记为 \"Y1\" 和 \"Y2\"。\n- 在交点附近，有一个红色箭头指向曲线 \"IRR\"，表示该曲线的变化方向。\n- 在交点下方，有两条水平虚线分别标记为 \"AD1\" 和 \"AD2\"，表示不同的AD水平。\n- 在图的右下角，标有 \"LRAS\" 表示长期总供给曲线。\n\n整体来看，这个图表展示了在不同真实GDP水平下，投资需求和总需求如何影响价格水平的变化。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      526.0,
+      844.0,
+      608.0
+    ],
+    "page_idx": 8,
+    "text": "Initial equilibrium at \\(AD_{1}\\) and \\(LRAS: GDP = Y_{1}\\) , Price Level \\(= P_{1}\\) . After expansionary policy (e.g., tax cuts or higher infrastructure spending), \\(AD\\) shifts to \\(AD_{2}\\) . New equilibrium: GDP rises to \\(Y_{2}\\) , price level rises to \\(P_{2}\\) ."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      621.0,
+      841.0,
+      685.0
+    ],
+    "page_idx": 8,
+    "text": "Real- World Example: During the 2008 global financial crisis, the UK government increased public spending on infrastructure and temporarily cut VAT from \\(17.5\\%\\) to \\(15\\%\\) to boost consumer spending and prevent a deeper recession."
+  },
+  {
+    "type": "sub_title",
+    "bbox": [
+      172.0,
+      699.0,
+      428.0,
+      717.0
+    ],
+    "page_idx": 8,
+    "text": "## Contractionary Fiscal Policy",
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      172.0,
+      730.0,
+      744.0,
+      870.0
+    ],
+    "page_idx": 8,
+    "text": "- Goal: Reduce inflationary pressures in an overheating economy.- Tools: Decrease government spending and/or raise taxes.- Effect: Shifts the AD curve to the left.- Outcome: Lower real GDP and lower price level (may increase unemployment if overdone)."
+  },
+  {
+    "type": "image",
+    "bbox": [
+      160.0,
+      171.0,
+      777.0,
+      491.0
+    ],
+    "page_idx": 9,
+    "img_path": "images/f153738ada7c4460b7fbbf1cbb5f6dae.png",
+    "image_caption": [
+      "这是一张经济学中的供需图，展示了价格（P）、总收益（Y）和真实GDP（Y）之间的关系。图中包含以下元素：\n\n- **横轴（X轴）**：表示真实GDP（Y），单位是未明确标注，但通常为货币数量或某种经济指标。\n- **纵轴（Y轴）**：表示价格（P），单位也是未明确标注，但通常与某种货币数量或经济指标相关联。\n- **两条曲线**：\n  - **AD 1**：一条向右上方倾斜的曲线，代表需求曲线（AD），表示随着价格上升，需求量增加。\n  - **AD 2**：另一条向右下方倾斜的曲线，代表供给曲线（AD），表示随着价格上升，供给量增加。\n- **均衡点**：在需求曲线和供给曲线的交点处，标记为“LRAS”（长期总供给线），表示在长期内，价格和总收益达到稳定状态。\n- **箭头**：在需求曲线上方有一个红色箭头，指向需求曲线，可能表示某种变化或趋势。\n- **文字**：\n  - \"LRAS\"：位于图的右上角，表示长期总供给线。\n  - \"AD 1\" 和 \"AD 2\"：分别位于需求曲线和供给曲线的下方，表示不同的需求供给曲线。\n  - \"Y2 Y1\"：位于图的底部中央，表示两个不同的价格水平。\n\n这张图展示了市场经济中的价格与总收益之间的关系，以及在不同条件下（如长期和短期）的价格和供给的变化情况。"
+    ],
+    "image_footnote": []
+  },
+  {
+    "type": "image_caption",
+    "bbox": [
+      144.0,
+      91.0,
+      481.0,
+      109.0
+    ],
+    "page_idx": 9,
+    "text": "<center>Diagram: Contractionary Fiscal Policy </center>"
+  },
+  {
+    "type": "text",
+    "bbox": [
+      143.0,
+      541.0,
+      844.0,
+      625.0
+    ],
+    "page_idx": 9,
+    "text": "Initial equilibrium at \\(AD_{1}\\) and \\(LRAS: GDP = Y_{1}\\) , Price Level \\(= P_{1}\\) . After contractionary policy (e.g., higher income tax or reduced welfare), \\(AD\\) shifts to \\(AD_{2}\\) . New equilibrium: \\(GDP\\) falls to \\(Y_{2}\\) , price level falls to \\(P_{2}\\) ."
+  },
+  {
+    "type": "text",
+    "bbox": [
+      144.0,
+      638.0,
+      852.0,
+      700.0
+    ],
+    "page_idx": 9,
+    "text": "Real- World Example: In 2010, the UK government implemented austerity measures — cutting public sector wages and increasing VAT — to reduce its large budget deficit after the 2008 crisis."
+  }
+]

@@ -1,0 +1,5447 @@
+[
+  {
+    "type": "image",
+    "img_path": "images/40cab49bb2fe6c52f1713663136a9c13891cd5cee77217cef3bc931bd3b86147.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      0,
+      53,
+      996,
+      416
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Chapter 1 The nature of the economic problem ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      443,
+      853,
+      519
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Learning objectives ",
+    "text_level": 1,
+    "bbox": [
+      87,
+      543,
+      319,
+      564
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "By the end of this chapter you will be able to: ",
+    "text_level": 1,
+    "bbox": [
+      89,
+      577,
+      418,
+      593
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "defineand give examples of the economic problem explain the diference between economic goods and free goods ",
+    "bbox": [
+      87,
+      600,
+      532,
+      633
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Introducing the topic ",
+    "text_level": 1,
+    "bbox": [
+      89,
+      669,
+      337,
+      690
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Do you have everything you would like to have? Some unfortunate people clearly need more goods and services.These are the people who lack the goods and services needed for survival. If our needs for sufficient food,clothing and housing are met, we willstill want other products. Indeed, our wants are unlimited. The richer we get,the more,and the better,quality products we would like.Many of us would like,for instance, more foreign holidays and a new laptop. This chapter willook at why we cannot have everything we would like. ",
+    "bbox": [
+      85,
+      696,
+      717,
+      806
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "KEYTERM ",
+    "text_level": 1,
+    "bbox": [
+      778,
+      738,
+      843,
+      750
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Wants:desires for goods and services. ",
+    "bbox": [
+      776,
+      762,
+      897,
+      788
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      1,
+      499,
+      45,
+      530
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      737,
+      728,
+      774,
+      759
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1.1 Finite resources and unlimited wants ",
+    "text_level": 1,
+    "bbox": [
+      80,
+      127,
+      563,
+      147
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "What stops people enjoying all the products they would like to have is a lack of resources to produce them. Resources,including workers and machinery,are scarce.This means that they are limited in supply.The economic problemof not being able to satisfy everyone's wants arises because of this scarcity. ",
+    "bbox": [
+      80,
+      154,
+      721,
+      216
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "There is no limit to people's wants -theyare infinite.For instance,people want more and better clothing,healthcare and improved transport infrastructure.The number of workers, machines,offices,factories,raw materials and land used to produce these goods and services,however,isfinite.Atany given time,for example,there areonlyalimited number of workers and they can produce only a specified amount.This mismatch,between what peoplewant and the maximum that can be produced,gives rise to the economic problem. Choices have to be made about how resources are to be used. ",
+    "bbox": [
+      82,
+      223,
+      705,
+      331
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "KEY TERMS ",
+    "text_level": 1,
+    "bbox": [
+      764,
+      165,
+      836,
+      175
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Resources:factors used to produce goods and services. ",
+    "bbox": [
+      763,
+      189,
+      884,
+      228
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "The economic problem:unlimited wantsexceeding finite resources. ",
+    "bbox": [
+      764,
+      231,
+      900,
+      284
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Scarcity:a situation where there isnot enough to satisfy everyone'swants. ",
+    "bbox": [
+      763,
+      288,
+      892,
+      341
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "The continuing nature of the economic problem ",
+    "text_level": 1,
+    "bbox": [
+      82,
+      346,
+      505,
+      361
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Scarcity continues to exist. More goods and services are being produced today than ever before,but the growth in wants is exceeding the growth of economic resources.People still want more products than the resources available can produce.Overa period of time, wants continue to grow and change. ",
+    "bbox": [
+      82,
+      369,
+      712,
+      431
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "The economic problem in different contexts ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      444,
+      472,
+      461
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Thefactthatpeople have tochoose which products tobuy,whichsubjects tostudy,what jobs to do and which products to produce shows that there are insuficient resources. As consumers, we cannot have everything we want.We have limited incomes.Students have to select which coursesto study.Itis not possible to studyeconomicsand chemistryat the same time.Workers have to make choices about what jobs theydo.Some teachers may carry out other work in the evening,but when they are teachingtheyare not workingas writers! Time is in limited supply. Producers have to decide whatto make.Farmers cannot grow rice and wheat on the same land. They have to select one crop as landis scarce.The government has to decide how to spend tax revenue.Deciding to build anew hospital may mean that it cannot build a new school. ",
+    "bbox": [
+      80,
+      468,
+      719,
+      608
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      102,
+      644,
+      126,
+      653
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "It is veryimportant to learn definitions.The more you applya term such as scarcityin your work, the more you willbecome familiar with it. You may also want to compile your own economics dictionary by writing down terms in alphabetical order,as you come across them. ",
+    "bbox": [
+      99,
+      657,
+      682,
+      697
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "GROUP ACTIVITY1 ",
+    "text_level": 1,
+    "bbox": [
+      99,
+      731,
+      216,
+      744
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Inyourgropcsdieioheflowngee ",
+    "bbox": [
+      95,
+      756,
+      527,
+      771
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "avacanciesfouniversitydegreecoursesbforeignholidays chealthcare. ",
+    "bbox": [
+      95,
+      774,
+      539,
+      803
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "1.2 Economic goods and free goods ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      838,
+      497,
+      859
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "The vast majority of goods and services are economic goods.This means that it takes resources to produce them and so they arelimited in supply. For example,a carpet is an economic good.The material and labour used to produce it could have been used to make ",
+    "bbox": [
+      82,
+      866,
+      710,
+      912
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "discarded",
+    "text": "3 ",
+    "bbox": [
+      947,
+      494,
+      993,
+      525
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      20,
+      948,
+      988,
+      960
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 1: The nature of the economic problem ",
+    "bbox": [
+      0,
+      45,
+      991,
+      92
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      726,
+      155,
+      763,
+      185
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      62,
+      615,
+      104,
+      645
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "LINK ",
+    "text_level": 1,
+    "bbox": [
+      90,
+      145,
+      119,
+      154
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Chapter3.2 Influence of opportunity cost on decision making (Economic goods and free goods) ",
+    "bbox": [
+      84,
+      164,
+      221,
+      230
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "image",
+    "img_path": "images/8c1b69ad28f4f1db13e3d34a832947d8e49ffaf142c9071391a69c1dd51fafcb.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      47,
+      254,
+      89,
+      284
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      87,
+      281,
+      110,
+      292
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Rememberthatin economics what determines whether a productisa free good is not whether people have to pay for it,but whether it takes resources to produce it. ",
+    "bbox": [
+      85,
+      296,
+      215,
+      414
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "KEYTERMS ",
+    "text_level": 1,
+    "bbox": [
+      90,
+      454,
+      159,
+      463
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Economic good: ",
+    "text_level": 1,
+    "bbox": [
+      90,
+      478,
+      193,
+      489
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "a productwhich requiresresources to produce it and therefore hasan opportunity cost. ",
+    "bbox": [
+      89,
+      489,
+      201,
+      556
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Free good: a product which does not require any resources tomakeitand so does not have an opportunity cost. ",
+    "bbox": [
+      89,
+      560,
+      221,
+      639
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "another good (or goods).It iseasy to find examples of economic goods.Almost every good and service you can think of is an economic good.Youreducation isan economic good, since your teachers and the other resources used to provideit could have been employed for making other products. ",
+    "bbox": [
+      272,
+      130,
+      912,
+      193
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Free goods are much rarer.When most people talk about free goods,they mean products they do not have to pay for.These are not usually free goods in the economic sense since resources have been used to produce them.Economists definea free good as one that takes no resources to make it.Itis hard to think of examples offree goods.Sunshine is one such example,so iswaterina river. However,as soonas this water is processed fordrinking,or used for irrigation of fields,it becomes an economic good. ",
+    "bbox": [
+      270,
+      200,
+      912,
+      294
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "image",
+    "img_path": "images/f6f373e6f322e5664cbebed38560aa6037d4b72fb0b57a2682a52b1ca62456f0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      273,
+      307,
+      915,
+      896
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Waterina river isa freegood ",
+    "bbox": [
+      273,
+      904,
+      472,
+      917
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      52,
+      998,
+      97
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      3,
+      500,
+      45,
+      531
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "discarded",
+    "text": "® ",
+    "bbox": [
+      50,
+      134,
+      89,
+      164
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      845,
+      953,
+      899,
+      961
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      50,
+      443,
+      89,
+      474
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      235,
+      954,
+      280,
+      960
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "GROUP ACTIVITY2 ",
+    "text_level": 1,
+    "bbox": [
+      99,
+      134,
+      218,
+      146
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "In your group,discuss and decide whether each of the following is an economic or a free good: ",
+    "bbox": [
+      92,
+      159,
+      702,
+      173
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "aair b education C newspapers dpublic libraries e state education. ",
+    "bbox": [
+      97,
+      177,
+      226,
+      259
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Summary ",
+    "text_level": 1,
+    "bbox": [
+      100,
+      307,
+      218,
+      326
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "You should know: ",
+    "bbox": [
+      102,
+      334,
+      231,
+      347
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "People'swants continue to grow. Resourcessuchasworkers,machinesandlandarelimitedinsupply The economic problem is that unlimited wants exceed finite resources. Economic goods take resources toproducethem. Free goods exist without the use of resources. ",
+    "bbox": [
+      99,
+      356,
+      591,
+      439
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Multiple choice questions ",
+    "text_level": 1,
+    "bbox": [
+      85,
+      481,
+      379,
+      501
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "1 Why does scarcity exist? ",
+    "bbox": [
+      84,
+      508,
+      273,
+      523
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "AEach year workers tend to produce less than previously   \nBMachines wear out with time   \nCThere are not sufficient resources to produce allthe products people want   \nDThere is alimit to people's wants ",
+    "bbox": [
+      105,
+      527,
+      640,
+      599
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "2Why will scarcity continue to be a problem in the future? ",
+    "bbox": [
+      80,
+      621,
+      492,
+      637
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "APrices will rise BThe quantity of resources will decline C Wants will continue to increase DWorld population willfall ",
+    "bbox": [
+      105,
+      642,
+      386,
+      712
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "3Which of the following is a free good? ",
+    "bbox": [
+      84,
+      734,
+      361,
+      750
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "A Inoculation provided without charge by the state   \nBProducts given away by a supermarket to attract customers   \nC Recycled paper   \nD Wind coming in from the sea ",
+    "bbox": [
+      105,
+      753,
+      542,
+      826
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Four-part question ",
+    "text_level": 1,
+    "bbox": [
+      85,
+      841,
+      304,
+      862
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "aWhat is meant by the economic problem? (2) bExplain why a caris an economic good. (4) ",
+    "bbox": [
+      84,
+      869,
+      418,
+      902
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter1: The natureofthe economic problem ",
+    "bbox": [
+      0,
+      45,
+      989,
+      92
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      949,
+      494,
+      993,
+      525
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      11,
+      947,
+      983,
+      961
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "image",
+    "img_path": "images/f98763f012fce4f0326bfd33788a23345b42c97ea2223ed6fcd7d8b567359442.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      0,
+      54,
+      989,
+      413
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Chapter 2 Factors of production ",
+    "text_level": 1,
+    "bbox": [
+      80,
+      441,
+      551,
+      519
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Learning objectives ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      543,
+      315,
+      565
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "By the end of this chapter you will be able to: ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      577,
+      413,
+      593
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "defineand give examplesof land,labour,capitaland enterprise   \nexplain the nature of each factorof production   \nanalyse the influences on the mobility of factors of production   \ndiscuss the causes of changes in the quantity and quality of the factors of production   \nidentify the payments to the factors of production ",
+    "bbox": [
+      82,
+      600,
+      668,
+      686
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Introducing the topic ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      721,
+      332,
+      743
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Weare living longer.In 1960 the average life expectancyin Bangladesh was 46 years.By 2015 it had risen to72 years.The increase in Malaysiawas even more dramatic-from37 years to 77 years and the Japanese could expectto live until 83in 2015.Figure 2.1shows how the globalaverage life expectancy has increased over the same period. ",
+    "bbox": [
+      84,
+      749,
+      721,
+      810
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "discarded",
+    "text": "6 ",
+    "bbox": [
+      1,
+      500,
+      40,
+      526
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "image",
+    "img_path": "images/759295c6ab52c9756db4ec28a06e18d2bed83fb0aeb892ea352e7156176cd238.jpg",
+    "image_caption": [
+      "Fig.2.1: Globalaverage lifeexpectancy,1960-2015.Whycan we expect toenjoyalonger lifespan? "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      128,
+      650,
+      321
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "2.1 The importance of factors of production ",
+    "text_level": 1,
+    "bbox": [
+      78,
+      387,
+      593,
+      409
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "People are living longer because healthcare,education,housing,sanitation and nutrition have improved.This,in turn,is because of increases in the quantityand quality offactors of production.Factors of production is another term for economic resources. Chapter 1 explained that economic resources are used to produce goods and services,and that they are in limited supply. ",
+    "bbox": [
+      78,
+      416,
+      697,
+      493
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Most economists identify fourfactors of production: ",
+    "bbox": [
+      77,
+      500,
+      436,
+      514
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": ". land . labour . capital ·enterprise. ",
+    "bbox": [
+      77,
+      521,
+      178,
+      593
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "KEYTERMS ",
+    "text_level": 1,
+    "bbox": [
+      759,
+      574,
+      831,
+      585
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Some economists, however,claim that there are really only three factors of production and that enterprise isa special form of labour. ",
+    "bbox": [
+      77,
+      598,
+      704,
+      627
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Land ",
+    "text_level": 1,
+    "bbox": [
+      78,
+      648,
+      124,
+      663
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Land in general terms includes the earth in which crops are grown,and on which offices and factories arebuilt, but in economics it has a widermeaning.It coversany natural resource whichis used in production.So besides the land itself,italso includes what is beneath the land,suchascoal, what occurs naturallyon theland,for example rainforests,and the sea, oceans and rivers and what is found in them,for example fish. ",
+    "bbox": [
+      77,
+      671,
+      710,
+      749
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "To attractforeign turists,forexample,a travel company willmake use of waterin its swimming pools,good climate and beaches in the holidays it provides.Similarly,the land used by asafari park includes not only the grass on which some of the animals graze, but also the animals themselves. ",
+    "bbox": [
+      77,
+      756,
+      692,
+      818
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Factors of production:the economic resources ofland,labourtal and enterprise. ",
+    "bbox": [
+      759,
+      598,
+      897,
+      663
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Land:gifts of natureavailable for production. ",
+    "bbox": [
+      759,
+      667,
+      880,
+      706
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 2: Factors of production ",
+    "bbox": [
+      0,
+      42,
+      991,
+      93
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      944,
+      497,
+      991,
+      526
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      8,
+      948,
+      976,
+      960
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      721,
+      564,
+      757,
+      594
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Labour ",
+    "text_level": 1,
+    "bbox": [
+      272,
+      133,
+      337,
+      148
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Labour covers all human effort.This includes both the mental and the physical effort, involved in producing goodsand services.A road sweeper,a steel worker and a bank managerallcontribute their labour. ",
+    "bbox": [
+      272,
+      155,
+      868,
+      202
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Confusingly,we sometimes also refer to human capital.This means the education,training and experience that workers have gained.The more human capital workers have,the more they should be capable of producing. ",
+    "bbox": [
+      272,
+      209,
+      900,
+      256
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Capital ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      277,
+      337,
+      293
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "KEYTERMS ",
+    "text_level": 1,
+    "bbox": [
+      92,
+      305,
+      163,
+      315
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Labour:human effort used in producing goodsand services. ",
+    "bbox": [
+      90,
+      328,
+      223,
+      367
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Capital/capital goods:humanmade goods used in production. ",
+    "bbox": [
+      92,
+      370,
+      215,
+      423
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Consumer goods: goodsand services purchased by households for their own satisfaction. ",
+    "bbox": [
+      92,
+      428,
+      213,
+      493
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Enterprise:risk bearingandkey decision making in business. ",
+    "bbox": [
+      92,
+      498,
+      208,
+      549
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Capital would have to be used in the diversion of the course ofa river. Capital isany humanmade (manufactured) good used to produce other goods and services.It includes,for example,offices,factories,machinery，railwaysand tools. ",
+    "bbox": [
+      273,
+      299,
+      909,
+      346
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Capitalisalso referred to as capital goodsand producer goods. Economists distinguish between capital and consumer goods.Capital goods are not wanted for their own sake, butforwhat they can produce.In contrast consumer goods,such as food,clothing and entertainment,are wanted for the satisfaction they provideto their owners. ",
+    "bbox": [
+      273,
+      353,
+      887,
+      414
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Indecidingwhethera good isacapitalora consumer good,itis necessaryto consider who the user isand the purpose of its use.Acomputer,forexample,willbea capital good if it is used byan insurance company to process insurance claims-itis producinga service.If, however,itisused byaperson to play games,itisa consumergood. ",
+    "bbox": [
+      273,
+      422,
+      902,
+      485
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "GROUPACTIVITY1 ",
+    "text_level": 1,
+    "bbox": [
+      290,
+      516,
+      410,
+      527
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Inyourgroup,discussanddecidewhichofthefollowingarecapital goodsandwhichare consumer goods: ",
+    "bbox": [
+      287,
+      538,
+      862,
+      568
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "aa chocolate bar b acar C a child's toy d a farm tractor e a dentist's drill f a courtroom. ",
+    "bbox": [
+      289,
+      570,
+      415,
+      670
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Enterprise ",
+    "text_level": 1,
+    "bbox": [
+      275,
+      711,
+      368,
+      727
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Enterpriseis thewillingness and abilityto bear uncertain risksand to makedecisions in a business.Entrepreneursare the people who organise the other factors of production and who crucially bear the risk of losing their money if their business fails.Entrepreneurs decide whatto produce by taking into account consumer demand and how to produce it.Some of the risks faced byany businesscan be insured against,for example fire,flood and theft.Other risks,however,have to be bornebyentrepreneurs.This is because some eventsare notanticipated,based on past events,and so cannot be insured against.These include the uninsurable risks of other firms bringing out rival productsand the rising costs of production. ",
+    "bbox": [
+      273,
+      733,
+      917,
+      875
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      52,
+      996,
+      97
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "discarded",
+    "text": "8 ",
+    "bbox": [
+      1,
+      500,
+      47,
+      531
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      877,
+      953,
+      929,
+      961
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      52,
+      294,
+      89,
+      325
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      267,
+      953,
+      312,
+      961
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      571,
+      952,
+      623,
+      961
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Thetwo keytasks ofan entrepreneurcan becarriedout by different people.In large Companies,itistheshareholderswhoruntheriskof losingtheirmoneyiftecompanies go out of business, whilstthe managing directortakes production decisions and organises the factors of production. ",
+    "bbox": [
+      77,
+      129,
+      707,
+      191
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "2.2 Mobility of the factors of production ",
+    "text_level": 1,
+    "bbox": [
+      77,
+      209,
+      549,
+      231
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The mobility of land ",
+    "bbox": [
+      78,
+      237,
+      253,
+      253
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Most land isoccupationallymobile.This means that it can be used fora number of purposes.Land which is currently being used for farming may be used instead to build houses.Trees can be used to make tables or sleepers for railway lines. ",
+    "bbox": [
+      77,
+      261,
+      670,
+      307
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Land,in its traditional sense, is geographicallyimmobile.Itis not posble tomove a sectionoflandfrom SriLankato India,forexample.Some formsofland,in its widermeaning, can be moved to a certain extent.For example,the course of rivers can be diverted and wildlife can be moved. ",
+    "bbox": [
+      78,
+      313,
+      719,
+      375
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "INDIVIDUAL ACTIVITY1 ",
+    "text_level": 1,
+    "bbox": [
+      95,
+      398,
+      242,
+      409
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Chapter 14.8 Immobility of resources ",
+    "bbox": [
+      756,
+      334,
+      904,
+      360
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "LINK ",
+    "text_level": 1,
+    "bbox": [
+      761,
+      313,
+      789,
+      324
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Identify two forms of land that are used by a paper mill. ",
+    "bbox": [
+      92,
+      422,
+      448,
+      436
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The mobility of labour ",
+    "text_level": 1,
+    "bbox": [
+      78,
+      467,
+      272,
+      482
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The mobilityof labour varies.Some workers may find it dificult to move from one area of thecountry to another,orfrom one country to another (geographicalimmobility),and some may find it diffcult to switch from one type of job to another type (occupational immobility). The causes of geographical immobility include: ",
+    "bbox": [
+      77,
+      489,
+      712,
+      552
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Differences in the price and availability of housing in different areas and countries. Workers who lose their jobsin poor areas may not be able to take up jobs in rich areas because they cannot afford or find housing there.   \nFamily ties.People may be reluctant to leave the country theyare currentlyliving in because they do not want to move away from friends and relatives.   \nDifferences in educational systems in different areas and countries.People may not be willing to move to ajob elsewhere if it disrupts their children's education.   \nLack of information.People without jobs,or thosein poorly paid jobs,may stay where they are because they are unaware of job opportunities elsewhere.   \nRestrictions on the movement of workers.It is often necessary to obtain a work visa to work in another country and these can be limited in supply. ",
+    "bbox": [
+      77,
+      560,
+      712,
+      744
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Thereare alsoa number of causes of occupationalimmobility. Again there may bea lack of informationabout vacancies in other types ofjobs.The main cause,however,isalack of appropriate skils and qualifications.A shortage of doctors cannot be solved by hiring bus drivers! ",
+    "bbox": [
+      78,
+      746,
+      704,
+      808
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "KEY TERMS ",
+    "text_level": 1,
+    "bbox": [
+      759,
+      488,
+      831,
+      499
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Occupationally mobile:capable of changing use. ",
+    "bbox": [
+      759,
+      512,
+      878,
+      550
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Geographically immobile:incapable of moving from one location toanother location. ",
+    "bbox": [
+      759,
+      554,
+      892,
+      619
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Mobility of labour: theability of labour to changewhere it works or in which occupation. ",
+    "bbox": [
+      759,
+      624,
+      885,
+      689
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Mobility of capital: theability to change where capital is used or in which occupation. ",
+    "bbox": [
+      759,
+      693,
+      887,
+      759
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The mobility of capital ",
+    "text_level": 1,
+    "bbox": [
+      80,
+      828,
+      273,
+      845
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The geographical and occupational mobility of capital varies according to the type of capital goods.Some types of capital goods can be transferred from one part of the country to another.A photocopier used bya bank in one area of acountry can be sold to,and then used by,a bank inanother area.Acoal mine and a dock, however,are fixed in position and soare geographically immobile.They are also occupationallyimmobile since their use cannot bechanged,as they have been made fora specific purpose.In contrast,a delivery van used originallybyabook publishermaybe boughtand employed bya toy manufacturer to distributeits products.Similarly,an office block may be used fora varietyof purposes.It may house a call centre oran accountancy firm. ",
+    "bbox": [
+      78,
+      852,
+      705,
+      915
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      946,
+      498,
+      991,
+      527
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 2: Factors of production ",
+    "bbox": [
+      0,
+      41,
+      991,
+      95
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "discarded",
+    "text": "饭 ",
+    "bbox": [
+      25,
+      948,
+      996,
+      961
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "discarded",
+    "text": "@ ",
+    "bbox": [
+      722,
+      303,
+      761,
+      334
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      721,
+      479,
+      757,
+      508
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      272,
+      130,
+      914,
+      209
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "GROUP ACTIVITY2 ",
+    "text_level": 1,
+    "bbox": [
+      290,
+      230,
+      411,
+      242
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "In yourgroup,identify three capital goods used in your school that are geographically mobile. ",
+    "bbox": [
+      284,
+      254,
+      895,
+      269
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "KEYTERMS ",
+    "text_level": 1,
+    "bbox": [
+      55,
+      297,
+      166,
+      318
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Mobility of enterprise: the ability to changewhere enterpriseisused orin which occupation. ",
+    "bbox": [
+      90,
+      326,
+      228,
+      393
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Entrepreneur:a person who bears the risksand makes thekey decisions ina business. ",
+    "bbox": [
+      92,
+      398,
+      220,
+      463
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "The mobility of enterprise ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      309,
+      502,
+      325
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Enterprise moves when the people who carry out the functions move.These people arecalled entrepreneurs.The mobility of enterprise depends on the mobility of entrepreneurs. ",
+    "bbox": [
+      272,
+      332,
+      855,
+      378
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Enterprise is the most mobile factor of production.The skills involved in beingan entrepreneurcan beapplied in every industry.Someone who has borne uncertain risks and organised factors of production in the carindustry should beable to do this in,for example,the textile industrytoo.Apartfrom being occupationally mobile,enterprise is also geographically mobile.Someone who has been successfulin starting up and running a business in one country is likely to be successfulin another country also. ",
+    "bbox": [
+      272,
+      385,
+      907,
+      479
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      295,
+      524,
+      319,
+      533
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Immobilityis the opposite of mobility,so if you know the causes of an increase in immobility of a factorof production,itis easy to work outthe causes ofan increase in mobility ofthatfactor.For example,ifa reduction in trainingwillcausean increase in occupationalimmobilityof labour,an increase in training willincrease the mobility of labour. ",
+    "bbox": [
+      292,
+      536,
+      884,
+      589
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "INDIVIDUAL ACTIVITY2 ",
+    "text_level": 1,
+    "bbox": [
+      292,
+      626,
+      440,
+      638
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Thefollowingisalistoeconomicresources.Inachasedecideethertheresourcesan exampleofland,labour,capital orenterise: ",
+    "bbox": [
+      287,
+      650,
+      885,
+      677
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "a chemical fertiliser   \nbaschool   \nC alake   \nd the work ofa nurse   \netheinitiative needed to set upand runa bicyclerepair shop. ",
+    "bbox": [
+      287,
+      682,
+      699,
+      765
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "2.3 Quantity and quality of the factors of production ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      796,
+      897,
+      819
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "The quantity of land ",
+    "bbox": [
+      275,
+      825,
+      453,
+      841
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "The amount of physicalland in existence does not change much with time.There is a certain degree of soil erosion which reduces the supply ofagricultural land,but also a certain amount of land reclamation which increases its supply.Other natural resources,however, canchange quite significantly.Rainforestsare currentlydecliningata rapid rate. ",
+    "bbox": [
+      273,
+      848,
+      914,
+      912
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      53,
+      998,
+      96
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "discarded",
+    "text": "10 ",
+    "bbox": [
+      3,
+      499,
+      47,
+      530
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      53,
+      294,
+      90,
+      324
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      895,
+      953,
+      947,
+      961
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "discarded",
+    "text": "O ",
+    "bbox": [
+      253,
+      494,
+      295,
+      524
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Some natural resources are renewable whilst others are non-renewable. Renewable resources,for example wind power,are replaced by nature and can be used againand again. In contrast, non-renewable resources,forexample gold and oil,are reducedbyuse.There is a risk that renewable resources can be turned into non-renewable resources if they are overexploited,that is used ata faster rate than they are replenished.Over-fishing and the hunting of wildlifecan diminish numbers toa point where they cannot be restored. ",
+    "bbox": [
+      82,
+      130,
+      719,
+      224
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The quality of land ",
+    "text_level": 1,
+    "bbox": [
+      82,
+      242,
+      245,
+      259
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "There are a number of reasons why the quality of natural resources may increase. Fertilisers can be applied tofieldsto increase the fertity of the land.The purity of rivers,and so the healthoffishintherivers,canbeimproved bystoppingfirmspollutingtherivers.Providing good drainage can increase the yield from fruit trees. ",
+    "bbox": [
+      82,
+      268,
+      710,
+      329
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The quantity of labour ",
+    "text_level": 1,
+    "bbox": [
+      82,
+      349,
+      275,
+      366
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Thequantity of labouris influenced bytwo keyfactors.Oneis the numberof workers available and the second is the number of hours for which they work. ",
+    "bbox": [
+      80,
+      374,
+      665,
+      404
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The numberof available workers is determined by: ",
+    "bbox": [
+      80,
+      411,
+      428,
+      425
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The sizeof the population.Thelargerthepopulation,the more workers there arelikely tobe.   \nThe age structure of the population.A countrywith a high proportion of people of working age willhave more workers than a country with the same population size, but a higher proportion of people who would be too young ortoo elderly to work.   \nTheretirementage.Thehigher theretirementage,the morepotential workersthere willbe. The schoolleaving age.Raising the scholleaving age would reducethenumberof workers.   \nAttitude to working women.Countries where it is acceptable for women to work have more workers to draw on. ",
+    "bbox": [
+      78,
+      434,
+      715,
+      600
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Those people who are working and those seeking work form the labour force.This is also known as the workforce or working population.Those of working age are people between theschool leavingage and the retirementage.In Singapore,this coverspeopleaged between16and 62.Inthe UK,this covers peopleaged between 16and66.Notallofthese people,however,arein the labour force.Some maybe in ful-time education,some may have retired and some may be sick or disabled. ",
+    "bbox": [
+      78,
+      605,
+      719,
+      697
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The numberof hours which people work is influenced by (among other factors): ",
+    "bbox": [
+      78,
+      706,
+      626,
+      721
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "the length of the average workingday,forexampleful-time workers in the USAtend to Work for longer hours than those in European Union countries   \nwhether they workfullorpart-time,for example more peoplein the UKwork part-time than those in France   \nthe duration of overtime   \n：the length of holidays taken by workers   \nthe amount of time lost through sickness and illness. ",
+    "bbox": [
+      78,
+      727,
+      699,
+      848
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "As with allthefactors of production,it is not just the quantity of labour which is important, but also the quality. More can be produced with the same number of workers if the workers become more skilled.An increase in productivity, including labour productivity, is a major cause of an increase in a country's output. ",
+    "bbox": [
+      78,
+      852,
+      704,
+      914
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "KEY TERMS ",
+    "text_level": 1,
+    "bbox": [
+      724,
+      688,
+      836,
+      713
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Labour force: people in work and those actively seeking work. ",
+    "bbox": [
+      757,
+      719,
+      897,
+      759
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Productivity: the output per factorof production in an hour. ",
+    "bbox": [
+      759,
+      763,
+      895,
+      802
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Labour productivity: output per worker hou ",
+    "bbox": [
+      759,
+      806,
+      899,
+      845
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Output: goods and services produced bythefactorsof production. ",
+    "bbox": [
+      757,
+      848,
+      880,
+      901
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      947,
+      500,
+      994,
+      531
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 2: Factorsof production ",
+    "bbox": [
+      0,
+      45,
+      994,
+      97
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      18,
+      947,
+      993,
+      961
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      721,
+      687,
+      759,
+      717
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      289,
+      166,
+      312,
+      175
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Find out what has happened to the size of your country's labour force in the last ten years and why ithas changed. ",
+    "bbox": [
+      287,
+      177,
+      885,
+      205
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "The quality of labour ",
+    "text_level": 1,
+    "bbox": [
+      268,
+      247,
+      453,
+      265
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "The quality of labourcan be improved asa result of better education,better training,more experienceand better healthcare.Abettereducated,better trained and more experienced labourforce willbe able to carry out more difficult tasks,work with more complex machinery and equipment,and produce more and better quality products.A healthier labour force will be able to concentrate more,be stronger forany manual tasks and will have fewer days off sick. ",
+    "bbox": [
+      268,
+      269,
+      912,
+      365
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "KEYTERMS ",
+    "text_level": 1,
+    "bbox": [
+      89,
+      451,
+      159,
+      462
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Investment: spending on capital ",
+    "bbox": [
+      87,
+      475,
+      210,
+      514
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Gross investment: total spending on capital goods. ",
+    "bbox": [
+      90,
+      518,
+      208,
+      557
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Depreciation (capital consumption):the value of capital goods that have worn out or become obsolete. ",
+    "bbox": [
+      89,
+      561,
+      221,
+      639
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Net investment: grossinvestment minus depreciation. ",
+    "bbox": [
+      90,
+      644,
+      210,
+      683
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Negative net investment:a reduction in the numberof capital goods caused by some obsolete and worn out capital goods not being replaced. ",
+    "bbox": [
+      90,
+      688,
+      228,
+      794
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "INDIVIDUAL ACTIVITY3 ",
+    "text_level": 1,
+    "bbox": [
+      287,
+      386,
+      435,
+      398
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Decide which of the following would raise labour productivity： ",
+    "bbox": [
+      282,
+      410,
+      687,
+      424
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "a improved education and training b betterequipment C worse working conditions. ",
+    "bbox": [
+      284,
+      428,
+      526,
+      476
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "The quantity of capital ",
+    "text_level": 1,
+    "bbox": [
+      272,
+      516,
+      470,
+      532
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "The quantity of capitalis influenced by investment and tends to increase with time.Every yearsome capital goods physically wear out and some become outdated,for example a farm barnmay fall downand some machinery may be replaced by newer,more efficient machinery. ",
+    "bbox": [
+      270,
+      538,
+      899,
+      601
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "New capital goods,however,usualy take the place of those goods,which firms are unable (or choose not) to use any more.The total value of the output of capital goods produced is referred to as gross investment.Some of the capital goods being produced will be replacing those which have worn out orbecome obsolete.Thevalue of replacement capital is called depreciation or capital consumption. ",
+    "bbox": [
+      270,
+      607,
+      905,
+      686
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Netinvestmentis thevalue of the extra capital goods made.It is equalto gross investment minusdepreciation.Forexample,ifacountryproduces $\\$ 200$ millioncapital goodsoneyear and there isdepreciation of $\\$ 70$ million,net investment is $\\$ 130$ million.Thecountrywill have more capital goods.These additional capital goods willallow it to produce more goods and services. ",
+    "bbox": [
+      270,
+      692,
+      912,
+      770
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Occasionaly, gross investment may be lower than depreciation.This means that some of the capital goods taken out of use,are not replaced.This is said to be negative net investment. ",
+    "bbox": [
+      268,
+      776,
+      917,
+      808
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      294,
+      853,
+      317,
+      863
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Be careful notto confuse money and capital. Remember: when economists refer to capital,they mean human-made goods,such as machinery and office buildings,that are used to produce other products. ",
+    "bbox": [
+      292,
+      865,
+      890,
+      906
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      51,
+      993,
+      99
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      1,
+      504,
+      42,
+      535
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      909,
+      953,
+      963,
+      961
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      297,
+      953,
+      351,
+      961
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "O ",
+    "bbox": [
+      247,
+      135,
+      289,
+      166
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "O ",
+    "bbox": [
+      252,
+      824,
+      294,
+      853
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      48,
+      442,
+      87,
+      472
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      601,
+      952,
+      655,
+      961
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "The quality of capital ",
+    "text_level": 1,
+    "bbox": [
+      85,
+      129,
+      268,
+      146
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Advances in technology enable capital goods to produce a higher output and a better quality output. The development of robotics in car production,for example,has increased significantly the number of cars that a car factory can produce. ",
+    "bbox": [
+      84,
+      154,
+      705,
+      199
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/5388540633f81211d17653889994e4dc732d58bd219d9da9c89bcda55a305633.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      85,
+      206,
+      722,
+      511
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Automation in car manufacturing ",
+    "bbox": [
+      84,
+      519,
+      314,
+      532
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "INDIVIDUAL ACTIVITY4 ",
+    "text_level": 1,
+    "bbox": [
+      100,
+      552,
+      248,
+      564
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Afirmis currently using 12 machines.Each machine is capable of producing 10o units of output.Itanticipatesthatbytheendoftheyear3ofitsmachineswillwearout. aIfitexpectstosell16oounitsnextyearhowmanymachineswillitbuy? bWhyinthefuturemayfewermachinesbeneededtoproducethesameoutput? ",
+    "bbox": [
+      95,
+      577,
+      662,
+      639
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "GROUP ACTIVITY3 ",
+    "text_level": 1,
+    "bbox": [
+      100,
+      668,
+      220,
+      680
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "In your group,discusshowadvances intechnology havechanged: ",
+    "bbox": [
+      92,
+      693,
+      521,
+      708
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "a students'learning experience bpeople's medical care cfood production. ",
+    "bbox": [
+      99,
+      711,
+      314,
+      758
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "The quantity of enterprise ",
+    "text_level": 1,
+    "bbox": [
+      85,
+      782,
+      309,
+      797
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "The quantity of enterprise willincrease if there are more entrepreneurs.A good education system,including university degree coursesin economicsand business studies, may help to develop entrepreneurs in an economy.Lower taxes on firms’ profits (corporatetaxes) andareductionin governmentregulations mayencourage more people tosetuptheirown businesses.Sometimes,a disproportionate number of immigrants become entrepreneurs. These are people who have had the drive to leave their home country in search ofabetter life and this drive often leads them to become entrepreneurs in the new country. ",
+    "bbox": [
+      84,
+      806,
+      722,
+      914
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 2: Factors of production ",
+    "bbox": [
+      0,
+      45,
+      993,
+      96
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      951,
+      498,
+      994,
+      527
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      21,
+      948,
+      991,
+      960
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "The quality of enterprise ",
+    "text_level": 1,
+    "bbox": [
+      270,
+      133,
+      487,
+      151
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "The quality of enterprise can be improved if entrepreneurs receive better education,better training,better healthcareand gain more experience.More experience can be particularly significant in the case of entrepreneurs.Very successful entrepreneurs have often set up businesses in the past,some of which may have failed.The knowledge and understanding they have gained of,for example,the products peopleliketo buyand the best sources of raw materials,can help them make a success of a new business. ",
+    "bbox": [
+      268,
+      156,
+      915,
+      249
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "GROUP ACTIVITY4 ",
+    "text_level": 1,
+    "bbox": [
+      287,
+      272,
+      406,
+      284
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "In your group: ",
+    "bbox": [
+      285,
+      297,
+      379,
+      311
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "aResearchineachcase,whichentrepreneurfoundedthefollowingfimandwhethershe hasa university degree: ",
+    "bbox": [
+      287,
+      312,
+      887,
+      341
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "i LimeRoad,an online women's fashion firm   \nii Lenovo,a computer firm The Silverbird Group,apropertymediaand entertainmentfirm   \nivSofizar,an internetmarketingfirm. ",
+    "bbox": [
+      307,
+      343,
+      752,
+      410
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "b Find an example of a successful entrepreneur who does not have a degree. ",
+    "bbox": [
+      287,
+      412,
+      793,
+      426
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "2.4 Payments for factors of production ",
+    "text_level": 1,
+    "bbox": [
+      270,
+      461,
+      732,
+      482
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Payments are made for the use of factors of production.Firms pay wages for the services of the workers.For bearing uncertain risksand organising the other factors of production, entrepreneurs earn profit.Land receives rentand interest isa payment forcapital. ",
+    "bbox": [
+      270,
+      488,
+      915,
+      535
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Summary ",
+    "text_level": 1,
+    "bbox": [
+      87,
+      570,
+      205,
+      588
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "You should know: ",
+    "text_level": 1,
+    "bbox": [
+      87,
+      595,
+      218,
+      609
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "The fouractorsof productionare land,labour,capital and enterpise.   \nLand isa termcoveringall natural resources.   \nSome natural resources are renewable whereas others are non-renewable.   \nWhilstmostlandisoccupationallymobile,landinitstraditionalmeaning is geographicallymmobile.   \nLabour involves the mental and physical effort workers put into producing goods and services.   \nThe quantity of labour is influenced bythe number of workers and the number of hours for which theywork.   \nThe size of the labourforce is influenced by thesizeand age structure of the population,the school leaving age,the retirement age and attitudes to women working.   \nThe qualityand occupational mobility oflabour can be increased by better education and training.   \nThe geographicalimmobility oflabour may be causedby lack of housing and information about job vacancies,family tiesand theneed to gainavisa to work ina diferent area.   \nCapital goods are used to make other goods and services.   \nNet investment increasesacountry's stock of capital goods.   \nEnterprise involves taking risks and making production decisions.   \nImproved education,lowertaxes and less regulation canencourage enterprise.   \nSuccessful entrepreneurs tend to be occupationallyand geographically mobile. ",
+    "bbox": [
+      85,
+      619,
+      781,
+      907
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      53,
+      996,
+      98
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      1,
+      501,
+      43,
+      532
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      926,
+      952,
+      981,
+      963
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      623,
+      952,
+      670,
+      963
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      315,
+      952,
+      364,
+      963
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Multiple choice questions ",
+    "text_level": 1,
+    "bbox": [
+      80,
+      131,
+      378,
+      153
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "1Which factor of production's function is to make decisions and take risks? ",
+    "bbox": [
+      80,
+      159,
+      608,
+      174
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "A Capital BEnterprise C Labour D Land ",
+    "bbox": [
+      102,
+      178,
+      200,
+      248
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "2Which type offactor of production is a road? ",
+    "bbox": [
+      78,
+      272,
+      408,
+      287
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "A Capital BEnterprise C Labour D Land ",
+    "bbox": [
+      100,
+      291,
+      200,
+      361
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "3 A country produces 300 new capital goods in a week.500 of these replace worn out capital goods.What is the net investment made? ",
+    "bbox": [
+      78,
+      386,
+      684,
+      416
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "A500   \nB2500   \nC 3000   \nD 3500 ",
+    "bbox": [
+      102,
+      420,
+      163,
+      491
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "4Which factor of production is the most mobile? ",
+    "bbox": [
+      78,
+      514,
+      425,
+      529
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "A Capital BEnterprise C Labour D Land ",
+    "bbox": [
+      100,
+      533,
+      200,
+      604
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Four-part question ",
+    "text_level": 1,
+    "bbox": [
+      80,
+      621,
+      299,
+      640
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "aIdentify two non-human factors of production. (2) bExplain two causes of an increase in the quantity of labour. (4) CAnalyse why the mobility of labour may increase over time. (6) ",
+    "bbox": [
+      78,
+      648,
+      532,
+      701
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 2: Factors of production ",
+    "bbox": [
+      0,
+      47,
+      993,
+      98
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      946,
+      500,
+      994,
+      531
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      16,
+      947,
+      986,
+      960
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/67a4be7806895eba607155a12bdd1968337f1993eb9c3c2a8d18a48da58bcf05.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      0,
+      53,
+      991,
+      417
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Chapter 3 Opportunity cost ",
+    "text_level": 1,
+    "bbox": [
+      87,
+      443,
+      462,
+      524
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Learning objectives ",
+    "text_level": 1,
+    "bbox": [
+      90,
+      546,
+      321,
+      568
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "By the end of this chapter you will be able to: ",
+    "text_level": 1,
+    "bbox": [
+      89,
+      580,
+      421,
+      595
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "define opportunity cost   \ngive examples of opportunity cost in different contexts   \nexplain theinfluence of opportunity cost on the decision making of consumers,workers,   \nproducersand governments ",
+    "bbox": [
+      90,
+      604,
+      700,
+      669
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Introducing the topic ",
+    "text_level": 1,
+    "bbox": [
+      92,
+      705,
+      341,
+      726
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Therearemany subjects that schools could teach.Forexample,Cambridge International Examinations offersmore than70subjectsat IGCSE.Eachschool offersonlyaproportion of the subjects on offer.Whyis this?Itisbecause schools do not have enough classrooms, teachers and equipmentto teach allsubjects,for examplea classroom can be used to teach English oreconomicsin the same room,but notat the same time. ",
+    "bbox": [
+      90,
+      731,
+      727,
+      809
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "There are not enough economic resources to produce all the goods and services we would desire,as we sawin Chapter1.Land,labour,capital and enterprise are scarce and so decisions have to be made about the method and purpose of their use.In decidingwhat to usethe classroom for,and inmaking otherdecisions,the concept of opportunity cost is important. ",
+    "bbox": [
+      90,
+      816,
+      719,
+      895
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "discarded",
+    "text": "16 ",
+    "bbox": [
+      1,
+      501,
+      47,
+      532
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "3.1 The meaning of opportunity cost ",
+    "text_level": 1,
+    "bbox": [
+      78,
+      130,
+      515,
+      152
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "When we decide to do one thing,we are deciding not to do something else.To ensure that we make the right decisions,itis important that we consider the alternatives,particularly the best alternative. Opportunity cost is the cost of a decision in terms of the best alternative given up to achieve it,for example there are a variety of things you could do tomorrow between 5 pm and 6 pm.These may be to go shopping,to read a chapter of an economics book,to do some paid work or to visit a friend.You may narrow those choices down to reading the chapter or visiting a friend.You willhave to consider very carefully which one will give you the best return.Ifyou choose to read thechapter,you willnot be able to visit your friend and vice versa. ",
+    "bbox": [
+      78,
+      158,
+      719,
+      281
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "KEYTERM ",
+    "text_level": 1,
+    "bbox": [
+      761,
+      193,
+      825,
+      203
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Opportunity cost: thebestalternative forgone. ",
+    "bbox": [
+      759,
+      216,
+      880,
+      255
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "LINK ",
+    "text_level": 1,
+    "bbox": [
+      763,
+      311,
+      791,
+      322
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Chapter 4.3Movements alonga PPC ",
+    "bbox": [
+      756,
+      332,
+      904,
+      357
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/75fcdf65f3ed91e9ead4d4a3fb93590658104151b189ed6acae21a6d5dd05dc2.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      80,
+      292,
+      717,
+      595
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      763,
+      401,
+      786,
+      411
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "In explaining   \nopportunity cost,itis always useful to give an example. ",
+    "bbox": [
+      761,
+      414,
+      897,
+      467
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Reading has an opportunity cost ",
+    "bbox": [
+      82,
+      604,
+      305,
+      618
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "3.2 Influence of opportunity cost on decision making ",
+    "text_level": 1,
+    "bbox": [
+      80,
+      633,
+      509,
+      675
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Opportunity cost and consumers ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      681,
+      368,
+      696
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Consumers are buyers and users of goods and services.We are all consumers.The vast majority of us cannot buy everything we like.You may,for example, have to choose which economics dictionary to buy.You willprobably consider a number of different ones,taking into account their prices.The choice will then tend to settle on two of them.You arelikely to select the one with the widest and the most accurate informative coverage.The closer the two dictionaries are in quality and price,the harder the choice willbe. ",
+    "bbox": [
+      82,
+      703,
+      710,
+      797
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Opportunity cost and workers ",
+    "text_level": 1,
+    "bbox": [
+      84,
+      804,
+      344,
+      821
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Undertaking one job involves an opportunity cost. People employed as teachers might also beable to work as civil servants.They need to carefully consider their preference for the jobs available.This would beinfluenced bya number offactors,including the wage paid,chances of promotion and the job satisfaction to be gained from each job.If the pay of civil servants or theirworking conditions improve,the opportunity cost of beinga teacher willincrease.It may even increase to the point where some teachers resign and become civil servants instead. ",
+    "bbox": [
+      82,
+      828,
+      719,
+      921
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      947,
+      495,
+      991,
+      526
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      20,
+      950,
+      981,
+      960
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 3: Opportunity cost ",
+    "bbox": [
+      0,
+      41,
+      993,
+      96
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "discarded",
+    "text": "@ ",
+    "bbox": [
+      724,
+      302,
+      761,
+      331
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      724,
+      183,
+      757,
+      212
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "discarded",
+    "text": "O ",
+    "bbox": [
+      721,
+      373,
+      763,
+      403
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "GROUP ACTIVITY1 ",
+    "text_level": 1,
+    "bbox": [
+      292,
+      142,
+      411,
+      154
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      289,
+      167,
+      872,
+      195
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "LINK ",
+    "text_level": 1,
+    "bbox": [
+      94,
+      424,
+      122,
+      434
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Chapter 4.3 Movements alonga PPC ",
+    "bbox": [
+      87,
+      444,
+      235,
+      470
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Opportunity cost and producers ",
+    "text_level": 1,
+    "bbox": [
+      275,
+      231,
+      557,
+      249
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Producers have to decide what to make.Ifa farmer uses a field to grow sugar beet,he cannot keep catle on that field.If a car producer uses some of his factory space and workersto produce one model of a car,he cannot use the same space and workers to make another model of the car at the same time. ",
+    "bbox": [
+      275,
+      256,
+      917,
+      317
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "In deciding what to produce,private sector firms willtend to choose the option which wil give them the maximum profit.They willalso take into account the demand for different products and the cost of producing those products. ",
+    "bbox": [
+      273,
+      324,
+      895,
+      372
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Opportunity cost and the government ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      392,
+      608,
+      409
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Government has to carefully considerits expenditure oftax revenue on various things. If it decides to spend more on education,the opportunity cost involved may be a reduced expenditure on healthcare.It could,of course,raise tax revenue in order to spend more on education.In this case,the opportunity cost would be put on the taxpayers. To pay higher taxes,people may have to give up the opportunity to buy certain products or to save. ",
+    "bbox": [
+      272,
+      416,
+      922,
+      508
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      294,
+      552,
+      317,
+      563
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Opportunity cost is one of the most important concepts in economics.You willfind that you can use it in answers to a relativelywide range of structured questions. ",
+    "bbox": [
+      292,
+      567,
+      878,
+      594
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "INDIVIDUALACTIVITY1 ",
+    "text_level": 1,
+    "bbox": [
+      289,
+      636,
+      438,
+      648
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "In each of the following cases,consider what might be the opportunity cost. ",
+    "bbox": [
+      287,
+      661,
+      778,
+      675
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "aA person wanting to buyfruit,decides to buy apples.   \nb A person decides to study economicsat a university. Afactoryis built on farm land.   \nd Awoman hasatelevision set which cost her $\\$ 800$ two years ago.Anew set would cost her $\\$ 1000$ and shecould sellhertelevision set for $\\$ 450$ What is the opportunity costofkeeping the old television? ",
+    "bbox": [
+      287,
+      676,
+      910,
+      771
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "LINK ",
+    "text_level": 1,
+    "bbox": [
+      94,
+      816,
+      122,
+      827
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Chapter 1.2 Economic goods and free goods ",
+    "bbox": [
+      87,
+      837,
+      226,
+      864
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Economic goods and free goods ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      806,
+      551,
+      822
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "As resources are used to produce economic goods,their production involves an opportunity cost.In contrast,no resources are used to produce free goods and so they do not involve an opportunity cost. ",
+    "bbox": [
+      272,
+      829,
+      914,
+      876
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      53,
+      994,
+      99
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "discarded",
+    "text": "18 ",
+    "bbox": [
+      1,
+      501,
+      47,
+      532
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      55,
+      413,
+      94,
+      443
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      55,
+      807,
+      94,
+      837
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      43,
+      953,
+      62,
+      961
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "discarded",
+    "text": "O ",
+    "bbox": [
+      253,
+      524,
+      295,
+      554
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Summary ",
+    "text_level": 1,
+    "bbox": [
+      94,
+      142,
+      211,
+      161
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "You should know: ",
+    "bbox": [
+      94,
+      168,
+      223,
+      183
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Opportunity cost is an important concept as it emphasises that people have to consider what they are sacrificingwhentheydecidewhattobuyhatjobtodoandwhattoproduceandwhengoveents aredeciding what to spend their tax revenue on.   \nEconomic goods havean opportunitycostwhereasfree goodsdonot. ",
+    "bbox": [
+      94,
+      192,
+      794,
+      256
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Multiple choice questions ",
+    "text_level": 1,
+    "bbox": [
+      77,
+      294,
+      371,
+      316
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "1 What is meant by ‘opportunity cost'? ",
+    "bbox": [
+      77,
+      322,
+      351,
+      337
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "AThe best alternative forgone B The cost of the item selected C The cost of exploring business opportunities DThe labour used in producing the product ",
+    "bbox": [
+      95,
+      341,
+      430,
+      412
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "2A person decides to go to the university for three years,to study economics.If he had not gone,he could have taken up a job which would have paid him $\\$ 15000$ a year. After he graduates he expects to find a job paying him $\\$ 40000$ a year. What is the opportunity cost of going to the university for him? ",
+    "bbox": [
+      75,
+      428,
+      714,
+      489
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "A \\$15000B $\\$ 40000$ C $\\$ 45000$ D \\$120000 ",
+    "bbox": [
+      97,
+      493,
+      275,
+      526
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "3What are the characteristics of a free good? ",
+    "bbox": [
+      77,
+      543,
+      394,
+      557
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "table",
+    "img_path": "images/22a3f1cf65f44038bb02f027dce58dce582dd4e0596f98ff5dd2049f87a0f72f.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>Has an opportunity cost</td><td rowspan=1 colspan=1>Takes resources to produce it</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1> Has an opportunity cost</td><td rowspan=1 colspan=1>Takes no resources to produce it</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1> Has no opportunity cost</td><td rowspan=1 colspan=1>Takes no resources to produce it</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1> Has no opportunity cost</td><td rowspan=1 colspan=1>Takes resources to produce it</td></tr></table>",
+    "bbox": [
+      99,
+      564,
+      647,
+      639
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "4Onhis birthday,Kamranreceives $\\$ 200$ from his aunt, $\\$ 50$ of which he decides to save. He is taken out by his father forlunch. His father pays the bill.Kamran spends theafternoon playing football.Which of these activities involves an opportunity cost? ",
+    "bbox": [
+      77,
+      653,
+      704,
+      700
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "table",
+    "img_path": "images/b786120626cd094f0582e916367f46ef6bf301dc55ef2a2ac90d85538ac9e649.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>Eating the free lunch</td><td rowspan=1 colspan=1>Playing football</td><td rowspan=1 colspan=1>Saving</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>No</td><td rowspan=1 colspan=1>No</td><td rowspan=1 colspan=1>No</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>No</td><td rowspan=1 colspan=1>No</td><td rowspan=1 colspan=1>Yes</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>No</td><td rowspan=1 colspan=1>Yes</td><td rowspan=1 colspan=1>Yes</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>Yes</td><td rowspan=1 colspan=1>Yes</td><td rowspan=1 colspan=1>Yes</td></tr></table>",
+    "bbox": [
+      99,
+      707,
+      645,
+      801
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Four-part question ",
+    "text_level": 1,
+    "bbox": [
+      75,
+      813,
+      295,
+      832
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "a Define opportunity cost. (2)   \nbExplain why opportunity costis an important concept for producers. (4)   \ncAnalyse what effectthe building of an airport may have on the decision of how to use an area of land nearby. (6) ",
+    "bbox": [
+      75,
+      840,
+      702,
+      908
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 3: Opportunity cost ",
+    "bbox": [
+      0,
+      43,
+      993,
+      93
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "discarded",
+    "text": "9 ",
+    "bbox": [
+      941,
+      495,
+      991,
+      525
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      20,
+      947,
+      1000,
+      961
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "image",
+    "img_path": "images/e8bfab191097f77c3f317e630cd917cdcc09bcd71f6d105ac70df790242d3c51.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      0,
+      52,
+      988,
+      412
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Chapter4 Production possibility curves ",
+    "text_level": 1,
+    "bbox": [
+      89,
+      441,
+      724,
+      519
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Learning objectives ",
+    "text_level": 1,
+    "bbox": [
+      94,
+      545,
+      324,
+      568
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "By the end of this chapter you will be able to: ",
+    "text_level": 1,
+    "bbox": [
+      92,
+      580,
+      425,
+      595
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "define a production possibility curve   \ndrawa production possibility curve   \ninterpret points under,onand beyond a production possibility curve   \nanalyse movementsalonga production possibility curve   \nanalyse the causesand consequences of shifts ina production possibility curve ",
+    "bbox": [
+      92,
+      602,
+      643,
+      688
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Introducing the topic ",
+    "text_level": 1,
+    "bbox": [
+      94,
+      724,
+      342,
+      745
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "The USA produces many more goodsand services than Mauritius.In 20l5,the output of the USAwas valued at $\\$ 18$ trillion whereas it was only $\\$ 25$ billion in Mauritius.Youshould not be surprised at this diference.The USA hasa much largereconomy with a much largerlabour force,more capital equipment,more entrepreneursand more natural resources. ",
+    "bbox": [
+      92,
+      751,
+      726,
+      813
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "The productive potential ofan individual,firm ora country can be shown ona production possibility curve (PPC) diagram.Sucha diagram can also illustrate opportunity cost and efficiency. ",
+    "bbox": [
+      92,
+      820,
+      714,
+      866
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "discarded",
+    "text": "20 ",
+    "bbox": [
+      1,
+      499,
+      50,
+      530
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      38,
+      952,
+      114,
+      961
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "4.1 A production possibility curve ",
+    "text_level": 1,
+    "bbox": [
+      70,
+      131,
+      477,
+      153
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "A production possibility curve is also known as a production possibility frontier or a production possbility boundary. It shows the maximum output of two types of products, and combinations of those products that can be produced with the existing quantity and quality of resourcesand technology. ",
+    "bbox": [
+      72,
+      159,
+      689,
+      221
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Figure 4.1 shows that a country can produce either 200 capital goods or 300 consumer goods ora range of combinations of these two types of goods. ",
+    "bbox": [
+      65,
+      228,
+      712,
+      259
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "KEYTERM ",
+    "text_level": 1,
+    "bbox": [
+      756,
+      161,
+      818,
+      172
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/5d9b62ddbd99508bf32400262fa5c8022c734dc183416c27268b6d6dfcc6f8ca.jpg",
+    "image_caption": [
+      "Fig.4.1:A production possibility curve "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      208,
+      268,
+      581,
+      429
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Production   \npossibility curve: a curve that shows the maximum output of two types of products and combination of those products that can be produced with existing resources and technology. ",
+    "bbox": [
+      752,
+      184,
+      892,
+      318
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      757,
+      387,
+      781,
+      397
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Make sure you drawa PPC to each axis-do not leave a gap. ",
+    "bbox": [
+      756,
+      400,
+      892,
+      439
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "4.2 Production points ",
+    "text_level": 1,
+    "bbox": [
+      73,
+      481,
+      339,
+      501
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "While a PPC shows what is the maximum amount that can currently be produced, a production point shows what is being produced or what may be produced in the future. ",
+    "bbox": [
+      73,
+      510,
+      675,
+      539
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Any point inside the curve means there is not full use of resources. Point X on Figure 4.2 shows output is being produced where there are unemployed resources. ",
+    "bbox": [
+      73,
+      546,
+      670,
+      577
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/e927a2981adcdfd67b335eb5fcb03785c8051e1e0af34fd4bdc1a770385ddb06.jpg",
+    "image_caption": [
+      "Fig.4.2: A production possibility curve and production points "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      242,
+      587,
+      546,
+      747
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      941,
+      499,
+      991,
+      530
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 4: Production possibility curves ",
+    "bbox": [
+      0,
+      41,
+      993,
+      98
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      18,
+      950,
+      993,
+      960
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "discarded",
+    "text": "0 ",
+    "bbox": [
+      714,
+      151,
+      752,
+      181
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "discarded",
+    "text": "O ",
+    "bbox": [
+      714,
+      357,
+      757,
+      387
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "LINK ",
+    "text_level": 1,
+    "bbox": [
+      97,
+      139,
+      124,
+      148
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Chapter29.2 Recession (causes and consequences) ",
+    "bbox": [
+      89,
+      159,
+      233,
+      198
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "A point anywhere on the curve,such as pointY,means that maximum useis being made of resources.This isan efficient output.There are not enough resources to produce outside the limit set by the PPC.Soa pointsuch as Zis not currentlyattainable. ",
+    "bbox": [
+      277,
+      135,
+      919,
+      181
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "INDIVIDUALACTIVITY1 ",
+    "text_level": 1,
+    "bbox": [
+      294,
+      199,
+      442,
+      211
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Look at the graph and answer the questions. ",
+    "bbox": [
+      292,
+      224,
+      583,
+      239
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "TIP ",
+    "text_level": 1,
+    "bbox": [
+      94,
+      255,
+      117,
+      266
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Be careful with labellinga PPC. The labels should show two types of products. ",
+    "bbox": [
+      92,
+      269,
+      208,
+      335
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/5e6f840d4148114c6f9ca609cc0044ca069587b7ea9772a2674510dd896035dc.jpg",
+    "image_caption": [
+      "Fig.4.3:A country's PPC "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      405,
+      247,
+      791,
+      435
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "1 Ifacountryis producingat point X,what is its output of capital goodsand consumer goods? Ifacountry'soutputmovesfrompointXtopointY,howmanymorecapital goodsand how many more consumer goods willit produce?   \n3 Whatisthe maximum numberof capital goods thatcan be produced ifall resources are devoted to capital goods? ",
+    "bbox": [
+      290,
+      474,
+      904,
+      551
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "4.3 Movements along a PPC ",
+    "text_level": 1,
+    "bbox": [
+      275,
+      585,
+      615,
+      605
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "A movement alonga PPC shows that resourcesare being reallocated.Italso shows the opportunity cost of that decision.Figure 4.4 shows a countryinitially deciding to produce 80 units of manufactured goods and 75 units of agricultural goods.If it then decides to produce l00 units of agricultural goods,itwillhave to switch resources away from producing manufactured goods.The diagram shows the reduction of output of manufactured goods to 60 units.In this case,the opportunity cost of producing 25 extra units of agricultural goods is 20 units of manufactured goods. ",
+    "bbox": [
+      275,
+      612,
+      919,
+      720
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "LINK ",
+    "text_level": 1,
+    "bbox": [
+      97,
+      845,
+      124,
+      856
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Chapter3.2 Influence of opportunity cost on decision making ",
+    "bbox": [
+      89,
+      866,
+      231,
+      906
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/2a5143e0d57a314fd4556df1523b014c512aaf7f9f153e13faa464ec52987e66.jpg",
+    "image_caption": [
+      "Fig.4.4:Amovement along the PPC "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      398,
+      727,
+      803,
+      895
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      53,
+      998,
+      101
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "discarded",
+    "text": "22 ",
+    "bbox": [
+      1,
+      502,
+      50,
+      533
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      57,
+      835,
+      95,
+      865
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      57,
+      128,
+      97,
+      159
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "discarded",
+    "text": "O ",
+    "bbox": [
+      52,
+      227,
+      95,
+      256
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "INDIVIDUAL ACTIVITY2 ",
+    "text_level": 1,
+    "bbox": [
+      92,
+      135,
+      240,
+      148
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "Using Figure 4.5. ",
+    "bbox": [
+      90,
+      161,
+      198,
+      174
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "1State themaximum numberof capital goodsthecountrycan produceifit devotes all of its resources to making capital goods.   \n2Calculatetheopportunityostofincreasingtheoutputofonsumergoodsfrm80t 90units. ",
+    "bbox": [
+      87,
+      178,
+      699,
+      235
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/f0054b61e4a219aceeabbd5aea3aa323c94ba7a8e39c9ec0fedc38c4e6c609cb.jpg",
+    "image_caption": [
+      "Fig.4.5: A country's PPC "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      228,
+      241,
+      563,
+      379
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "The shape of the PPC ",
+    "text_level": 1,
+    "bbox": [
+      75,
+      438,
+      258,
+      455
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "PPCs are usually bowed outwards as shown in Figures 4.1-4.5.This is because the best resources are used firstto produce a particular type of product.It was noted thatin Figure 4.4 the opportunity cost of increasing the output of manufactured goods from 60 to 80 was 25 agricultural goods.To increase the output of manufactured goods byafurther 20to 100 would involvea higheropportunitycostof75.Thelastresources switched from producing agricultural goods would have been the least suited to producing manufactured goods. ",
+    "bbox": [
+      73,
+      463,
+      712,
+      556
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "In the less common situation where resources are equally suited to producing both types of products,the opportunity costremains constant.In this case,the PPC is shown asastraight line as shown in Figure 4.6. ",
+    "bbox": [
+      73,
+      563,
+      705,
+      609
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/7d9ae6a3bbe2d8fcc776e21ddf3f1f8cacb8bcad85f3aa6311d3fa31a9d453f6.jpg",
+    "image_caption": [
+      "Fig.4.6:A straight line PPC "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      205,
+      619,
+      579,
+      772
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "The opportunity costof producing1 more pair ofsocks remains at2 ties as theoutput of socks changes. ",
+    "bbox": [
+      73,
+      813,
+      680,
+      843
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 4: Production posibilitycurves ",
+    "bbox": [
+      0,
+      41,
+      994,
+      96
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "discarded",
+    "text": "23 ",
+    "bbox": [
+      942,
+      498,
+      993,
+      527
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      15,
+      950,
+      983,
+      960
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "4.4 Shifts in a PPC ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      134,
+      499,
+      155
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Causes of shifts in the PPC ",
+    "bbox": [
+      273,
+      162,
+      504,
+      179
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "The PPCwill shift to the right,asshown in Figure 4.7,if there isan increase in the quantity or quality of resources.Forexample,if there isan increase in the size of the labour force,the maximum output thata country can produce will increase. ",
+    "bbox": [
+      273,
+      185,
+      905,
+      231
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "image",
+    "img_path": "images/c6e46565b32589f629e66328874e8796181a76191e4acff1147ea25c416a0f8f.jpg",
+    "image_caption": [
+      "Fig.4.7:A shift ina PPC "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      413,
+      242,
+      781,
+      417
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "A shiftto the left of the PPCwillbe caused bya reduction in the quantityor quality of resources. ",
+    "bbox": [
+      273,
+      457,
+      919,
+      473
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "GROUP ACTIVITY1 ",
+    "text_level": 1,
+    "bbox": [
+      292,
+      488,
+      411,
+      501
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      289,
+      512,
+      900,
+      541
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "aadvances in technology   \nba risein the retirement age   \nC improved education   \nd widespread floods   \neworn out capital goods not being replaced. ",
+    "bbox": [
+      290,
+      544,
+      593,
+      626
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "image",
+    "img_path": "images/1bd605b0d462e58627366f732c386109ac8924b18dec9b6343c0ddaff386c39b.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      292,
+      634,
+      899,
+      909
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      54,
+      989,
+      101
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      0,
+      504,
+      48,
+      535
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Consequences of a shift in the PPC ",
+    "text_level": 1,
+    "bbox": [
+      78,
+      128,
+      374,
+      145
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "Ashift to the right of the PPC increases a country's productive potential.It willbe capable of producing more.This is referred to as potential economic growth.To take advantage of this increased capacity,the extra or better quality resources haveto be employed.Figure 4.8 shows both the PPCand the production point moving to the right. Output increases.Arise in a country's output is actual economic growth. ",
+    "bbox": [
+      77,
+      152,
+      714,
+      229
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "image",
+    "img_path": "images/793558e5bcf0f7bf5853f9cf0ff410e52ccbb6ed8f9b24a4843c8cfc12469869.jpg",
+    "image_caption": [
+      "Fig.4.8: Economic growth "
+    ],
+    "image_footnote": [],
+    "bbox": [
+      198,
+      239,
+      598,
+      413
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "Summary ",
+    "text_level": 1,
+    "bbox": [
+      97,
+      478,
+      213,
+      497
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "You should know: ",
+    "bbox": [
+      97,
+      510,
+      225,
+      523
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "A PPC can be used to illustrate opportunity cost.It shows whatcan be produced with existing resources and currenttechnology.   \nApointinsideacurveindicatesunemployedresources,apointonthecurveshowsfulluseofresources anda point to the right of the curve is currently unattainable.   \nAmovementalongaPPCshowsareallocationof resourcesand theopportunitycost involved. AbowedoutwardsPPCshowsanincreasingopportunitycostwhereasastraightlinePPCshowsa constant opportunity cost.   \nAnincreaseinthequantityorqualityofresourceswillcauseashiftofthePPCtotherightandan increase in productive potential. ",
+    "bbox": [
+      95,
+      533,
+      803,
+      678
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "discarded",
+    "text": "25 ",
+    "bbox": [
+      946,
+      495,
+      994,
+      526
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      18,
+      947,
+      988,
+      960
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "discarded",
+    "text": "LINK Chapter29.3Economic growth (causes) ",
+    "bbox": [
+      721,
+      370,
+      922,
+      438
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 4: Production possibility curves ",
+    "bbox": [
+      0,
+      45,
+      993,
+      93
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "Multiple choice questions ",
+    "text_level": 1,
+    "bbox": [
+      272,
+      130,
+      571,
+      152
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "1Acountry experiences a fallin unemployment. Howwould this be shown on a PPC diagram? ",
+    "bbox": [
+      268,
+      158,
+      917,
+      173
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "AAmovement of the production point away from the curve BA movement of the production point towards the curve CA shift of the PPC to the left   \nDA shift of the PPC to the right ",
+    "bbox": [
+      292,
+      177,
+      717,
+      249
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "2Which points in the diagram are attainable? Capital goods ",
+    "bbox": [
+      270,
+      265,
+      600,
+      299
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "image",
+    "img_path": "images/e3b8c36ee40731ef8468362b210e43ac2b5567ea20d66002759de6abf93dc4dc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      329,
+      303,
+      774,
+      451
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "A Rand S BVandW C R,S,Tand U D T,U,Vand W ",
+    "bbox": [
+      292,
+      460,
+      411,
+      531
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "3The diagram shows a country's PPC.What can be concluded from the shape of the PPC? ",
+    "bbox": [
+      268,
+      552,
+      907,
+      569
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "image",
+    "img_path": "images/d53c7c7af40c2d9476361670f99fd1a39af8eb3b5348342c74d3ec0ad18cfef0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      294,
+      585,
+      722,
+      726
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "AAll resourcesare equally good at producing films and TV programmes BResources cannot be switched between producing films and TV programmes C The countryisable to produce 50 films and $2 0 0 \\top \\lor$ programmes DTV programmes take more resources to produce them than films ",
+    "bbox": [
+      294,
+      734,
+      857,
+      808
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      51,
+      993,
+      96
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "discarded",
+    "text": "26 ",
+    "bbox": [
+      1,
+      499,
+      45,
+      530
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      114,
+      952,
+      168,
+      963
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "4 Usingthe diagram,determine theopportunitycostofincreasing theoutputof luxury goods from 25 to35. ",
+    "bbox": [
+      75,
+      131,
+      684,
+      162
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "image",
+    "img_path": "images/be679a84492cff6d9231d203298c7fb51be222296c235d8856368c0769188784.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      105,
+      181,
+      393,
+      307
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "A 8 basic goods B 10 luxury goods C 25luxury goods D 92 basic goods ",
+    "bbox": [
+      99,
+      324,
+      236,
+      397
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Four-part question ",
+    "text_level": 1,
+    "bbox": [
+      78,
+      412,
+      299,
+      432
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "aWhat is the diference between a point inside and a point on a PPC? (2) bExplain two causes of a shift in a PPC. (4) CAnalyse howa PPCilustrates Scarcity,opportunity cost and effciency. (6) ",
+    "bbox": [
+      77,
+      439,
+      611,
+      493
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter4: Productionpossblitycurves ",
+    "bbox": [
+      0,
+      45,
+      993,
+      99
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      942,
+      501,
+      993,
+      532
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "discarded",
+    "text": "",
+    "bbox": [
+      21,
+      948,
+      989,
+      960
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Exam-style questions ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      135,
+      529,
+      156
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Multiple choice questions ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      175,
+      499,
+      193
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "1 What gives rise to the problem of scarcity? ",
+    "bbox": [
+      273,
+      199,
+      589,
+      215
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "A alack of money B an uneven distribution of income C capital equipment being greater than labour D wants exceeding resources ",
+    "bbox": [
+      294,
+      219,
+      630,
+      291
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "2 As an economy becomes richer, what happens to resources and wants? ",
+    "bbox": [
+      272,
+      312,
+      793,
+      328
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Resources Wants ",
+    "bbox": [
+      319,
+      332,
+      499,
+      347
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "A decrease decrease B decrease increase Cincrease decrease Dincrease increase ",
+    "bbox": [
+      295,
+      351,
+      519,
+      423
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "3Which of the following is an example of thefactor of production ‘capital'? ",
+    "bbox": [
+      272,
+      444,
+      801,
+      461
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Athemoneya farmer has borrowed to buy livestock   \nBthe moneyafarmer has saved in thebank   \nC afarm worker   \nDatractor ",
+    "bbox": [
+      295,
+      464,
+      670,
+      536
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "4Which type offactor of production can be described asa'natural resource'? ",
+    "bbox": [
+      272,
+      558,
+      823,
+      574
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "A capital Bentrepreneur C labour D land ",
+    "bbox": [
+      297,
+      579,
+      416,
+      650
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "5Awoman owns a TVwhich she bought for $\\$ 300$ She is considering buying a better model for $\\$ 450$ Her neighbour offers her $\\$ 200$ for her TV.What is the opportunity cost of her rejecting this offer? ",
+    "bbox": [
+      275,
+      671,
+      915,
+      719
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "A $\\$ 100$ B $\\$ 200$ C $\\$ 300$ D $\\$ 450$ ",
+    "bbox": [
+      297,
+      724,
+      361,
+      794
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "6A man presently works as a builder. His previous jobs included working as a farm labourer and a street trader. His next best-paid job is that of acarpenter, but he would rather choosetoworkasa gardener, ifhewasnotabuilder.What willbethe opportunitycostof him working asabuilder? Working as: ",
+    "bbox": [
+      275,
+      816,
+      921,
+      879
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "A acarpenter B afarm labourer ",
+    "bbox": [
+      297,
+      884,
+      431,
+      917
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      53,
+      994,
+      101
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "discarded",
+    "text": "28 ",
+    "bbox": [
+      1,
+      504,
+      48,
+      535
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Ca gardener D a street trader ",
+    "bbox": [
+      100,
+      128,
+      226,
+      161
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "7What does a production possibility curve show? ",
+    "bbox": [
+      80,
+      185,
+      433,
+      199
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "A the amount of capital and labourin a country   \nB the output of two products that can be produced with given resources C the popularity of the two products   \nD the price of the two products that are produced with given resources ",
+    "bbox": [
+      100,
+      204,
+      611,
+      275
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "8What could have caused the change in the shape of the production posibity curve (PPC) shown below? ",
+    "bbox": [
+      77,
+      298,
+      719,
+      328
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "image",
+    "img_path": "images/41f9387f1fa356c7350b061386e63540f791e32b1bffd9e8834b13d361beb790.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      105,
+      341,
+      410,
+      502
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "A advances in technology in the clothing industry Ban increase in the size of a country's labour force Ca change in consumer preferences towards clothing Dmore resources being devoted to producing clothing ",
+    "bbox": [
+      102,
+      517,
+      492,
+      589
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "9Whatis the change in the opportunity cost of increasing the output of capital goods from 20 to 30 when the PPC shifts to the right the diagram below? ",
+    "bbox": [
+      80,
+      612,
+      714,
+      643
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "image",
+    "img_path": "images/9b96110e2a0ffae5a60f118017818d85b9f3f22d87cf97ab90d0d3911f42c86a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      107,
+      656,
+      512,
+      822
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "A a reduction of 10 consumer goods Ba reduction of 20 consumer goods C areduction of30 consumer goods D a reduction of 40 consumer goods ",
+    "bbox": [
+      104,
+      835,
+      366,
+      907
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "discarded",
+    "text": "Chapter 4: Production possibility curves ",
+    "bbox": [
+      0,
+      43,
+      991,
+      93
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "discarded",
+    "text": "29 ",
+    "bbox": [
+      947,
+      494,
+      993,
+      525
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "10 The diagram below shows a country producing at point X. What is the opportunity cost of moving production to point Y? ",
+    "bbox": [
+      268,
+      129,
+      917,
+      160
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "image",
+    "img_path": "images/aa72237281752917840ad0ffb0e62de486574eb84cbf622f5e95fe7a7df12d8d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      297,
+      173,
+      714,
+      340
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "A 34 basic goods   \nB 17 luxury goods   \nC 12 basic goods and 3 luxury goods   \nD zero goods ",
+    "bbox": [
+      295,
+      348,
+      563,
+      419
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Data response question ",
+    "text_level": 1,
+    "bbox": [
+      273,
+      455,
+      482,
+      472
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Study the source material carefully and then answer Question 1. ",
+    "bbox": [
+      272,
+      479,
+      714,
+      494
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Source material: Agricultural output in Africa ",
+    "text_level": 1,
+    "bbox": [
+      297,
+      498,
+      630,
+      512
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "The output of more fertilisers and better irrigation have contributed to higher agricultural output for each unit of land in Africa in recent years. More significant, however, has been the increase in the quantity of land used to grow crops.For example, in 1975 $1 2 \\%$ ofland was used for agriculture. By 2015 this had increased to $2 5 \\%$ .In Mauritania,agricultural expansion is particularly high at $7 \\%$ per year. ",
+    "bbox": [
+      297,
+      517,
+      917,
+      594
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Despite the rise in agricultural output,the quantity of high quality food that people would like to consume is not keeping pace with the rise in population in allAfrican countries. Africa'spopulation is set to double by 2050,which willincrease even further the demand forfood.As incomes increase in Africa,thedesireforarange of products is increasing. People in Africa are,for example,wanting more and beter housing.Indeed,the desire for housing usuallyoutstrips the growth in resources devoted to housing. People constantly strive for betterliving standards.The expansion of the house building industry is encouraging somefarm workers to switch to workinginthe buildingindustry.Changesin the patern of demand are causing not only agricultural workers, but also other workers to change their occupation and where they work. ",
+    "bbox": [
+      295,
+      606,
+      917,
+      762
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Agricultural output can fluctuate quite significantly as it can be influenced by, for example,floods,droughts and heatwaves.The contribution of agricultural output varies between countries.For example,in 2015 agriculture accounted for only $2 \\%$ of South Africa's output, but $2 1 \\%$ of Nigeria's output. ",
+    "bbox": [
+      295,
+      774,
+      910,
+      837
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "The total output that a country produces is influenced by the size of the labour force.The tableshowsthesizeofthelabourforceandtotaloutputforagroupofselectedAfrican countries. ",
+    "bbox": [
+      295,
+      847,
+      912,
+      894
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "discarded",
+    "text": "Cambridge IGCSE Economics ",
+    "bbox": [
+      0,
+      51,
+      993,
+      95
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "discarded",
+    "text": "30 ",
+    "bbox": [
+      0,
+      497,
+      45,
+      527
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "table",
+    "img_path": "images/6cc8f7b4888a46d86a212431056132fc4eec1188cdbe989aac399f077db9b496.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>Country</td><td rowspan=1 colspan=1>Labour force (millions)</td><td rowspan=1 colspan=1>Total output (Uss billions)</td></tr><tr><td rowspan=1 colspan=1>Ethiopia</td><td rowspan=1 colspan=1>49</td><td rowspan=1 colspan=1>62</td></tr><tr><td rowspan=1 colspan=1>Ghana</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>38</td></tr><tr><td rowspan=1 colspan=1>Mali</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>13</td></tr><tr><td rowspan=1 colspan=1>Nigeria</td><td rowspan=1 colspan=1>58</td><td rowspan=1 colspan=1>481</td></tr><tr><td rowspan=1 colspan=1>South Africa</td><td rowspan=1 colspan=1>21</td><td rowspan=1 colspan=1>315</td></tr></table>",
+    "bbox": [
+      102,
+      131,
+      719,
+      243
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "The labour force and total output of five African countries ",
+    "bbox": [
+      102,
+      253,
+      492,
+      267
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "1Referring to the source materialin your responses, complete allparts of Question 1. ",
+    "bbox": [
+      80,
+      279,
+      673,
+      294
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "aCalculate thevalue of agricultural output in South Africa in 2015. (1)   \nbIdentifytwo reasons whythe productivity of land has increased in Africa. (2)   \ncExplain the opportunity cost of working on afarm. (2)   \nd Analyse, using a PPC,the effect on an economy of a flood. (4)   \neExplain twoexamples of the economic problem. (4)   \nfAnalyse the relationship between the size ofa country's labourforce and its output shown in the table. (5)   \ng Discuss whether or not skilled workers arelikely to be more occupationally and geographically mobile than unskilled workers. (6)   \nh Discusswhether or not an increase in the output offood willreduce the output of other products. (6) ",
+    "bbox": [
+      100,
+      297,
+      697,
+      492
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "Four-part question ",
+    "text_level": 1,
+    "bbox": [
+      80,
+      508,
+      245,
+      525
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "1 In late2016 an Australian firm announced thatit would be startinga projectto use the power of wavesoff the coast in Cornwallin the UK to generate electricity. More entrepreneurs are becoming interested in making use of wave power which is afree good. More labourislikelytobeemployed in the industry.The quantity oflabourhasincreased in recent years. ",
+    "bbox": [
+      82,
+      532,
+      717,
+      609
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "a Define an entrepreneur. (2)   \nb Explain the diference between afree good and an economic good. (4)   \nC Analyse,usinga PPC,the effect on an economy of an increase inthe supply of labour. (6)   \ndDiscuss whetheror not the quantity oflabourin the UK islikelyto increase in the future. (8) ",
+    "bbox": [
+      100,
+      613,
+      680,
+      717
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      0,
+      744,
+      994,
+      958
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "discarded",
+    "text": "ChapterPrductisiures ",
+    "bbox": [
+      0,
+      49,
+      994,
+      97
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "discarded",
+    "text": "31 ",
+    "bbox": [
+      947,
+      498,
+      993,
+      529
+    ],
+    "page_idx": 29
+  }
+]

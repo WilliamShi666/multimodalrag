@@ -1,4 +1,6 @@
-INFO:     Started server process [1092445]
+/home/ubuntu/miniconda3/envs/vlm_rag/lib/python3.11/site-packages/pymilvus/client/__init__.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import DistributionNotFound, get_distribution
+INFO:     Started server process [114701]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
@@ -13,14 +15,276 @@ Server: http://0.0.0.0:8000
 Docs: http://0.0.0.0:8000/docs
 ============================================================
 
-INFO:     127.0.0.1:33196 - "GET /health HTTP/1.1" 200 OK
-INFO:     192.168.110.190:50288 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:60504 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:52522 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:61975 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:51446 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:49316 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:61482 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:63579 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:63354 - "GET /stats/all HTTP/1.1" 200 OK
-INFO:     192.168.110.190:59032 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1996 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1996 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1996 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1996 - "GET /stats/all HTTP/1.1" 200 OK
+
+📊 查询知识库文档列表: kb_1762528063818
+  - 总记录数: 58
+
+  文档 1: Section 1_.pdf
+    - Milvus file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - Metadata file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - 实际使用 file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - API version: v2
+
+  ✓ 去重后文档数: 3
+
+INFO:     112.10.224.208:2010 - "GET /knowledge_base/kb_1762528063818/documents HTTP/1.1" 200 OK
+
+📊 查询知识库文档列表: kb_1762528063818
+  - 总记录数: 58
+
+  文档 1: Section 1_.pdf
+    - Milvus file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - Metadata file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - 实际使用 file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - API version: v2
+
+  ✓ 去重后文档数: 3
+
+INFO:     112.10.224.208:2010 - "GET /knowledge_base/kb_1762528063818/documents HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     112.10.224.208:2039 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2039 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+为查询文本生成embedding: Explain an extension in demand and an increase in ...
+Embedding API error: 404
+Collection 'kb_1762528063818' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 10 个结果
+INFO:     127.0.0.1:40484 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1856 - "GET /document/9e476d8a-fe39-42ab-b139-ce02493b4bf9/images/7b011352b9d4212731c02842d039119848d48fafa5de3bc00f5c38212881e3fe.jpg HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1856 - "GET /document/9e476d8a-fe39-42ab-b139-ce02493b4bf9/images/17e281e287e1c4c251238f45b9cab09b05d5f89936089083dbd80084a9e138b1.jpg HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1856 - "GET /document/9e476d8a-fe39-42ab-b139-ce02493b4bf9/images/417de36347bd093b9194d145f0d9682acbe7a12eaa698812c24bfcc64d649807.jpg HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1976 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1976 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2029 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2029 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+为查询文本生成embedding: What's the difference between a contraction in dem...
+Embedding API error: 404
+Collection 'kb_1762304776927' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 10 个结果
+INFO:     127.0.0.1:60556 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1893 - "GET /document/1d55acc1-8e9a-49f2-9d61-84b95e5a4b93/images/7b011352b9d4212731c02842d039119848d48fafa5de3bc00f5c38212881e3fe.jpg HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1893 - "GET /document/1d55acc1-8e9a-49f2-9d61-84b95e5a4b93/images/17e281e287e1c4c251238f45b9cab09b05d5f89936089083dbd80084a9e138b1.jpg HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1925 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1925 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1925 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1925 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1994 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1994 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1994 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1994 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+为查询文本生成embedding: What's the difference between a contraction in dem...
+Embedding API error: 404
+Collection 'kb_1762528063818' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 10 个结果
+INFO:     127.0.0.1:36258 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1875 - "GET /document/a01af477-ccb0-4475-8721-49d608aa3146/images/4a031c3f629d4b5da8477f33ec1741a8.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1875 - "GET /document/a01af477-ccb0-4475-8721-49d608aa3146/images/5e348773bb4a46f991099e7d5f24594e.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1806 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1806 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+为查询文本生成embedding: What's the difference between a contraction in dem...
+Embedding API error: 404
+Collection 'kb_1762528063818' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 10 个结果
+INFO:     127.0.0.1:59732 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1835 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1857 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/042585759f074de08b78bc8f8a27f573.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1908 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1977 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2030 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2030 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1818 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1818 - "GET /stats/all HTTP/1.1" 200 OK
+
+📊 查询知识库文档列表: kb_1762528063818
+  - 总记录数: 58
+
+  文档 1: Section 1_.pdf
+    - Milvus file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - Metadata file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - 实际使用 file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - API version: v2
+
+  ✓ 去重后文档数: 3
+
+INFO:     112.10.224.208:1818 - "GET /knowledge_base/kb_1762528063818/documents HTTP/1.1" 200 OK
+
+📊 查询知识库文档列表: kb_1762528063818
+  - 总记录数: 58
+
+  文档 1: Section 1_.pdf
+    - Milvus file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - Metadata file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - 实际使用 file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - API version: v2
+
+  ✓ 去重后文档数: 3
+
+INFO:     112.10.224.208:1818 - "GET /knowledge_base/kb_1762528063818/documents HTTP/1.1" 200 OK
+
+================================================================================
+📄 获取文档详情请求 - /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/details
+================================================================================
+  - File ID: 8b9fe16b-a12e-4184-a303-8314292eb1ed
+
+🔍 查找文件...
+  ✓ 找到目录: /home/ubuntu/multimodalrag/backend/output/extraction_results/8b9fe16b-a12e-4184-a303-8314292eb1ed
+  ✓ 识别为 V2 格式 (有 *_extraction.md 或 *_chunked_output.json)
+  - 使用版本: v2
+  ✓ 找到 metadata: deepseek_metadata.json
+
+📦 读取 chunks...
+  - V2 格式: deepseek_chunked_output.json
+  ✓ 读取到 11 个 chunks (V2)
+
+📝 读取 markdown...
+  - V2 格式: deepseek_extraction.md
+  ✓ Markdown 长度: 13925 字符 (V2)
+
+📎 查找 PDF 文件...
+  ✓ 找到 PDF: /home/ubuntu/multimodalrag/backend/output/uploads/kb_1762528063818/20251107_234949_8b9fe16b-a12e-4184-a303-8314292eb1ed_Section 2_Demand, Supply, and Price mechanism.pdf
+
+================================================================================
+✅ 文档详情提取完成 (V2)
+================================================================================
+  - Filename: Section 2_Demand, Supply, and Price mechanism.pdf
+  - Chunks: 11
+  - Markdown: 13925 字符
+  - PDF: 有
+================================================================================
+
+INFO:     112.10.224.208:1818 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/details HTTP/1.1" 200 OK
+
+================================================================================
+📄 获取文档详情请求 - /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/details
+================================================================================
+  - File ID: 8b9fe16b-a12e-4184-a303-8314292eb1ed
+
+🔍 查找文件...
+  ✓ 找到目录: /home/ubuntu/multimodalrag/backend/output/extraction_results/8b9fe16b-a12e-4184-a303-8314292eb1ed
+  ✓ 识别为 V2 格式 (有 *_extraction.md 或 *_chunked_output.json)
+  - 使用版本: v2
+  ✓ 找到 metadata: deepseek_metadata.json
+
+📦 读取 chunks...
+  - V2 格式: deepseek_chunked_output.json
+  ✓ 读取到 11 个 chunks (V2)
+
+📝 读取 markdown...
+  - V2 格式: deepseek_extraction.md
+  ✓ Markdown 长度: 13925 字符 (V2)
+
+📎 查找 PDF 文件...
+  ✓ 找到 PDF: /home/ubuntu/multimodalrag/backend/output/uploads/kb_1762528063818/20251107_234949_8b9fe16b-a12e-4184-a303-8314292eb1ed_Section 2_Demand, Supply, and Price mechanism.pdf
+
+================================================================================
+✅ 文档详情提取完成 (V2)
+================================================================================
+  - Filename: Section 2_Demand, Supply, and Price mechanism.pdf
+  - Chunks: 11
+  - Markdown: 13925 字符
+  - PDF: 有
+================================================================================
+
+INFO:     112.10.224.208:1828 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/details HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1864 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/10813dbc5bc84a138662e5a8a8dbbf59.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1869 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/45e8319b68da44bd902f971c13e71ae9.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1861 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/453a987638614696b7915f0f0b43c54d.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1870 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/822ce04507bd45b79e6ef5f7efe340df.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1867 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/137b3111f0d64371b40ae451c88af170.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1865 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/042585759f074de08b78bc8f8a27f573.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1864 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/0d4c784be442461386e6b1b94e993cfc.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1869 - "GET /document/8b9fe16b-a12e-4184-a303-8314292eb1ed/images/2ee011a277b544659c6ca07d03cf91f5.png HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1812 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1812 - "GET /stats/all HTTP/1.1" 200 OK
+
+📊 查询知识库文档列表: kb_1762528063818
+  - 总记录数: 58
+
+  文档 1: Section 1_.pdf
+    - Milvus file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - Metadata file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - 实际使用 file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - API version: v2
+
+  ✓ 去重后文档数: 3
+
+INFO:     112.10.224.208:1812 - "GET /knowledge_base/kb_1762528063818/documents HTTP/1.1" 200 OK
+
+📊 查询知识库文档列表: kb_1762528063818
+  - 总记录数: 58
+
+  文档 1: Section 1_.pdf
+    - Milvus file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - Metadata file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - 实际使用 file_id: a01af477-ccb0-4475-8721-49d608aa3146
+    - API version: v2
+
+  ✓ 去重后文档数: 3
+
+INFO:     112.10.224.208:1812 - "GET /knowledge_base/kb_1762528063818/documents HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1812 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1812 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+为查询文本生成embedding: What's the difference between a change in supply a...
+Embedding API error: 404
+Collection 'kb_1762304776927' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 10 个结果
+INFO:     127.0.0.1:34460 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2021 - "GET /document/1d55acc1-8e9a-49f2-9d61-84b95e5a4b93/images/7b011352b9d4212731c02842d039119848d48fafa5de3bc00f5c38212881e3fe.jpg HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1835 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1835 - "GET /stats/all HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1835 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1835 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1853 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+为查询文本生成embedding: What's the difference between a change in supply a...
+Embedding API error: 404
+Collection 'kb_1762530820044' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 0 个结果
+INFO:     127.0.0.1:38336 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1879 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+为查询文本生成embedding: What's the difference between a change in supply a...
+Embedding API error: 404
+Collection 'kb_1762304776927' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 10 个结果
+INFO:     127.0.0.1:36996 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1801 - "GET /document/1d55acc1-8e9a-49f2-9d61-84b95e5a4b93/images/c8792b60ab7e05852db366215ecffcabe1e0c3e7ea125a346184876dd4421c5e.jpg HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1844 - "GET /document/1d55acc1-8e9a-49f2-9d61-84b95e5a4b93/images/b6b0e6328aac505f8068089ba0ed2ae26e13d32d4b40a79dda6115ad971b7a13.jpg HTTP/1.1" 200 OK
+为查询文本生成embedding: What's the difference between an increase in suppl...
+Embedding API error: 404
+Collection 'kb_1762304776927' 已确保加载
+执行向量搜索，top_k: 10
+搜索完成，找到 10 个结果
+INFO:     127.0.0.1:52606 - "POST /search HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1874 - "GET /knowledge_base/list HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [114701]

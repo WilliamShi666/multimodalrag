@@ -274,7 +274,7 @@ class PDFMultimodalExtractor:
                     request_url,
                     headers=headers,
                     json=payload,
-                    timeout=aiohttp.ClientTimeout(total=300)
+                    timeout=aiohttp.ClientTimeout(total=None)
                 ) as response:
                     response_text = await response.text()
 
@@ -365,7 +365,7 @@ class PDFMultimodalExtractor:
                     self.model_url,
                     headers=headers,
                     json=payload,
-                    timeout=aiohttp.ClientTimeout(total=300)
+                    timeout=aiohttp.ClientTimeout(total=None)
                 ) as response:
                     response_text = await response.text()
 

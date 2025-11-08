@@ -1,6 +1,9 @@
 /**
  * API 配置 - 支持 v1.0 和 v2.0 版本
+ * 使用环境变量动态配置后端服务地址
  */
+
+import { config } from '../config';
 
 export interface ExtractionMethod {
   id: string;
@@ -30,8 +33,8 @@ export const API_CONFIG: Record<'v1' | 'v2', APIVersion> = {
   // ============ v1.0 配置 ============
   v1: {
     extraction: {
-      endpoint: 'http://localhost:8006/extract',
-      uploadEndpoint: 'http://localhost:8006/api/v1/files/upload',
+      endpoint: `${config.extractionApiUrl}/extract`,
+      uploadEndpoint: `${config.extractionApiUrl}/api/v1/files/upload`,
       methods: [
         {
           id: 'fast',
@@ -46,22 +49,22 @@ export const API_CONFIG: Record<'v1' | 'v2', APIVersion> = {
       ]
     },
     chunking: {
-      endpoint: 'http://localhost:8001/chunk',
+      endpoint: `${config.chunkApiUrl}/chunk`,
       methods: ['header_recursive', 'markdown_only']
     },
     retrieval: {
-      endpoint: 'http://localhost:8000'
+      endpoint: config.milvusApiUrl
     },
     chat: {
-      endpoint: 'http://localhost:8501'
+      endpoint: config.chatApiUrl
     }
   },
 
   // ============ v2.0 配置 (OCR 增强版) ============
   v2: {
     extraction: {
-      endpoint: 'http://localhost:8006/extract/v2',
-      uploadEndpoint: 'http://localhost:8006/api/v2/files/upload',
+      endpoint: `${config.extractionApiUrl}/extract/v2`,
+      uploadEndpoint: `${config.extractionApiUrl}/api/v2/files/upload`,
       methods: [
         {
           id: 'mineru',
@@ -81,14 +84,14 @@ export const API_CONFIG: Record<'v1' | 'v2', APIVersion> = {
       ]
     },
     chunking: {
-      endpoint: 'http://localhost:8001/chunk/v2',
+      endpoint: `${config.chunkApiUrl}/chunk/v2`,
       methods: ['ocr_aware', 'layout_based']
     },
     retrieval: {
-      endpoint: 'http://localhost:8000/v2'
+      endpoint: `${config.milvusApiUrl}/v2`
     },
     chat: {
-      endpoint: 'http://localhost:8501/v2'
+      endpoint: `${config.chatApiUrl}/v2`
     }
   }
 };

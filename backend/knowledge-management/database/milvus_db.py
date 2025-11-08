@@ -157,13 +157,25 @@ class MilvusDBManager:
         search_results = []
         for hits in results:
             for hit in hits:
+                entity = getattr(hit, "entity", None)
+                metadata_raw = entity.get("metadata") if entity else None
+
+                metadata = {}
+                if isinstance(metadata_raw, str) and metadata_raw:
+                    try:
+                        metadata = json.loads(metadata_raw)
+                    except json.JSONDecodeError:
+                        metadata = {}
+                elif isinstance(metadata_raw, dict):
+                    metadata = metadata_raw
+
                 result = {
-                    "chunk_id": hit.entity.get("chunk_id"),
-                    "chunk_text": hit.entity.get("chunk_text"),
-                    "filename": hit.entity.get("filename"),
-                    "file_id": hit.entity.get("file_id"),
+                    "chunk_id": entity.get("chunk_id") if entity else None,
+                    "chunk_text": entity.get("chunk_text") if entity else None,
+                    "filename": entity.get("filename") if entity else None,
+                    "file_id": entity.get("file_id") if entity else None,
                     "similarity_score": float(hit.score),
-                    "metadata": json.loads(hit.entity.get("metadata", "{}"))
+                    "metadata": metadata
                 }
                 search_results.append(result)
         

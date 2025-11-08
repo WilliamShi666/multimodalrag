@@ -1,0 +1,13 @@
+{
+  "file_id": "10e4bba6-1610-4c11-823e-da24112fe380",
+  "filename": "AS Section 2 Consumer Surplus and Producer Surplus.pdf",
+  "extraction_mode": "deepseek",
+  "total_pages": 5,
+  "total_images": 9,
+  "extraction_time": "2025-11-05T10:01:31.135272",
+  "layout_files": {
+    "middle_json": "/home/ubuntu/multimodalrag/backend/output/extraction_results/10e4bba6-1610-4c11-823e-da24112fe380/deepseek_middle_json.json",
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/10e4bba6-1610-4c11-823e-da24112fe380/deepseek_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/10e4bba6-1610-4c11-823e-da24112fe380/deepseek_content_list.json"
+  }
+}

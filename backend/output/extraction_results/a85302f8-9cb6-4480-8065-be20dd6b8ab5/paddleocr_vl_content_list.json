@@ -1,0 +1,842 @@
+[
+  {
+    "page_idx": 0,
+    "block_idx": 0,
+    "type": "paragraph_title",
+    "text": "2.1-2.9 How markets work",
+    "bbox": [
+      174,
+      146,
+      465,
+      172
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 1,
+    "type": "text",
+    "text": "Economy: an area where people and firms produce, trade and consume goods and services. This can vary in size- from your local town to your country, or the globe itself.",
+    "bbox": [
+      173,
+      196,
+      1035,
+      290
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 2,
+    "type": "paragraph_title",
+    "text": "Microeconomics and Macroeconomics",
+    "bbox": [
+      174,
+      313,
+      607,
+      340
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 3,
+    "type": "text",
+    "text": "Microeconomics is the study of individual markets. For example: studying the effect of a price change on the demand for a good. Microeconomic decision makers are producers and consumers (who directly operate in markets)",
+    "bbox": [
+      173,
+      363,
+      1040,
+      461
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 4,
+    "type": "text",
+    "text": "Macroeconomics is the study of an entire economy, as a whole. Examples include studying the total size of the economy or the unemployment rate, among other things. Macroeconomic decisions are made by the government of the particular economy – a town, state or country)",
+    "bbox": [
+      173,
+      481,
+      1031,
+      612
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 5,
+    "type": "paragraph_title",
+    "text": "The Role of Markets in Allocating Resources",
+    "bbox": [
+      174,
+      633,
+      657,
+      660
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 6,
+    "type": "text",
+    "text": "Resource allocation: the way in which economies decide what goods and services to provide, how to produce them and who to produce them for.",
+    "bbox": [
+      173,
+      683,
+      1037,
+      745
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 7,
+    "type": "text",
+    "text": "These questions- what to produce, how to produce, and for whom to produce – are termed ‘the basic economic questions’. In short, resource allocation is the way in which economies solve the three basic economics questions.",
+    "bbox": [
+      173,
+      752,
+      1023,
+      848
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 8,
+    "type": "text",
+    "text": "Market is any set of arrangement that brings together all the producers and consumers of a good or service, so they may engage in exchange. Example: a market for soft drinks.",
+    "bbox": [
+      173,
+      869,
+      1048,
+      965
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 9,
+    "type": "text",
+    "text": "Goods and services are bought and sold in a market at an equilibrium price where demand and supply are equal. This is called the price mechanism. It helps answer the three basic economic questions. Producers will produce the good that consumers demand the most, it will be produced in a way that is cost-efficient, and will be produced for those who are willing and able to buy the product. More on these topics below:",
+    "bbox": [
+      172,
+      986,
+      1039,
+      1185
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 10,
+    "type": "paragraph_title",
+    "text": "Demand",
+    "bbox": [
+      175,
+      1206,
+      277,
+      1233
+    ]
+  },
+  {
+    "page_idx": 0,
+    "block_idx": 11,
+    "type": "text",
+    "text": "Demand is the want and willingness of consumers to buy a good or services at a given price. Effective demand is where the willingness to buy is backed by the ability to pay. For example, when you want a laptop but you don’t have the money, it is called demand. When you do have the money to buy it, it is called effective demand.",
+    "bbox": [
+      172,
+      1256,
+      1043,
+      1420
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 0,
+    "type": "text",
+    "text": "The effective demand for a particular good or service is called quantity demanded. (Individual demand is the demand from one consumer, while market demand for a product is the total (aggregate) demand for the product, or the sum of all individual demands of consumers).",
+    "bbox": [
+      172,
+      145,
+      1045,
+      278
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 1,
+    "type": "text",
+    "text": "The law of demand states that an increase in price leads to a decrease in demand, and a decrease in price leads to an increase in demand (it's an inverse relationship between price and demand. However it's worth noting that an increase in demand leads to an increase in price and a decrease in demand leads to a decrease in price. The law of demand is established with respect to changes in price, not demand, hence the difference).",
+    "bbox": [
+      172,
+      296,
+      1046,
+      498
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 2,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      183,
+      522,
+      630,
+      894
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 3,
+    "type": "figure_title",
+    "text": "Quantity Demanded",
+    "bbox": [
+      313,
+      900,
+      501,
+      926
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 4,
+    "type": "vision_footnote",
+    "text": "This is an example of a demand curve",
+    "bbox": [
+      632,
+      913,
+      1024,
+      941
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 5,
+    "type": "vision_footnote",
+    "text": "for Coca-Cola.",
+    "bbox": [
+      174,
+      947,
+      334,
+      975
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 6,
+    "type": "text",
+    "text": "Here, a decrease in price from 80 to 60 has increased its quantity demanded from 300 to 500.",
+    "bbox": [
+      173,
+      981,
+      1019,
+      1042
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 7,
+    "type": "text",
+    "text": "The increase in quantity demanded due to changes in price (without changes in other factors) is called an extension in demand. Here the extension in demand is from A to B.",
+    "bbox": [
+      173,
+      1049,
+      1028,
+      1146
+    ]
+  },
+  {
+    "page_idx": 1,
+    "block_idx": 8,
+    "type": "text",
+    "text": "In the above example, an increase in price from 60 to 80, will decrease the quantity demanded from 500 to 300. The decrease in quantity demanded due to the changes in price (without changes in other factors) is called a contraction in demand. Here the contraction in demand will be from B to A.",
+    "bbox": [
+      172,
+      1167,
+      1044,
+      1301
+    ]
+  },
+  {
+    "page_idx": 2,
+    "block_idx": 0,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      184,
+      144,
+      671,
+      573
+    ]
+  },
+  {
+    "page_idx": 2,
+    "block_idx": 1,
+    "type": "text",
+    "text": "the demand of Coca-Cola from 500 to 600, without any change in price. A rise in the demand for a product due to the changes in other factors (excluding price) causes the demand curve to shift to the right (from A to B).",
+    "bbox": [
+      173,
+      584,
+      1046,
+      685
+    ]
+  },
+  {
+    "page_idx": 2,
+    "block_idx": 2,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      182,
+      706,
+      665,
+      1127
+    ]
+  },
+  {
+    "page_idx": 2,
+    "block_idx": 3,
+    "type": "text",
+    "text": "In this example, there is a fall in demand of Coca-Cola from 500 to 400, without any change in price.",
+    "bbox": [
+      174,
+      1137,
+      1035,
+      1199
+    ]
+  },
+  {
+    "page_idx": 2,
+    "block_idx": 4,
+    "type": "text",
+    "text": "A fall in demand for a product due to the changes in other factors (excluding price) causes the demand curve to shift to the left (from A to B).",
+    "bbox": [
+      173,
+      1204,
+      1002,
+      1268
+    ]
+  },
+  {
+    "page_idx": 2,
+    "block_idx": 5,
+    "type": "text",
+    "text": "Advertisement",
+    "bbox": [
+      174,
+      1288,
+      336,
+      1317
+    ]
+  },
+  {
+    "page_idx": 2,
+    "block_idx": 6,
+    "type": "text",
+    "text": "Factors that cause shifts in a demand curve:",
+    "bbox": [
+      174,
+      1338,
+      662,
+      1367
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 0,
+    "type": "text",
+    "text": "- Consumer incomes: a rise in consumers’ incomes increases demand, causing a shift to right. Similarly, a fall in incomes will shift the demand curve to the left.",
+    "bbox": [
+      209,
+      146,
+      1043,
+      242
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 1,
+    "type": "text",
+    "text": "- Taxes on incomes: a rise in tax on incomes means less demand, causing a shift to the left; and vice versa.",
+    "bbox": [
+      210,
+      263,
+      1024,
+      325
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 2,
+    "type": "text",
+    "text": "- Price of substitutes: Substitutes are goods that can be used instead of a particular product. Example: tea and coffee are substitutes (they are used for similar purposes). A rise in the price of a substitute causes a rise in the demand for the product, causing the demand curve to shift to the right; and vice versa.",
+    "bbox": [
+      210,
+      347,
+      1045,
+      511
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 3,
+    "type": "text",
+    "text": "- Price of complements: Complements are goods that are used along with another product. For example, printers and ink cartridges are complements. A rise in the price of a complementary good will reduce the demand for the particular product, causing the demand curve to shift to the left; and vice versa.",
+    "bbox": [
+      210,
+      533,
+      1031,
+      696
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 4,
+    "type": "text",
+    "text": "- Changes in consumer tastes and fashion: for example, the demand for DVDs have fallen since the advent of streaming services like Netflix, which has caused the demand curve for DVDs to shift to the left.",
+    "bbox": [
+      210,
+      719,
+      1016,
+      816
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 5,
+    "type": "text",
+    "text": "- Degree of Advertising: when a good is very effectively advertised (Coke and Pepsi are good examples), its demand rises, causing a shift to the right. Lower advertising shifts the demand curve to the left.",
+    "bbox": [
+      210,
+      836,
+      1033,
+      933
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 6,
+    "type": "text",
+    "text": "- Change in population: A rise in the population will raise demand, and vice versa.",
+    "bbox": [
+      209,
+      953,
+      1008,
+      1015
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 7,
+    "type": "text",
+    "text": "- Other factors, such as weather, natural disasters, laws, interest rates etc. can also shift the demand curve.",
+    "bbox": [
+      209,
+      1038,
+      1003,
+      1099
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 8,
+    "type": "paragraph_title",
+    "text": "Supply",
+    "bbox": [
+      174,
+      1122,
+      255,
+      1150
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 9,
+    "type": "text",
+    "text": "Supply is the want and willingness of producers to supply a good or services at a given price. The amount of goods or services producers are willing to make and supply is called quantity supplied.",
+    "bbox": [
+      173,
+      1172,
+      1031,
+      1269
+    ]
+  },
+  {
+    "page_idx": 3,
+    "block_idx": 10,
+    "type": "text",
+    "text": "(Market supply refers to the amount of goods and services all producers supplying that particular product are willing to supply or the sum of individual supplies of all producers).",
+    "bbox": [
+      173,
+      1274,
+      1024,
+      1371
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 0,
+    "type": "text",
+    "text": "The law of supply states that an increase in price leads to a increase in supply, and a decrease in price leads to an decrease in supply (there is a positive relationship between price and supply. However it's also worth noting that, an increase in supply leads to a decrease in price and a decrease in supply leads to an increase in price. The law of supply is established with respect to changes in price, not supply, hence the difference).",
+    "bbox": [
+      172,
+      145,
+      1035,
+      346
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 1,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      182,
+      364,
+      608,
+      745
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 2,
+    "type": "vision_footnote",
+    "text": "product.",
+    "bbox": [
+      175,
+      756,
+      270,
+      783
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 3,
+    "type": "figure_title",
+    "text": "This is an example of a supply curve for a",
+    "bbox": [
+      613,
+      720,
+      1039,
+      750
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 4,
+    "type": "text",
+    "text": "Here, an increase in price from 60 to 80, has increased its quantity supplied from 500 to 700.",
+    "bbox": [
+      174,
+      789,
+      1010,
+      851
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 5,
+    "type": "text",
+    "text": "The increase in supply due to changes in price (without changes in other factors) is called an extension in supply.",
+    "bbox": [
+      173,
+      857,
+      947,
+      921
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 6,
+    "type": "paragraph_title",
+    "text": "Advertisement",
+    "bbox": [
+      174,
+      941,
+      335,
+      969
+    ]
+  },
+  {
+    "page_idx": 4,
+    "block_idx": 7,
+    "type": "text",
+    "text": "A decrease in price from 80 to 60, will decrease the supply from 700 to 500. The decrease in quantity supplied due to changes in price (without the changes in other factors) is called a contraction in supply.",
+    "bbox": [
+      172,
+      991,
+      1009,
+      1090
+    ]
+  },
+  {
+    "page_idx": 5,
+    "block_idx": 0,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      183,
+      153,
+      577,
+      510
+    ]
+  },
+  {
+    "page_idx": 5,
+    "block_idx": 1,
+    "type": "text",
+    "text": "In this example, there is a rise in the supply of a product from 500 to 700, without any change in price. A rise in the supply for a product due to the changes in other factors (excluding price) causes a shift to the right.",
+    "bbox": [
+      173,
+      526,
+      1041,
+      623
+    ]
+  },
+  {
+    "page_idx": 5,
+    "block_idx": 2,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      195,
+      653,
+      595,
+      1014
+    ]
+  },
+  {
+    "page_idx": 5,
+    "block_idx": 3,
+    "type": "text",
+    "text": "A fall in supply from 500 to 300, without any changes in price is also shown. A fall in the supply for a product due to the changes in other factors (excluding price) causes a shift to the left.",
+    "bbox": [
+      172,
+      1040,
+      1012,
+      1137
+    ]
+  },
+  {
+    "page_idx": 5,
+    "block_idx": 4,
+    "type": "paragraph_title",
+    "text": "Factors that cause shifts in supply curve:",
+    "bbox": [
+      174,
+      1158,
+      627,
+      1186
+    ]
+  },
+  {
+    "page_idx": 5,
+    "block_idx": 5,
+    "type": "text",
+    "text": "- Changes in cost of production: when the cost of factors to produce the good falls, producers can produce and supply more products cheaply, causing a shift in the supply curve to the right. A subsidy*, which lowers the cost of production also shifts the supply curve right. When cost of production rises, supply falls, causing the supply curve to shift to the left.",
+    "bbox": [
+      209,
+      1208,
+      1048,
+      1373
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 0,
+    "type": "text",
+    "text": "- Changes in the quantity of resources available: when the amount of resources available rises, the supply rises; and vice versa.",
+    "bbox": [
+      209,
+      145,
+      975,
+      208
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 1,
+    "type": "text",
+    "text": "- Technological changes: an introduction of new technology will increase the ability to produce more products, causing a shift to the right in the supply curve.",
+    "bbox": [
+      210,
+      228,
+      1037,
+      325
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 2,
+    "type": "text",
+    "text": "- The profitability of other products: if a certain product is seen to be more profitable than the one currently being produced, producers might shift to producing the more profitable product, reducing supply of the initial product (causing a shift to the left).",
+    "bbox": [
+      209,
+      347,
+      1037,
+      479
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 3,
+    "type": "text",
+    "text": "- Other factors: weather, natural disasters, wars etc. can shift the supply curve left.",
+    "bbox": [
+      210,
+      499,
+      1042,
+      559
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 4,
+    "type": "text",
+    "text": "Market Price",
+    "bbox": [
+      176,
+      582,
+      311,
+      609
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 5,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      181,
+      629,
+      619,
+      1007
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 6,
+    "type": "vision_footnote",
+    "text": "The market equilibrium price is the",
+    "bbox": [
+      630,
+      985,
+      1003,
+      1013
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 7,
+    "type": "vision_footnote",
+    "text": "price at which the demand and supply curves in a given market meet.",
+    "bbox": [
+      175,
+      1020,
+      890,
+      1049
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 8,
+    "type": "vision_footnote",
+    "text": "In this diagram,  $ P^{*} $  is the equilibrium price.",
+    "bbox": [
+      175,
+      1068,
+      617,
+      1098
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 9,
+    "type": "text",
+    "text": "Disequilibrium price is the price at which market demand and supply curves do not meet, which in this diagram, is any price other than  $ P^{*} $ .",
+    "bbox": [
+      174,
+      1118,
+      1046,
+      1182
+    ]
+  },
+  {
+    "page_idx": 6,
+    "block_idx": 10,
+    "type": "text",
+    "text": "Price Changes",
+    "bbox": [
+      175,
+      1202,
+      339,
+      1231
+    ]
+  },
+  {
+    "page_idx": 7,
+    "block_idx": 0,
+    "type": "chart",
+    "text": "",
+    "bbox": [
+      193,
+      158,
+      610,
+      522
+    ]
+  },
+  {
+    "page_idx": 7,
+    "block_idx": 1,
+    "type": "vision_footnote",
+    "text": "In this diagram, two disequilibrium",
+    "bbox": [
+      629,
+      511,
+      991,
+      539
+    ]
+  },
+  {
+    "page_idx": 7,
+    "block_idx": 2,
+    "type": "figure_title",
+    "text": "prices are marked-2.50 and 1.50.",
+    "bbox": [
+      175,
+      546,
+      526,
+      572
+    ]
+  },
+  {
+    "page_idx": 7,
+    "block_idx": 3,
+    "type": "text",
+    "text": "At price 2.50, the demand is 4 while the supply is 10. There is excess supply relative to the demand. When the price is above the equilibrium price, a surplus is experienced. (Surplus means ‘excess’).",
+    "bbox": [
+      173,
+      578,
+      1033,
+      677
+    ]
+  },
+  {
+    "page_idx": 7,
+    "block_idx": 4,
+    "type": "text",
+    "text": "At price 1.50, the demand is 10 while the supply is only 4. There is excess demand relative to supply. When the price is below the equilibrium price, a shortage is experienced.",
+    "bbox": [
+      173,
+      696,
+      1020,
+      793
+    ]
+  },
+  {
+    "page_idx": 7,
+    "block_idx": 5,
+    "type": "text",
+    "text": "(This shortage and surplus is said in terms of the supply being short or excess respectively).",
+    "bbox": [
+      174,
+      798,
+      973,
+      862
+    ]
+  }
+]

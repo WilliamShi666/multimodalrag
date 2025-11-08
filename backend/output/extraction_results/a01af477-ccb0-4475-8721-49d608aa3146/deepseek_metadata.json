@@ -1,0 +1,13 @@
+{
+  "file_id": "a01af477-ccb0-4475-8721-49d608aa3146",
+  "filename": "Section 1_.pdf",
+  "extraction_mode": "deepseek",
+  "total_pages": 24,
+  "total_images": 17,
+  "extraction_time": "2025-11-07T23:25:10.273322",
+  "layout_files": {
+    "middle_json": "/home/ubuntu/multimodalrag/backend/output/extraction_results/a01af477-ccb0-4475-8721-49d608aa3146/deepseek_middle_json.json",
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/a01af477-ccb0-4475-8721-49d608aa3146/deepseek_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/a01af477-ccb0-4475-8721-49d608aa3146/deepseek_content_list.json"
+  }
+}

@@ -88,8 +88,11 @@ class ChatResponse(BaseModel):
 
 class ChatService:
     """RAG对话服务"""
-    
+
     def __init__(self):
+        # 读取API基础URL配置
+        self.api_base_url = os.getenv("API_BASE_URL", "http://117.50.85.125:8000")
+
         self.default_prompt_template = """你是一个专业的AI助手。请根据以下检索到的相关信息回答用户的问题。
 
 相关信息：
@@ -97,7 +100,24 @@ class ChatService:
 
 用户问题：{query}
 
-请基于以上信息给出准确、详细的回答。如果信息不足以回答问题，请如实说明。"""
+请基于以上信息给出准确、详细的回答。如果信息不足以回答问题，请如实说明。
+
+【图片嵌入规则 - 必须严格遵守】：
+1. 当上下文中出现图片（格式为 ![...](URL) 或 包含 /document/ 路径），你**必须直接在回答中嵌入这些图片**。
+2. **禁止**用文字描述图片路径，**禁止**说"图片是内部资源"或"无法访问"，所有提供的图片URL都是可访问的。
+3. 直接复制完整的图片markdown语法到你的回答中：![描述](完整URL)
+4. 将图片放在相关解释的前后位置。
+
+【错误示例 - 禁止这样回答】：
+❌ "图片路径为 images/xxx.png，这是PDF内部资源，无法直接访问"
+❌ "相关图片存储在 /document/xxx/images/yyy.png"
+❌ "请查看Figure 20.5了解详情"
+
+【正确示例 - 必须这样回答】：
+✅ "成本推动型通胀是指...如下图所示：\n\n![Figure 20.5](/document/abc123/images/cost_push.png)\n\n从图中可以看到..."
+✅ "GDP平减指数的计算公式为：\n\n![GDP Deflator Formula](/document/abc123/images/formula.png)\n\n这个公式说明..."
+
+记住：直接嵌入图片，不要解释路径！"""
 
     async def retrieve_documents(
         self, 
@@ -400,23 +420,23 @@ class ChatService:
     
     def format_context(self, documents: List[Dict[str, Any]]) -> str:
         """
-        格式化文档为上下文字符串
+        格式化文档为上下文字符串，包含图片引用
         """
         context_parts = []
-        
+
         for i, doc in enumerate(documents):
             filename = doc.get("filename", "未知文件")
             text = doc.get("chunk_text", "")
             score = doc.get("score", 0.0)
-            
-            # 提取metadata中的页码信息（如果有）
+
+            # 提取metadata中的页码信息和图片引用（如果有）
             metadata = doc.get("metadata", {})
             if isinstance(metadata, str):
                 try:
                     metadata = json.loads(metadata)
                 except:
                     metadata = {}
-            
+
             page_info = ""
             if "page_start" in metadata:
                 page_start = metadata["page_start"]
@@ -425,11 +445,28 @@ class ChatService:
                     page_info = f"(第{page_start}页)"
                 else:
                     page_info = f"(第{page_start}-{page_end}页)"
-            
-            context_parts.append(
-                f"[文档片段 {i+1}] 来源: {filename}{page_info} | 相关度: {score:.3f}\n{text}"
-            )
-        
+
+            # 构建片段信息
+            part_text = f"[文档片段 {i+1}] 来源: {filename}{page_info} | 相关度: {score:.3f}\n{text}"
+
+            # 如果metadata中包含图片引用，添加到上下文中
+            images = metadata.get("images", [])
+            if images:
+                image_refs = []
+                for img in images:
+                    img_url = img.get("url", "")
+                    img_alt = img.get("alt_text", img.get("filename", "图片"))
+                    if img_url:
+                        # 确保URL是绝对路径
+                        if img_url.startswith('/') and not img_url.startswith('http'):
+                            img_url = f"{self.api_base_url}{img_url}"
+                        image_refs.append(f"![{img_alt}]({img_url})")
+
+                if image_refs:
+                    part_text += "\n\n**相关图片（可直接引用到回答中）**:\n" + "\n".join(image_refs)
+
+            context_parts.append(part_text)
+
         return "\n\n".join(context_parts)
     
     async def call_llm_stream(
@@ -896,7 +933,12 @@ async def get_default_config():
                 {"name": "qwen-plus", "display": "通义千问 Plus", "provider": "阿里云"},
                 {"name": "qwen-max", "display": "通义千问 Max", "provider": "阿里云"},
                 {"name": "qwen-turbo", "display": "通义千问 Turbo", "provider": "阿里云"},
-                {"name": "qwen3-vl-plus", "display": "通义千问 3 VL Plus", "provider": "阿里云"}
+                {"name": "qwen3-vl-plus", "display": "通义千问 3 VL Plus", "provider": "阿里云"},
+                {"name": "qwen3-max", "display": "通义千问 3 Max", "provider": "阿里云"},
+                {"name": "qwen3-vl-235b-a22b-instruct", "display": "通义千问 3 VL 235B 指令版", "provider": "阿里云"},
+                {"name": "qwen3-vl-235b-a22b-thinking", "display": "通义千问 3 VL 235B 思考版", "provider": "阿里云"},
+                {"name": "qwen3-next-80b-a3b-instruct", "display": "通义千问 3 Next 80B 指令版", "provider": "阿里云"},
+                {"name": "qwen3-next-80b-a3b-thinking", "display": "通义千问 3 Next 80B 思考版", "provider": "阿里云"}
             ]
         }
     }

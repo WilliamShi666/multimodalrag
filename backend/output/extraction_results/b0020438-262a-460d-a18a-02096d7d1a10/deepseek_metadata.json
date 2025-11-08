@@ -1,0 +1,13 @@
+{
+  "file_id": "b0020438-262a-460d-a18a-02096d7d1a10",
+  "filename": "Maximum and minimum price_deepseek_ocr.pdf",
+  "extraction_mode": "deepseek",
+  "total_pages": 2,
+  "total_images": 3,
+  "extraction_time": "2025-11-05T14:01:06.736163",
+  "layout_files": {
+    "middle_json": "/home/ubuntu/multimodalrag/backend/output/extraction_results/b0020438-262a-460d-a18a-02096d7d1a10/deepseek_middle_json.json",
+    "model_output": "/home/ubuntu/multimodalrag/backend/output/extraction_results/b0020438-262a-460d-a18a-02096d7d1a10/deepseek_model_output.json",
+    "content_list": "/home/ubuntu/multimodalrag/backend/output/extraction_results/b0020438-262a-460d-a18a-02096d7d1a10/deepseek_content_list.json"
+  }
+}

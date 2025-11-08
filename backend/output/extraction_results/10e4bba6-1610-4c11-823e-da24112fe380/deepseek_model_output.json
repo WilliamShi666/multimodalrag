@@ -1,0 +1,1067 @@
+[
+  {
+    "layout_dets": [
+      {
+        "type": "sub_title",
+        "poly": [
+          45.0,
+          208.0,
+          243.0,
+          208.0,
+          243.0,
+          241.0,
+          45.0,
+          241.0
+        ],
+        "score": 1.0,
+        "text": "## > Chapter 11"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          44.0,
+          256.0,
+          910.0,
+          256.0,
+          910.0,
+          311.0,
+          44.0,
+          311.0
+        ],
+        "score": 1.0,
+        "text": "## Consumer and producer surplus"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          64.0,
+          453.0,
+          285.0,
+          453.0,
+          285.0,
+          472.0,
+          64.0,
+          472.0
+        ],
+        "score": 1.0,
+        "text": "## LEARNING INTENTIONS"
+      },
+      {
+        "type": "text",
+        "poly": [
+          65.0,
+          481.0,
+          313.0,
+          481.0,
+          313.0,
+          498.0,
+          65.0,
+          498.0
+        ],
+        "score": 1.0,
+        "text": "In this chapter you will learn how to:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          64.0,
+          502.0,
+          880.0,
+          502.0,
+          880.0,
+          594.0,
+          64.0,
+          594.0
+        ],
+        "score": 1.0,
+        "text": "explain the meaning and significance of consumer surplus explain the meaning and significance of producer surplus explain the causes of changes in consumer and producer surplus analyse the significance of price elasticity of demand and supply in determining the extent of changes in consumer and producer surplus."
+      }
+    ],
+    "page_info": {
+      "page_no": 0,
+      "width": 1224,
+      "height": 1584
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "type": "sub_title",
+        "poly": [
+          121.0,
+          100.0,
+          356.0,
+          100.0,
+          356.0,
+          118.0,
+          121.0,
+          118.0
+        ],
+        "score": 1.0,
+        "text": "## ECONOMICS IN CONTEXT"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          121.0,
+          129.0,
+          355.0,
+          129.0,
+          355.0,
+          145.0,
+          121.0,
+          145.0
+        ],
+        "score": 1.0,
+        "text": "## The prices of airline tickets"
+      },
+      {
+        "type": "text",
+        "poly": [
+          119.0,
+          150.0,
+          488.0,
+          150.0,
+          488.0,
+          222.0,
+          119.0,
+          222.0
+        ],
+        "score": 1.0,
+        "text": "Anyone who books airline tickets on the internet via an airline or a travel agent will see lots of different prices for what is essentially the same product. Prices tend to vary depending on when you wish to travel and the flexibility of your travel plans."
+      },
+      {
+        "type": "text",
+        "poly": [
+          119.0,
+          226.0,
+          485.0,
+          226.0,
+          485.0,
+          341.0,
+          119.0,
+          341.0
+        ],
+        "score": 1.0,
+        "text": "Consider two examples. First, the lowest price of a return ticket from Manchester to Islamabad, Pakistan, with PIA (Pakistan International Airlines), the state- owned airline, was \\(612 in September 2019. The same flight in October was\\) 837. Secondly, if you wanted to fly on to Karachi, the cost of a flight with Airblue, a privately- owned low- cost carrier, was fixed at \\(240 almost for every flight until the end of 2019."
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          120.0,
+          345.0,
+          318.0,
+          345.0,
+          318.0,
+          360.0,
+          120.0,
+          360.0
+        ],
+        "score": 1.0,
+        "text": "## Discuss in a pair or a group:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          120.0,
+          364.0,
+          436.0,
+          364.0,
+          436.0,
+          433.0,
+          120.0,
+          433.0
+        ],
+        "score": 1.0,
+        "text": "Why does the price differ for the PIA flight? Why is there no variation in price for the Airblue flight? Who gains? The passenger or the airline?"
+      },
+      {
+        "type": "image",
+        "poly": [
+          520.0,
+          128.0,
+          936.0,
+          128.0,
+          936.0,
+          368.0,
+          520.0,
+          368.0
+        ],
+        "score": 1.0,
+        "image_path": "images/a116887d643943d3ac6ff98eb255e1b4.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          523.0,
+          374.0,
+          866.0,
+          374.0,
+          866.0,
+          390.0,
+          523.0,
+          390.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.1: A Pakistan International Airlines flight </center>"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          105.0,
+          465.0,
+          376.0,
+          465.0,
+          376.0,
+          512.0,
+          105.0,
+          512.0
+        ],
+        "score": 1.0,
+        "text": "## 11.1 The significance of consumer surplus"
+      },
+      {
+        "type": "text",
+        "poly": [
+          105.0,
+          520.0,
+          504.0,
+          520.0,
+          504.0,
+          626.0,
+          105.0,
+          626.0
+        ],
+        "score": 1.0,
+        "text": "As explained in Section 7.3, the demand curve can be used to show how much consumers are willing to pay for the different quantities of products they want to consume. Those who receive most satisfaction will be willing to pay a higher price than those receiving very little satisfaction. For most products, the price is given; firms are unable to charge a higher or lower price whatever the customer's level of satisfaction."
+      },
+      {
+        "type": "text",
+        "poly": [
+          105.0,
+          630.0,
+          500.0,
+          630.0,
+          500.0,
+          705.0,
+          105.0,
+          705.0
+        ],
+        "score": 1.0,
+        "text": "When price falls, say due to a 'special offer', more will be demanded since the product now appeals to more consumers. A rise in price, in contrast, will see a fall in the quantity demanded since the price increase is greater than the satisfaction of some of the consumers."
+      },
+      {
+        "type": "text",
+        "poly": [
+          105.0,
+          710.0,
+          488.0,
+          710.0,
+          488.0,
+          802.0,
+          105.0,
+          802.0
+        ],
+        "score": 1.0,
+        "text": "This leads on to the idea of consumer surplus. Consumer surplus is the difference between the price a consumer is willing to pay for a product and its market price. For any good or service, there are likely to be people who are prepared to pay above the market price. Some may want the product at almost any price. An example could be to"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          121.0,
+          821.0,
+          213.0,
+          821.0,
+          213.0,
+          837.0,
+          121.0,
+          837.0
+        ],
+        "score": 1.0,
+        "text": "## KEY TERM"
+      },
+      {
+        "type": "text",
+        "poly": [
+          120.0,
+          848.0,
+          474.0,
+          848.0,
+          474.0,
+          892.0,
+          120.0,
+          892.0
+        ],
+        "score": 1.0,
+        "text": "consumer surplus: the difference between the price a consumer is willing to pay for a product and its market price."
+      },
+      {
+        "type": "text",
+        "poly": [
+          541.0,
+          461.0,
+          943.0,
+          461.0,
+          943.0,
+          492.0,
+          541.0,
+          492.0
+        ],
+        "score": 1.0,
+        "text": "watch the final of a World Cup cricket match or to watch a live concert featuring a world- famous singer."
+      },
+      {
+        "type": "text",
+        "poly": [
+          542.0,
+          496.0,
+          935.0,
+          496.0,
+          935.0,
+          602.0,
+          542.0,
+          602.0
+        ],
+        "score": 1.0,
+        "text": "Consumer surplus is shown in Figure 11.2. Consumer surplus is shown by the shaded area above the price line, P. Some consumers may be willing to pay as much as \\(\\mathrm{P}_1\\) to consume the product. This is because they do not want to miss out on consuming it. As price increases above P, consumer surplus decreases as less people are prepared to pay the higher prices."
+      },
+      {
+        "type": "text",
+        "poly": [
+          542.0,
+          606.0,
+          943.0,
+          606.0,
+          943.0,
+          740.0,
+          542.0,
+          740.0
+        ],
+        "score": 1.0,
+        "text": "In contrast, a fall in the market price will lead to an increase in consumer surplus since consumers who were previously paying above the market price now end up paying less. When the price falls, the change in consumer surplus applies to new customers as well as to existing customers. This is shown in Figure 11.3. The explanation is that the fall in price means that more consumers are now willing to buy the product at the reduced price. They are willing to a pay a price between \\(\\mathrm{P}_1\\) and P."
+      },
+      {
+        "type": "text",
+        "poly": [
+          542.0,
+          744.0,
+          887.0,
+          744.0,
+          887.0,
+          775.0,
+          542.0,
+          775.0
+        ],
+        "score": 1.0,
+        "text": "The impact of a price change on consumer surplus depends on:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          542.0,
+          780.0,
+          943.0,
+          780.0,
+          943.0,
+          904.0,
+          542.0,
+          904.0
+        ],
+        "score": 1.0,
+        "text": "- the extent of the price change. The larger the change in price, the greater will be the change in consumer surplus.- the price elasticity of demand. When demand is price inelastic, an increase in price will see less of a fall in consumer surplus than if demand is price elastic. This can be seen in Figure 11.4. For the same increase in price, the area of the loss of consumer surplus is bigger in the elastic case."
+      }
+    ],
+    "page_info": {
+      "page_no": 1,
+      "width": 1224,
+      "height": 1584
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "type": "image",
+        "poly": [
+          73.0,
+          90.0,
+          415.0,
+          90.0,
+          415.0,
+          310.0,
+          73.0,
+          310.0
+        ],
+        "score": 1.0,
+        "image_path": "images/f4b733b566d84129bb4630ea13e8ed7e.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          44.0,
+          320.0,
+          255.0,
+          320.0,
+          255.0,
+          337.0,
+          44.0,
+          337.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.2: Consumer surplus </center>"
+      },
+      {
+        "type": "image",
+        "poly": [
+          488.0,
+          92.0,
+          875.0,
+          92.0,
+          875.0,
+          310.0,
+          488.0,
+          310.0
+        ],
+        "score": 1.0,
+        "image_path": "images/44b46485b9634312acbdda723a7a3879.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          480.0,
+          320.0,
+          847.0,
+          320.0,
+          847.0,
+          350.0,
+          480.0,
+          350.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.3: Change in consumer surplus as the price decreases </center>"
+      },
+      {
+        "type": "image",
+        "poly": [
+          44.0,
+          375.0,
+          432.0,
+          375.0,
+          432.0,
+          610.0,
+          44.0,
+          610.0
+        ],
+        "score": 1.0,
+        "image_path": "images/0b79096ebf1449ffb2ba616785fe6f65.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          44.0,
+          621.0,
+          723.0,
+          621.0,
+          723.0,
+          638.0,
+          44.0,
+          638.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.4: Change in consumer surplus for inelastic and elastic demand curves: a Inelastic b Elastic </center>"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          45.0,
+          658.0,
+          425.0,
+          658.0,
+          425.0,
+          707.0,
+          45.0,
+          707.0
+        ],
+        "score": 1.0,
+        "text": "## 11.2 The significance of producer surplus"
+      },
+      {
+        "type": "text",
+        "poly": [
+          45.0,
+          715.0,
+          444.0,
+          715.0,
+          444.0,
+          820.0,
+          45.0,
+          820.0
+        ],
+        "score": 1.0,
+        "text": "Producer surplus is a similar concept to consumer surplus. The difference is that we are now dealing with the supply curve. This supply curve shows that producers have different prices at which they are willing to supply products to the market. In general, producers are keen to supply consumers who are willing to pay a price above that which they would normally be prepared to accept."
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          59.0,
+          833.0,
+          151.0,
+          833.0,
+          151.0,
+          849.0,
+          59.0,
+          849.0
+        ],
+        "score": 1.0,
+        "text": "## KEY TERM"
+      },
+      {
+        "type": "text",
+        "poly": [
+          59.0,
+          860.0,
+          425.0,
+          860.0,
+          425.0,
+          890.0,
+          59.0,
+          890.0
+        ],
+        "score": 1.0,
+        "text": "producer surplus: the difference between the price a producer is willing to accept and what is actually paid."
+      },
+      {
+        "type": "text",
+        "poly": [
+          481.0,
+          656.0,
+          879.0,
+          656.0,
+          879.0,
+          805.0,
+          481.0,
+          805.0
+        ],
+        "score": 1.0,
+        "text": "Referring back to air fares, suppose the base line price for a return flight from Manchester to Islamabad is \\(\\) 588\\$ . This is the average fare and from the airline's perspective, it is the minimum that it is prepared to accept. There will always be passengers who are willing to pay above this price; they are likely to be those who have left it late to book or who have urgent business in Pakistan. These customers provide additional revenue to the airline over and above that for the base line price. This additional revenue is called producer surplus."
+      },
+      {
+        "type": "text",
+        "poly": [
+          481.0,
+          809.0,
+          884.0,
+          809.0,
+          884.0,
+          899.0,
+          481.0,
+          899.0
+        ],
+        "score": 1.0,
+        "text": "The extent of producer surplus is shown by the shaded area in Figure 11.5. It is the area above the supply curve but below the price line \\(\\mathrm{P}_1\\) . Anything the firm sells below \\(\\mathrm{P}_1\\) is because it is willing to sell to consumers at a discounted price. There is a price \\(\\mathrm{P}\\) below which the producer is unwilling to supply anything since the costs of production would not be covered."
+      }
+    ],
+    "page_info": {
+      "page_no": 2,
+      "width": 1224,
+      "height": 1584
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "type": "image",
+        "poly": [
+          108.0,
+          90.0,
+          455.0,
+          90.0,
+          455.0,
+          295.0,
+          108.0,
+          295.0
+        ],
+        "score": 1.0,
+        "image_path": "images/5ff79a03b6304b0a899fe2e61e00a669.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          108.0,
+          304.0,
+          313.0,
+          304.0,
+          313.0,
+          319.0,
+          108.0,
+          319.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.5: Producer surplus </center>"
+      },
+      {
+        "type": "text",
+        "poly": [
+          108.0,
+          339.0,
+          508.0,
+          339.0,
+          508.0,
+          355.0,
+          108.0,
+          355.0
+        ],
+        "score": 1.0,
+        "text": "The impact of a price change on producer surplus depends on:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          108.0,
+          359.0,
+          508.0,
+          359.0,
+          508.0,
+          526.0,
+          108.0,
+          526.0
+        ],
+        "score": 1.0,
+        "text": "The extent of the price change. The greater the price change, up or down, the greater will be the change in producer surplus. The price elasticity of supply. When supply is elastic, an increase in price will see a much greater increase in producer surplus than if supply is inelastic. This is because there are producers already in the market willing to supply at a lower price; the increase in price adds to their consumer surplus. This can be seen in Figure 11.6. For the same increase in price, the gain in producer surplus is bigger when demand is elastic."
+      },
+      {
+        "type": "text",
+        "poly": [
+          108.0,
+          531.0,
+          504.0,
+          531.0,
+          504.0,
+          592.0,
+          108.0,
+          592.0
+        ],
+        "score": 1.0,
+        "text": "Finally, if we take consumer surplus and producer surplus together in a market, their sum represents the net benefit to society of this market's operations. This is shown in Figure 11.7."
+      },
+      {
+        "type": "image",
+        "poly": [
+          551.0,
+          92.0,
+          933.0,
+          92.0,
+          933.0,
+          268.0,
+          551.0,
+          268.0
+        ],
+        "score": 1.0,
+        "image_path": "images/d5e908814d2f490b845003d1d4c1cfe7.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          549.0,
+          275.0,
+          784.0,
+          275.0,
+          784.0,
+          290.0,
+          549.0,
+          290.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.7: Net benefit to society </center>"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          567.0,
+          316.0,
+          744.0,
+          316.0,
+          744.0,
+          333.0,
+          567.0,
+          333.0
+        ],
+        "score": 1.0,
+        "text": "## KEY CONCEPT LINK"
+      },
+      {
+        "type": "text",
+        "poly": [
+          565.0,
+          343.0,
+          933.0,
+          343.0,
+          933.0,
+          415.0,
+          565.0,
+          415.0
+        ],
+        "score": 1.0,
+        "text": "Efficiency and inefficiency: A market is efficient when consumers and producers are satisfied with the market price and the output that is being produced. Where there is consumer surplus or producer surplus there is an inefficient allocation of resources."
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          565.0,
+          448.0,
+          688.0,
+          448.0,
+          688.0,
+          465.0,
+          565.0,
+          465.0
+        ],
+        "score": 1.0,
+        "text": "## ACTIVITY 11.1"
+      },
+      {
+        "type": "text",
+        "poly": [
+          565.0,
+          476.0,
+          628.0,
+          476.0,
+          628.0,
+          490.0,
+          565.0,
+          490.0
+        ],
+        "score": 1.0,
+        "text": "In a pair:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          565.0,
+          499.0,
+          940.0,
+          499.0,
+          940.0,
+          640.0,
+          565.0,
+          640.0
+        ],
+        "score": 1.0,
+        "text": "1 a Re- draw Figure 11.2 to show the new consumer surplus when price increases above P but below \\(\\mathsf{P}_1\\) b With the help of your diagram, explain which consumers have lost out due to the price increase. 2 Re- draw Figure 11.5 to show the new producer surplus when the quantity supplied decreases below Q."
+      },
+      {
+        "type": "image",
+        "poly": [
+          105.0,
+          663.0,
+          470.0,
+          663.0,
+          470.0,
+          868.0,
+          105.0,
+          868.0
+        ],
+        "score": 1.0,
+        "image_path": "images/ef7b759cc8c34c05a045c66982b19350.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          106.0,
+          876.0,
+          770.0,
+          876.0,
+          770.0,
+          892.0,
+          106.0,
+          892.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.6: Change in producer surplus for inelastic and elastic supply curves: a Inelastic b Elastic </center>"
+      },
+      {
+        "type": "image",
+        "poly": [
+          545.0,
+          662.0,
+          920.0,
+          662.0,
+          920.0,
+          868.0,
+          545.0,
+          868.0
+        ],
+        "score": 1.0,
+        "image_path": "images/f41fb0fdadb4453ba64b1e74ea685727.png"
+      }
+    ],
+    "page_info": {
+      "page_no": 3,
+      "width": 1224,
+      "height": 1584
+    }
+  },
+  {
+    "layout_dets": [
+      {
+        "type": "sub_title",
+        "poly": [
+          57.0,
+          101.0,
+          88.0,
+          101.0,
+          88.0,
+          117.0,
+          57.0,
+          117.0
+        ],
+        "score": 1.0,
+        "text": "## TIP"
+      },
+      {
+        "type": "text",
+        "poly": [
+          56.0,
+          128.0,
+          416.0,
+          128.0,
+          416.0,
+          216.0,
+          56.0,
+          216.0
+        ],
+        "score": 1.0,
+        "text": "TIPIt may not be necessary for you to draw diagrams like those in Figures 11.4 and 11.5 unless the question specifically asks you to do so. If your answer needs to include diagrams, take time to draw them correctly. You can explain what the diagrams show in one or two sentences, leaving you more writing time."
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          497.0,
+          101.0,
+          614.0,
+          101.0,
+          614.0,
+          118.0,
+          497.0,
+          118.0
+        ],
+        "score": 1.0,
+        "text": "## REFLECTION"
+      },
+      {
+        "type": "text",
+        "poly": [
+          496.0,
+          128.0,
+          868.0,
+          128.0,
+          868.0,
+          202.0,
+          496.0,
+          202.0
+        ],
+        "score": 1.0,
+        "text": "REFLECTIONLearners sometimes find the topics covered in this chapter difficult to follow. How did real- world examples make it easier for you to understand the topics in this chapter? Look for more examples to help improve your understanding."
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          57.0,
+          250.0,
+          313.0,
+          250.0,
+          313.0,
+          268.0,
+          57.0,
+          268.0
+        ],
+        "score": 1.0,
+        "text": "## THINK LIKE AN ECONOMIST"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          57.0,
+          281.0,
+          310.0,
+          281.0,
+          310.0,
+          316.0,
+          57.0,
+          316.0
+        ],
+        "score": 1.0,
+        "text": "## Chinese shoppers go wild on Single's Day"
+      },
+      {
+        "type": "text",
+        "poly": [
+          57.0,
+          320.0,
+          352.0,
+          320.0,
+          352.0,
+          435.0,
+          57.0,
+          435.0
+        ],
+        "score": 1.0,
+        "text": "It was the Americans who invented Black Friday when retail stores and websites offer all sorts of goods at low prices. What is now even better is 11 November in China - Singles Day. This is an annual 24- hour shopping spree created in 2009 by the CEO of the internet giant Alibaba, Daniel Zhang."
+      },
+      {
+        "type": "text",
+        "poly": [
+          57.0,
+          439.0,
+          350.0,
+          439.0,
+          350.0,
+          555.0,
+          57.0,
+          555.0
+        ],
+        "score": 1.0,
+        "text": "Singles Day is now bigger in terms of sales than Black Friday and Cyber Monday put together. In 2018, Alibaba recorded sales of \\(\\) 30.9\\(bn from over 1bn orders. This was a 27% increase on 2017. Although most customers were from China, Singles Day attracted buyers from Japan, Korea, Australia, the UK and USA."
+      },
+      {
+        "type": "image",
+        "poly": [
+          381.0,
+          282.0,
+          866.0,
+          282.0,
+          866.0,
+          494.0,
+          381.0,
+          494.0
+        ],
+        "score": 1.0,
+        "image_path": "images/ef8e46d32de044e6a497f6fbf59eec8a.png"
+      },
+      {
+        "type": "image_caption",
+        "poly": [
+          381.0,
+          498.0,
+          840.0,
+          498.0,
+          840.0,
+          528.0,
+          381.0,
+          528.0
+        ],
+        "score": 1.0,
+        "text": "<center>Figure 11.8: Workers sorting out packages at a warehouse after the annual Singles Day in China </center>"
+      },
+      {
+        "type": "text",
+        "poly": [
+          57.0,
+          559.0,
+          844.0,
+          559.0,
+          844.0,
+          590.0,
+          57.0,
+          590.0
+        ],
+        "score": 1.0,
+        "text": "Sales were not just confined to Alibaba. Many thousands of other retailers joined the event. There were even heavily discounted lunch prices on offer at fast food restaurants."
+      },
+      {
+        "type": "text",
+        "poly": [
+          57.0,
+          592.0,
+          750.0,
+          592.0,
+          750.0,
+          630.0,
+          57.0,
+          630.0
+        ],
+        "score": 1.0,
+        "text": "1 Do you think consumers are really increasing their consumer surplus at the expense of producers? 2 Are producers turning consumer surplus into producer surplus?"
+      },
+      {
+        "type": "sub_title",
+        "poly": [
+          57.0,
+          677.0,
+          464.0,
+          677.0,
+          464.0,
+          696.0,
+          57.0,
+          696.0
+        ],
+        "score": 1.0,
+        "text": "## EXAM-STYLE QUESTIONS: MULTIPLE CHOICE"
+      },
+      {
+        "type": "text",
+        "poly": [
+          57.0,
+          705.0,
+          275.0,
+          705.0,
+          275.0,
+          721.0,
+          57.0,
+          721.0
+        ],
+        "score": 1.0,
+        "text": "1 Consumer surplus is when:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          86.0,
+          723.0,
+          744.0,
+          723.0,
+          744.0,
+          795.0,
+          86.0,
+          795.0
+        ],
+        "score": 1.0,
+        "text": "A a consumer has spare income to purchase more wants. B there is a difference in the price a consumer is willing to pay for a good and its market price. C consumers benefit from a decrease in the price of a good. D consumers buy too many goods to satisfy their needs."
+      },
+      {
+        "type": "text",
+        "poly": [
+          57.0,
+          798.0,
+          229.0,
+          798.0,
+          229.0,
+          813.0,
+          57.0,
+          813.0
+        ],
+        "score": 1.0,
+        "text": "2 Producer surplus is:"
+      },
+      {
+        "type": "text",
+        "poly": [
+          86.0,
+          816.0,
+          818.0,
+          816.0,
+          818.0,
+          889.0,
+          86.0,
+          889.0
+        ],
+        "score": 1.0,
+        "text": "A when a producer becomes more efficient and produces more goods with the same amount of resources. B the profits left for an entrepreneur when all costs have been deducted. C the difference between what a producer is willing to accept and what is actually paid. D when the price of a good increases unexpectedly."
+      }
+    ],
+    "page_info": {
+      "page_no": 4,
+      "width": 1224,
+      "height": 1584
+    }
+  }
+]

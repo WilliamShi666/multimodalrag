@@ -1,8 +1,4 @@
-/root/anaconda3/envs/vlm_rag/lib/python3.11/site-packages/pydantic/_internal/_fields.py:160: UserWarning: Field "model_name" has conflict with protected namespace "model_".
-
-You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
-  warnings.warn(
-INFO:     Started server process [1092763]
+INFO:     Started server process [114796]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:8501 (Press CTRL+C to quit)
@@ -14,4 +10,129 @@ INFO:     Uvicorn running on http://0.0.0.0:8501 (Press CTRL+C to quit)
 API文档: http://0.0.0.0:8501/docs
 ============================================================
 
-INFO:     127.0.0.1:34408 - "GET / HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2040 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2040 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1853 - "OPTIONS /chat HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1853 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 10 个文档，过滤后保留 10 个
+
+============================================================
+✓ RAG对话完成
+  - 召回耗时: 0.08秒
+  - 重排序耗时: 0.00秒
+  - LLM耗时: 7.76秒
+  - 总耗时: 7.85秒
+  - 文档数量: 10
+============================================================
+
+INFO:     112.10.224.208:2038 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2038 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1880 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 10 个文档，过滤后保留 10 个
+
+============================================================
+✓ RAG对话完成
+  - 召回耗时: 5.08秒
+  - 重排序耗时: 0.00秒
+  - LLM耗时: 5.94秒
+  - 总耗时: 11.03秒
+  - 文档数量: 10
+============================================================
+
+INFO:     112.10.224.208:1941 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1941 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1998 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1998 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1836 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 10 个文档，过滤后保留 10 个
+
+============================================================
+✓ RAG对话完成
+  - 召回耗时: 0.08秒
+  - 重排序耗时: 0.00秒
+  - LLM耗时: 6.82秒
+  - 总耗时: 6.90秒
+  - 文档数量: 10
+============================================================
+
+INFO:     112.10.224.208:1910 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1910 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1807 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 10 个文档，过滤后保留 10 个
+INFO:     112.10.224.208:1837 - "GET /config/default HTTP/1.1" 200 OK
+
+============================================================
+✓ RAG对话完成
+  - 召回耗时: 0.07秒
+  - 重排序耗时: 0.00秒
+  - LLM耗时: 22.92秒
+  - 总耗时: 22.99秒
+  - 文档数量: 10
+============================================================
+
+INFO:     112.10.224.208:1978 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1978 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1978 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1978 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2041 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2042 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2034 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2034 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1828 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1828 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2007 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 10 个文档，过滤后保留 10 个
+
+============================================================
+✓ RAG对话完成
+  - 召回耗时: 0.08秒
+  - 重排序耗时: 0.00秒
+  - LLM耗时: 7.09秒
+  - 总耗时: 7.17秒
+  - 文档数量: 10
+============================================================
+
+INFO:     112.10.224.208:2007 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2007 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1854 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:1854 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 0 个文档，过滤后保留 0 个
+⚠️ 未找到相关文档，使用LLM直接回答
+INFO:     112.10.224.208:1854 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     112.10.224.208:2004 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 10 个文档，过滤后保留 10 个
+
+============================================================
+✓ RAG对话完成
+  - 召回耗时: 0.08秒
+  - 重排序耗时: 0.00秒
+  - LLM耗时: 39.57秒
+  - 总耗时: 39.65秒
+  - 文档数量: 10
+============================================================
+
+INFO:     112.10.224.208:1838 - "POST /chat HTTP/1.1" 200 OK
+正在从Milvus召回文档: http://localhost:8000/search
+✓ 召回 10 个文档，过滤后保留 10 个
+
+============================================================
+✓ RAG对话完成
+  - 召回耗时: 0.08秒
+  - 重排序耗时: 0.00秒
+  - LLM耗时: 32.26秒
+  - 总耗时: 32.34秒
+  - 文档数量: 10
+============================================================
+
+INFO:     112.10.224.208:1885 - "GET /config/default HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [114796]
